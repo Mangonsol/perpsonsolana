@@ -1,5 +1,6 @@
 import { layout } from "../lib/treemap";
 import { DIVERGING, MAP_BG, divergingBin } from "../lib/scales";
+import { VenueLogo } from "./ui";
 
 const NO_DATA = "#3A302C";
 
@@ -13,7 +14,7 @@ export interface TileItem {
   sub: string;
   aria: string;
 }
-export interface TileGroup { name: string; v: number; volLabel: string; items: TileItem[] }
+export interface TileGroup { id?: string; name: string; v: number; volLabel: string; items: TileItem[] }
 
 /** Sizing rules per screen, copied from each design board. */
 export interface MapSpec {
@@ -58,7 +59,7 @@ export function MarketMap({ groups, flat, spec, thresholds, selected, onSelect, 
   selected?: string; onSelect?: (key: string) => void; empty?: string;
 }) {
   const { W, H } = spec;
-  const labels: { name: string; vol: string; x: number; y: number }[] = [];
+  const labels: { id?: string; name: string; vol: string; x: number; y: number; w: number }[] = [];
   const tiles: (TileItem & { x: number; y: number; w: number; h: number })[] = [];
 
   if (flat) tiles.push(...layout(flat, 0, 0, W, H));
@@ -66,7 +67,7 @@ export function MarketMap({ groups, flat, spec, thresholds, selected, onSelect, 
     for (const g of layout(groups, 0, 0, W, H)) {
       const show = g.w > spec.groupLabel.minW && g.h > spec.groupLabel.minH;
       const band = show ? spec.groupLabel.band : 0;
-      if (show) labels.push({ name: g.name, vol: g.volLabel, x: g.x + spec.groupLabel.offset, y: g.y + spec.groupLabel.offset });
+      if (show) labels.push({ id: g.id, name: g.name, vol: g.volLabel, x: g.x + spec.groupLabel.offset, y: g.y + spec.groupLabel.offset, w: g.w - 2 * spec.groupLabel.offset });
       const i = spec.inset;
       tiles.push(...layout(g.items, g.x + i, g.y + i + band, g.w - 2 * i, g.h - 2 * i - band));
     }
@@ -76,8 +77,8 @@ export function MarketMap({ groups, flat, spec, thresholds, selected, onSelect, 
     <div className="map-inset" style={{ background: MAP_BG, padding: spec === SPEC_MOBILE ? 6 : 8 }}>
       <div className="map" style={{ aspectRatio: `${W} / ${H}` }}>
         {labels.map((l) => (
-          <div key={l.name} className="map-group" style={{ left: pct(l.x, W), top: pct(l.y, H), fontSize: spec.groupLabel.fontSize }}>
-            <span>{l.name}</span><span>{l.vol}</span>
+          <div key={l.name} className="map-group" style={{ left: pct(l.x, W), top: pct(l.y, H), maxWidth: pct(l.w, W), overflow: "hidden", fontSize: spec.groupLabel.fontSize }}>
+            {l.id && <VenueLogo id={l.id} size={Math.round(spec.groupLabel.fontSize * 1.25)} />}<span>{l.name}</span><span>{l.vol}</span>
           </div>
         ))}
         {tiles.map((n) => {

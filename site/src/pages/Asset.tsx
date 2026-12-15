@@ -2,7 +2,7 @@ import { FRESH, MARKETS, sampleTag, VENUE_BY_ID, VENUE_MARKETS, inScope, scopedV
 import { fmtFee, fmtM, fmtPrice, freshLabel, pctLabel, signed, splitM, tone } from "../lib/format";
 import { useApp, useMobile } from "../lib/app";
 import { costWhy, useAllInCost } from "../lib/costs";
-import { BigNum, ChangePill, Dash, Link, SectionCard, SEG_COLORS, ShareBar, Swatch } from "../components/ui";
+import { BigNum, ChangePill, Dash, Link, SectionCard, SEG_COLORS, ShareBar, Swatch, VenueName } from "../components/ui";
 
 export function AssetPage({ sym }: { sym: string }) {
   const { scope } = useApp();
@@ -50,7 +50,7 @@ export function AssetPage({ sym }: { sym: string }) {
             <span className="big">
               <span className="v" style={{ fontSize: 48, letterSpacing: "-0.04em" }}>{best.allInCostBps!.toFixed(1)}</span>
               <span className="u" style={{ fontSize: 26, marginLeft: 6 }}>bps</span>
-              <span className="muted" style={{ fontSize: 15, marginLeft: 12 }}>{VENUE_BY_ID[best.venueId].name}</span>
+              <span className="muted" style={{ fontSize: 15, marginLeft: 12 }}><VenueName id={best.venueId} name={VENUE_BY_ID[best.venueId].name} size={16} /></span>
             </span>
           ) : <span style={{ fontSize: 48, lineHeight: 1 }}><Dash why="All-in cost not estimated for this market yet" /></span>}
         </Total>
@@ -92,7 +92,7 @@ export function AssetPage({ sym }: { sym: string }) {
                   const cta = v.tradeUrl ? { href: v.tradeUrl, label: `Trade on ${v.name}` } : { href: `/venues/${v.id}`, label: `View ${v.name}` };
                   return (
                     <tr key={r.venueId} style={{ cursor: "default" }}>
-                      <td style={{ fontWeight: 500, padding: "20px 12px 20px 36px" }}><Link href={`/venues/${v.id}`} style={{ textDecoration: "none" }}>{v.name}</Link></td>
+                      <td style={{ fontWeight: 500, padding: "20px 12px 20px 36px" }}><Link href={`/venues/${v.id}`} style={{ textDecoration: "none" }}><VenueName id={v.id} name={v.name} size={20} gap={10} /></Link></td>
                       <td className="l">
                         <div className="row" style={{ gap: 14 }}>
                           <span style={{ width: 84, fontWeight: 500 }}>{fmtM(r.vol24h)}</span>

@@ -4,7 +4,7 @@ import { ago, arrow, dayLabel, fmtM, fmtPrice, freshLabel, signed, tone } from "
 import { navigate, useApp, useMobile } from "../lib/app";
 import { DIVERGING, LEGEND, THRESHOLDS } from "../lib/scales";
 import { MarketMap, SPEC_VENUE } from "../components/MarketMap";
-import { BigNum, ChangePill, Dash, Dot, Fresh, Legend, LineChart, Link, Segmented, SectionCard } from "../components/ui";
+import { BigNum, ChangePill, Dash, Dot, Fresh, Legend, LineChart, Link, Segmented, SectionCard, VenueLogo } from "../components/ui";
 
 const unitNum = (unit: string) => (v: number) => ({ main: String(+v.toFixed(1)), unit });
 
@@ -42,7 +42,7 @@ export function VenuePage({ id }: { id: VenueId }) {
           <Link href="/protocols" style={{ color: "var(--muted)", textDecoration: "none" }}>Protocols</Link><span aria-hidden>/</span><span style={{ color: "var(--text)" }} aria-current="page">{v.name}</span>
         </nav>
         <div className="row" style={{ gap: 16, flexWrap: "wrap" }}>
-          <h1 style={{ margin: 0, fontSize: mobile ? 44 : 64, lineHeight: 1, fontWeight: 500, letterSpacing: "-0.045em" }}>{v.name}</h1>
+          <h1 style={{ margin: 0, fontSize: mobile ? 44 : 64, lineHeight: 1, fontWeight: 500, letterSpacing: "-0.045em", display: "flex", alignItems: "center", gap: mobile ? 12 : 18 }}><VenueLogo id={v.id} size={mobile ? 40 : 56} />{v.name}</h1>
           <span className={`badge ${v.type === "Hybrid" ? "hybrid" : ""}`} style={{ padding: "6px 12px", fontSize: 13 }}>{v.type}</span>
         </div>
         <div className="row muted" style={{ gap: 12, flexWrap: "wrap", fontSize: 13 }}>

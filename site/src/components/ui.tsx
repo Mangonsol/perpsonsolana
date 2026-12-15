@@ -123,6 +123,26 @@ export function ShareBar({ slices, height = 12, label }: { slices: { name: strin
   );
 }
 
+// Official icons, taken from each venue's own website (public/venues/).
+const VENUE_LOGO: Record<string, string> = {
+  jupiter: "/venues/jupiter.png", gmtrade: "/venues/gmtrade.svg", phoenix: "/venues/phoenix.png",
+  imperial: "/venues/imperial.png", fermi: "/venues/fermi.png",
+};
+
+export function VenueLogo({ id, size = 16 }: { id: string; size?: number }) {
+  const src = VENUE_LOGO[id];
+  if (!src) return null;
+  return <img src={src} alt="" aria-hidden width={size} height={size} loading="lazy" decoding="async"
+    style={{ width: size, height: size, borderRadius: Math.round(size * 0.28), display: "block", flex: "none", objectFit: "cover",
+      // Fermi's icon is a white square: outline it so it holds its shape on the white theme.
+      boxShadow: id === "fermi" ? "0 0 0 1px var(--hair)" : undefined }} />;
+}
+
+/** Venue logo followed by its name, on one line. */
+export function VenueName({ id, name, size = 16, gap = 8 }: { id: string; name: React.ReactNode; size?: number; gap?: number }) {
+  return <span style={{ display: "inline-flex", alignItems: "center", gap, minWidth: 0, verticalAlign: "middle" }}><VenueLogo id={id} size={size} /><span>{name}</span></span>;
+}
+
 export function Swatch({ color, size = 8 }: { color: string; size?: number }) {
   return <span aria-hidden style={{ width: size, height: size, borderRadius: 3, display: "block", background: color, flex: "none" }} />;
 }

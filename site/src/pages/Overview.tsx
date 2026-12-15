@@ -8,7 +8,7 @@ import { useApp, useMobile } from "../lib/app";
 import { LEGEND, THRESHOLDS, DIVERGING, type ColorBy } from "../lib/scales";
 import { buildGroups, hiddenVenues, symOfKey, venueOfKey, type GroupBy } from "../lib/mapdata";
 import { MarketMap, SPEC_MOBILE, SPEC_OVERVIEW } from "../components/MarketMap";
-import { BigNum, ChangePill, Dash, Fresh, Kpi, Legend, Link, Segmented, SectionCard, SEG_COLORS, ShareBar, Sparkline, Swatch } from "../components/ui";
+import { BigNum, ChangePill, Dash, Fresh, Kpi, Legend, Link, Segmented, SectionCard, SEG_COLORS, ShareBar, Sparkline, Swatch, VenueName } from "../components/ui";
 import { ProtocolsTable } from "../components/ProtocolsTable";
 
 export function Overview() {
@@ -52,7 +52,7 @@ function Hero({ totals, share, mobile }: { totals: ReturnType<typeof scopedTotal
       <div style={{ display: "flex", flexDirection: "column", gap: mobile ? 4 : 10, marginTop: 6 }}>
         {share.map((s) => (
           <div key={s.name} style={{ display: "grid", gridTemplateColumns: mobile ? "minmax(0,1fr) auto auto" : "150px minmax(0,1fr) 90px 56px", alignItems: "center", gap: mobile ? 12 : 18, minHeight: mobile ? 32 : 34, fontSize: mobile ? 14 : 15 }}>
-            <span className="row" style={{ gap: 10, minWidth: 0 }}><Swatch color={s.color} /><span>{s.name}</span></span>
+            <span className="row" style={{ gap: 10, minWidth: 0 }}>{mobile && <Swatch color={s.color} />}{s.name.includes(" + ") ? <span>{s.name}</span> : <VenueName id={s.id} name={s.name} size={18} />}</span>
             {!mobile && <span style={{ height: 6, borderRadius: 999, background: "var(--hair)", overflow: "hidden" }}><span style={{ display: "block", height: "100%", width: `${Math.max(s.pct, 0.5)}%`, background: s.color, borderRadius: 999 }} /></span>}
             <span style={{ fontVariantNumeric: "tabular-nums", textAlign: "right" }}>{fmtM((s.pct / 100) * totals.vol24h)}</span>
             <span className="muted" style={{ textAlign: "right", fontVariantNumeric: "tabular-nums" }}>{pctLabel(s.pct)}</span>
@@ -77,7 +77,7 @@ function Hero({ totals, share, mobile }: { totals: ReturnType<typeof scopedTotal
     <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
       {oiRows.map((v) => (
         <div key={v.id} className="row" style={{ justifyContent: "space-between", fontSize: 13 }}>
-          <span className="muted">{v.name}</span><span style={{ fontVariantNumeric: "tabular-nums" }}>{fmtM(v.oi)}</span>
+          <span className="muted"><VenueName id={v.id} name={v.name} size={14} /></span><span style={{ fontVariantNumeric: "tabular-nums" }}>{fmtM(v.oi)}</span>
         </div>
       ))}
     </div>

@@ -1,7 +1,7 @@
 import { sampleTag, type Venue } from "../lib/data";
 import { arrow, fmtFee, fmtM } from "../lib/format";
 import { navigate } from "../lib/app";
-import { Dash, Fresh, Link } from "./ui";
+import { Dash, Fresh, Link, VenueName } from "./ui";
 
 const Badge = ({ v }: { v: Venue }) => (
   <span className={`badge ${v.type === "Hybrid" ? "hybrid" : ""}`} title={v.type === "Hybrid" ? "Offchain matching, onchain settlement" : "Matching and settlement onchain"}>{v.type}</span>
@@ -15,7 +15,7 @@ export function ProtocolsTable({ venues, compact = false }: { venues: Venue[]; c
           <Link key={v.id} href={`/venues/${v.id}`} className="row"
             style={{ justifyContent: "space-between", gap: 12, minHeight: 64, padding: "10px 22px", borderTop: "1px solid var(--hair)", textDecoration: "none", color: "var(--text)" }}>
             <span style={{ display: "flex", flexDirection: "column", gap: 5 }}>
-              <span style={{ fontSize: 15, fontWeight: 500 }}>{v.name}</span>
+              <span style={{ fontSize: 15, fontWeight: 500 }}><VenueName id={v.id} name={v.name} size={18} /></span>
               <span className="row muted" style={{ gap: 8, fontSize: 12 }}>
                 <span className={`badge ${v.type === "Hybrid" ? "hybrid" : ""}`} style={{ padding: "2px 8px" }}>{v.type}</span>
                 <span>Taker {fmtFee(v.takerFee)}</span>
@@ -48,7 +48,7 @@ export function ProtocolsTable({ venues, compact = false }: { venues: Venue[]; c
         <tbody>
           {venues.map((v) => (
             <tr key={v.id} onClick={() => navigate(`/venues/${v.id}`)}>
-              <td style={{ fontWeight: 500 }}><Link href={`/venues/${v.id}`} style={{ textDecoration: "none" }} onClick={(e) => e.stopPropagation()}>{v.name}</Link></td>
+              <td style={{ fontWeight: 500 }}><Link href={`/venues/${v.id}`} style={{ textDecoration: "none" }} onClick={(e) => e.stopPropagation()}><VenueName id={v.id} name={v.name} size={20} gap={10} /></Link></td>
               <td className="l"><Badge v={v} /></td>
               <td style={{ fontWeight: 500 }}>{fmtM(v.vol24h)}</td>
               <td className={v.chg7d == null ? "" : v.chg7d >= 0 ? "up" : "down"}>{v.chg7d == null ? <Dash why="Not enough daily history yet" /> : arrow(v.chg7d)}</td>

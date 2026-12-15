@@ -25,7 +25,7 @@ export function buildGroups(scope: Scope, groupBy: GroupBy, colorBy: ColorBy, f:
           aria: `${m.sym} on ${v.name}, ${fmtM(m.vol24h)} volume, ${signed(MARKETS[m.sym].chg24h, 1)} 24h, funding ${m.funding1h == null ? "not published" : signed(m.funding1h, 4)}` };
       });
       const total = items.reduce((a, i) => a + i.v, 0);
-      return { name: v.name, v: total, volLabel: fmtM(total), items };
+      return { id: v.id, name: v.name, v: total, volLabel: fmtM(total), items };
     });
   } else {
     const agg = new Map<string, number>();

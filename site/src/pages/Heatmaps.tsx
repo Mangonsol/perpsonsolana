@@ -5,7 +5,7 @@ import { useApp, useMobile } from "../lib/app";
 import { DIVERGING, LEGEND, ORANGE_SEQ, SPIKE, THRESHOLDS, type ColorBy } from "../lib/scales";
 import { buildGroups, type GroupBy } from "../lib/mapdata";
 import { MarketMap, SPEC_HEATMAPS, SPEC_MOBILE } from "../components/MarketMap";
-import { Legend, Segmented, SectionCard } from "../components/ui";
+import { Legend, Segmented, SectionCard, VenueName } from "../components/ui";
 import { PageHead } from "./Misc";
 
 type Metric = "Volume" | "OI" | "Turnover";
@@ -145,7 +145,7 @@ function VenueDays() {
             const known = r.vals.filter((x) => x != null).length;
             return (
               <div key={r.venue.id} role="row" style={{ display: "grid", gridTemplateColumns: cols, gap: 4, alignItems: "center" }}>
-                <span role="rowheader" style={{ fontSize: 14, fontWeight: 500, whiteSpace: "nowrap" }}>{r.venue.name}</span>
+                <span role="rowheader" style={{ fontSize: 14, fontWeight: 500, whiteSpace: "nowrap" }}><VenueName id={r.venue.id} name={r.venue.name} size={16} /></span>
                 {r.vals.map((x, i) => {
                   const b = bin(x, metric);
                   const label = `${r.venue.name}, ${dayLabel(dates[i])}: ${fmtVal(x, metric)}${r.spikes[i] ? ", flagged spike" : ""}`;
