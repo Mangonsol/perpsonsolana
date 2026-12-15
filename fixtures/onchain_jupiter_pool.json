@@ -1,0 +1,25 @@
+{
+ "addr": "5BUwFW4nRbftYTDMbgxykoFWqWHPzahFSNAaaaJtVKsq",
+ "rpc": "https://api.mainnet-beta.solana.com",
+ "res": {
+  "jsonrpc": "2.0",
+  "result": {
+   "context": {
+    "apiVersion": "4.5.0-rc.1",
+    "slot": 477983435
+   },
+   "value": {
+    "data": [
+     "",
+     "base64"
+    ],
+    "executable": false,
+    "lamports": 102463178,
+    "owner": "PERPHjGBqRHArX4DySjwM6UJHiR3sWAatqfdBS2qQJu",
+    "rentEpoch": 18446744073709552000,
+    "space": 2000
+   }
+  },
+  "id": 1
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "url": "https://api.llama.fi/summary/derivatives/jupiter-perpetual-exchange?dataType=dailyVolume",
+ "status": 402,
+ "fetchedAt": "2026-12-06T00:43:30.463Z",
+ "body": "Upgrade to the paid API plan at https://defillama.com/subscription"
+}

@@ -1,0 +1,461 @@
+{
+ "url": "https://perp-api.phoenix.trade/v1/trades/SOL/fills?limit=50",
+ "status": 200,
+ "fetchedAt": "2026-12-06T00:43:28.152Z",
+ "body": {
+  "data": [
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.07",
+    "quoteQty": "4.0145",
+    "price": "57.349999999999994",
+    "timestamp": "2026-12-06T00:42:45Z",
+    "transactionSignature": "4fsBz4NoBY5LYx9MRaXNqBMMyFXcMox6rDk8CRY3HVxkiGkR9exUtesc9B5hX3khnwY97sLk7WrG8X8pZNZMJ7gn",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.05",
+    "quoteQty": "-2.868",
+    "price": "57.35999999999999",
+    "timestamp": "2026-12-06T00:42:25Z",
+    "transactionSignature": "5WZgfHcaGLNqmyohTcDXgvRS5TGLMtz4ZHvrC6zNfpeUzVD5bj1fuhqb9AKrMotgTLYR68688cKjEamgVXhGnfUR",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.38",
+    "quoteQty": "-21.7968",
+    "price": "57.36",
+    "timestamp": "2026-12-06T00:42:25Z",
+    "transactionSignature": "5WZgfHcaGLNqmyohTcDXgvRS5TGLMtz4ZHvrC6zNfpeUzVD5bj1fuhqb9AKrMotgTLYR68688cKjEamgVXhGnfUR",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.43",
+    "quoteQty": "-24.6519",
+    "price": "57.330000000000005",
+    "timestamp": "2026-12-06T00:42:11Z",
+    "transactionSignature": "2Mzn7G3iK93K3XzS3z9hQqQieqkgXm5q5aH2NfHrYybCS8VfDPFDv7rStVBgPAMyjkJcM3vhU4KcGtGcw3ajKBEX",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-2.73",
+    "quoteQty": "156.4836",
+    "price": "57.32",
+    "timestamp": "2026-12-06T00:42:02Z",
+    "transactionSignature": "3Nj6xoMiwQhAPf9GuDNBGGbjkaUZDbW52cxWDZJYFjq6RCHeAnfxeG86rPXSvRoD5MKZcWWA4rqnTbbsmtpLr29b",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.04",
+    "quoteQty": "2.2916",
+    "price": "57.28999999999999",
+    "timestamp": "2026-12-06T00:41:54Z",
+    "transactionSignature": "3P3gjRX48ecSF7N7c81nsucA5tysttnyJmjUhWiAWEnPMw8R1WeNAc4m8a8zHgfkK3C7orJ4zVu2cJpH7DMHQw6o",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.06",
+    "quoteQty": "3.4416",
+    "price": "57.36000000000001",
+    "timestamp": "2026-12-06T00:41:03Z",
+    "transactionSignature": "5CGBB27hQVtxmuQ1LNhfyjKhGDNkMVtG6fbvjwgnp9U8p3BT8JkpLCV58fmKgKKY3stpd8HNUsf9MddBUhmKzyKL",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "2.03",
+    "quoteQty": "-116.3799",
+    "price": "57.330000000000005",
+    "timestamp": "2026-12-06T00:40:24Z",
+    "transactionSignature": "Sefbma8QmTVSRcFaua3UXzNjjD5r9v6PNhN5xzfnaxEKA3AR63dr6NKYy3N4HSiRpkDEfJit4jsdvryZCNeQBHv",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.31",
+    "quoteQty": "-17.7723",
+    "price": "57.330000000000005",
+    "timestamp": "2026-12-06T00:40:24Z",
+    "transactionSignature": "Sefbma8QmTVSRcFaua3UXzNjjD5r9v6PNhN5xzfnaxEKA3AR63dr6NKYy3N4HSiRpkDEfJit4jsdvryZCNeQBHv",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.06",
+    "quoteQty": "3.4386",
+    "price": "57.31",
+    "timestamp": "2026-12-06T00:40:12Z",
+    "transactionSignature": "4jBpD2j2YZsVyQRXKj8qG5oVp1NftZHxSTr6iiW2jYwpiA7vz8E8vWLVB1GW8mHQ9JcdSgAcoEHjr4LCbjZS2Qxb",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.05",
+    "quoteQty": "-2.8655",
+    "price": "57.309999999999995",
+    "timestamp": "2026-12-06T00:39:21Z",
+    "transactionSignature": "G688k3ft39pKDtjaSCGD6jNdXKaMsDKhgtAHhfY9SsvzwEHth8urhYq2VkPeXLncPmFTLSXY5VTvkqbwoJ8mgAS",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.04",
+    "quoteQty": "-2.294",
+    "price": "57.35",
+    "timestamp": "2026-12-06T00:38:29Z",
+    "transactionSignature": "f5cnzmKpkrsXt4Nk9yFa1bmRZNxuQyDbL9njiEhTfwTieRKqHeXRwyeqSoiBKvh3qy6TYuXcdJxShiC7gEBUw4H",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.08",
+    "quoteQty": "-4.5912",
+    "price": "57.38999999999999",
+    "timestamp": "2026-12-06T00:37:37Z",
+    "transactionSignature": "48NaSoAdYzczBLWaETMPNtXcx1JUax27szMnmWArdDGHxn3WEtPMWsiBAYawUh4cDxfghQCAdi87oDnRQDBognNw",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.04",
+    "quoteQty": "-2.2952",
+    "price": "57.379999999999995",
+    "timestamp": "2026-12-06T00:36:45Z",
+    "transactionSignature": "5uG662HbhsXM9ze255HuRBCy9b9HswpVdMYX6ZC5PhPAo2HEn4zDPX94Yjw2bc3i4qUYQVJknR7kNs71ycDs52gM",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.04",
+    "quoteQty": "-2.3008",
+    "price": "57.52",
+    "timestamp": "2026-12-06T00:35:52Z",
+    "transactionSignature": "kPYJMDXnyHgTrAQzX9AZ28FxL3XJYtt8ysquYdstnza4KoZxi6UUwjWT4WWRx9gTKBz4BkSuJJgAEKeRxozjbjW",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.06",
+    "quoteQty": "-3.4476",
+    "price": "57.46",
+    "timestamp": "2026-12-06T00:34:58Z",
+    "transactionSignature": "5ca6DhjmA2npRWe4rrUhLkxa457tDic8tfSJMJqkBGW8i82WqaPWKmSQaiF12inWSAFcCk6aEA3WLbbhACi9jSaQ",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.09",
+    "quoteQty": "5.1669",
+    "price": "57.410000000000004",
+    "timestamp": "2026-12-06T00:34:04Z",
+    "transactionSignature": "4cqR6zsodtA2eSh7M5DaL5vYDqgjnEdP3uy8GdMNAV1eJTyeDkVdzukbyy3mbdw2RYy4epmd3213dzudbU8GQcVb",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.04",
+    "quoteQty": "2.2956",
+    "price": "57.38999999999999",
+    "timestamp": "2026-12-06T00:33:11Z",
+    "transactionSignature": "5QkNteSzwjDaHqe8Lb8LQoguRr9KBj9nJUwEjYxxd1A8xiC7vjZm6BwAUdLSiqpYC8VMVD4vmQoTCeunjmCg7spR",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.45",
+    "quoteQty": "-25.803",
+    "price": "57.34",
+    "timestamp": "2026-12-06T00:32:27Z",
+    "transactionSignature": "5frG8QPNzwpSWS9Z9vHXvpsT7Vhd6w16qazqcmsPSkMSbwn86y3xp1U5FRgt75QPxLJftcQggBp16cbG8WvU8GKn",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.08",
+    "quoteQty": "4.5872",
+    "price": "57.34",
+    "timestamp": "2026-12-06T00:32:19Z",
+    "transactionSignature": "Uz5ZCWZSictqPyW3GmfrEkKYEGVJYpQ3n1QroZmuuw19dFX8M5SgZVKqnqJ7UjtrZKawfWpetyj5yWpnngbpNVV",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "135",
+    "quoteQty": "-7738.97",
+    "price": "57.3257037037037",
+    "timestamp": "2026-12-06T00:31:33Z",
+    "transactionSignature": "5rQP7mgshGBRBxj95ymoSKPry6uQgEeCgkk4koFjSyhPoyDMJSJDpHdaFEY2Mp4EK1Q8hnQztPccAQw98QusmUir",
+    "instructionType": "ExecuteConditionalOrders"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.54",
+    "quoteQty": "-30.969",
+    "price": "57.35",
+    "timestamp": "2026-12-06T00:31:33Z",
+    "transactionSignature": "5rQP7mgshGBRBxj95ymoSKPry6uQgEeCgkk4koFjSyhPoyDMJSJDpHdaFEY2Mp4EK1Q8hnQztPccAQw98QusmUir",
+    "instructionType": "ExecuteConditionalOrders"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "290.5",
+    "quoteQty": "-16658.9237",
+    "price": "57.3456925989673",
+    "timestamp": "2026-12-06T00:31:33Z",
+    "transactionSignature": "5rQP7mgshGBRBxj95ymoSKPry6uQgEeCgkk4koFjSyhPoyDMJSJDpHdaFEY2Mp4EK1Q8hnQztPccAQw98QusmUir",
+    "instructionType": "ExecuteConditionalOrders"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.08",
+    "quoteQty": "-4.5856",
+    "price": "57.32",
+    "timestamp": "2026-12-06T00:31:26Z",
+    "transactionSignature": "5GcgH9epJW65DfqHKWUF7qCcM95cGgBfdxbnFhPcqUbvirvjCp79SRaqvMCHdZdGBxappyBVDFhYjjVBNVw6sdW4",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.05",
+    "quoteQty": "2.859",
+    "price": "57.18",
+    "timestamp": "2026-12-06T00:30:34Z",
+    "transactionSignature": "35rD16LbAinBgDT95GshqJpbeddGC75UvRzFiAGRHfMx7eYbJDU3dfh6tBYSWaoyvL31K6Lm4h8eLj13imskcTZu",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.02",
+    "quoteQty": "1.1436",
+    "price": "57.18",
+    "timestamp": "2026-12-06T00:29:42Z",
+    "transactionSignature": "CU5HGTv87D2tVZALL6YpMw2Soa3uXpHAJBKYwVbXwe5VxYz441uFk6HYSqCfjXiBa7s77iofFk2TFV7PptzJxwv",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "12",
+    "quoteQty": "-686.16",
+    "price": "57.18",
+    "timestamp": "2026-12-06T00:29:16Z",
+    "transactionSignature": "4JhriiyxvJLNZKndqkHr4wBFf1zebcK5Bc2mrRCPRgGVnqVsETvDzaMGeaT6Kxqvh74NRMLub1muCZTMdEvMBwFM",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.51",
+    "quoteQty": "-29.172",
+    "price": "57.2",
+    "timestamp": "2026-12-06T00:29:10Z",
+    "transactionSignature": "3Fx1TsKj64X3Z8iobCwKZ9qk8KrXAhb266bWGJeuVQqzdLGpbjdSBXbUrUtHRrZc5D6LeZESkPjcFgPKuff7BN54",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.04",
+    "quoteQty": "2.288",
+    "price": "57.199999999999996",
+    "timestamp": "2026-12-06T00:28:51Z",
+    "transactionSignature": "4Z3QMBaSrUb8YUYFqTuBA4hhM8GhPtFa3AGsjVBvY1AF54zZ6Z21BpTqgvJujh2w2Y9fgQmFJQXJbmZik61oB3t1",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-1.46",
+    "quoteQty": "83.585",
+    "price": "57.25",
+    "timestamp": "2026-12-06T00:28:30Z",
+    "transactionSignature": "4UWBLqzCAQrnnxNPapQPWpzX2RwN2SkKjvbqoMnAB9kA4p1sfzVWVxwG5qVifbTMbjB2TVC5d1orbAbAyVES5Z1w",
+    "instructionType": "ExecuteConditionalOrders"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.23",
+    "quoteQty": "13.1675",
+    "price": "57.25",
+    "timestamp": "2026-12-06T00:28:30Z",
+    "transactionSignature": "4UWBLqzCAQrnnxNPapQPWpzX2RwN2SkKjvbqoMnAB9kA4p1sfzVWVxwG5qVifbTMbjB2TVC5d1orbAbAyVES5Z1w",
+    "instructionType": "ExecuteConditionalOrders"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.06",
+    "quoteQty": "-3.4302",
+    "price": "57.17",
+    "timestamp": "2026-12-06T00:28:00Z",
+    "transactionSignature": "5Q88yjUQT2E7fvKjZGVsXKYPym7JhS58pXJ8Tp2LkukKJLvKNrNmK2gdDfmEBMmABeFx1cspQctxs2idY4YBVfqr",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.06",
+    "quoteQty": "-3.4314",
+    "price": "57.190000000000005",
+    "timestamp": "2026-12-06T00:27:08Z",
+    "transactionSignature": "3LDFVkndD1DuAacHAKCuMR84G93dDRmfSrhLR9TcW36bAnsPpyHitTQBsxuQk1XhcP8Qii3FSr7N8vqbNEaHySBR",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "2.07",
+    "quoteQty": "-118.4247",
+    "price": "57.21000000000001",
+    "timestamp": "2026-12-06T00:26:21Z",
+    "transactionSignature": "4A8i1SnsRkw2sNa2uU7KmKPoSv6UGsw1rmyoYvirigLi5GXCSm9VEuG1KhGj8MXTHaEEJcXvazwW6g3nkuEvvhdB",
+    "instructionType": "LiquidateViaMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.06",
+    "quoteQty": "-3.4296",
+    "price": "57.160000000000004",
+    "timestamp": "2026-12-06T00:26:16Z",
+    "transactionSignature": "uZRwomJ2qo8bGQRNKP7udvEGrGkSmW5Ptjwg74G7RDcksx8EN91WbQQT6c3yhsVx5HV8grSXLXVE4UMtzuKj3DM",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "18.32",
+    "quoteQty": "-1046.4384",
+    "price": "57.12",
+    "timestamp": "2026-12-06T00:26:07Z",
+    "transactionSignature": "2dG9Fmps8xkcmW1JnAKDTQShDvzQdmLWnYToi7mx4XQNS5buZvogcMr8DbdjYBcymn6Zm4DSJBxX95KAuNvLS2wh",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.02",
+    "quoteQty": "1.1416",
+    "price": "57.08",
+    "timestamp": "2026-12-06T00:25:24Z",
+    "transactionSignature": "8pjDqfsPRLRzADvG9stEeYU9yTm5NeRYB8mWkGenBSKY4RBYQ9KXzR5jPvYVNygPnQWUwz3nrfGr7JTVMBZMo67",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-10.34",
+    "quoteQty": "589.6902",
+    "price": "57.03",
+    "timestamp": "2026-12-06T00:24:58Z",
+    "transactionSignature": "5Cc4XgHAam3F1v2N5YX5GDUeCp75LAgKn9Q4yT2CUJnnSZBecTPuLNXqyw7qF1RF5TZsdR578LqtcbjJyCFoU4TY",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.06",
+    "quoteQty": "3.423",
+    "price": "57.050000000000004",
+    "timestamp": "2026-12-06T00:24:33Z",
+    "transactionSignature": "4wUHGt3WV6Mzw9HMNa5JkKbX9iXjPApFkBcs83s2B9iZEYDxpHKbY2wuUK75gvBQBEbyrSwYEW6tVaV1pHjbmHEV",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.07",
+    "quoteQty": "3.99",
+    "price": "57",
+    "timestamp": "2026-12-06T00:23:40Z",
+    "transactionSignature": "3AhfqmEEQKAq13zdFvVNgi9RKCimAY4XWfxJCdoDn4RUz1ygAS1wqTba72nPiKwaeNYZuaLkiXFfXt8Md4WyUG6m",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.04",
+    "quoteQty": "-2.2796",
+    "price": "56.989999999999995",
+    "timestamp": "2026-12-06T00:22:48Z",
+    "transactionSignature": "1TMBDN96s4WQeCZ5akK8U1CNtjJJUEydSaFvwArBMAXjnxp27aHk16qdQtjM5nFDwxhGXxHdM1UafnRoV7trB9u",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.04",
+    "quoteQty": "2.28",
+    "price": "56.99999999999999",
+    "timestamp": "2026-12-06T00:21:55Z",
+    "transactionSignature": "2ttSXr3ffX8hvzhrM3GvqRtrQ4qZnJcdkfbECBvAmu6HxyezTQDkYcYHFytnrEVzTw7SrHikXqkiu9Ue9RkXf7sj",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.05",
+    "quoteQty": "-2.8485",
+    "price": "56.97",
+    "timestamp": "2026-12-06T00:21:05Z",
+    "transactionSignature": "4qCfwvn4bvdUTj6hwstnx1B1imM58GXsL7Bo2xrHyaCLktAtCZDWDr1XU1E4387MQJgb6WwkrNJRYFPZo8CctwfH",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-59.29",
+    "quoteQty": "3380.1229",
+    "price": "57.01",
+    "timestamp": "2026-12-06T00:20:37Z",
+    "transactionSignature": "AfscjrQKehvpbjKsCXkUUnZzVh9AD3qj8zFa4Y9jyBkUA4iBn5LgTQSpep3mkfumG1USXkFp4LmoTp8gD2Tt1QT",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.06",
+    "quoteQty": "3.4218",
+    "price": "57.03000000000001",
+    "timestamp": "2026-12-06T00:20:13Z",
+    "transactionSignature": "27Mqo4r6JDzHZgHmcurHyDAoZaM1azxK5bojwf64oMgwJMV9v1cmDk65RYESQUr7RAgVhDcdo6v8gYnW4ekkTe2y",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.08",
+    "quoteQty": "-4.56",
+    "price": "56.99999999999999",
+    "timestamp": "2026-12-06T00:19:21Z",
+    "transactionSignature": "3V2z3S6JQ1AE9wPMDU9JA4rFXSetbhKcxKRBszvUMT1pTxWdvBWHSmG2DTcPKsv8iwCqySh7gcc7tj97P1t87M5M",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "-0.07",
+    "quoteQty": "3.9879",
+    "price": "56.96999999999999",
+    "timestamp": "2026-12-06T00:18:31Z",
+    "transactionSignature": "38wu95hpXdhqiqXbhwfUNwxh5kG6L9n1XRGJ2YWQLq8GCTdCxe6u9WiwSvxg21g9KsP53pSEP1w1AxrofvQpucwx",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.07",
+    "quoteQty": "-3.9886",
+    "price": "56.98",
+    "timestamp": "2026-12-06T00:17:52Z",
+    "transactionSignature": "TqeLwKNKm4WuNLX14XHc5jC58GYu1t8s7qDVYq44aLyG9cUeCc5XQPCFtUpW4A2bJcHjTfM2fnBudCAbreMx9Cz",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.47",
+    "quoteQty": "-26.7806",
+    "price": "56.980000000000004",
+    "timestamp": "2026-12-06T00:17:52Z",
+    "transactionSignature": "TqeLwKNKm4WuNLX14XHc5jC58GYu1t8s7qDVYq44aLyG9cUeCc5XQPCFtUpW4A2bJcHjTfM2fnBudCAbreMx9Cz",
+    "instructionType": "PlaceMarketOrder"
+   },
+   {
+    "marketSymbol": "SOL",
+    "baseQty": "0.05",
+    "quoteQty": "-2.8495",
+    "price": "56.989999999999995",
+    "timestamp": "2026-12-06T00:17:38Z",
+    "transactionSignature": "uoKsnRKCXnfNTHQ6HuJnYV7qRMSGGtXELA5PrH4xtw6kDShLCdtT15efKQ5dKQg2MCPCQ32v2ZZ2nM6N5S1wS9d",
+    "instructionType": "PlaceMarketOrder"
+   }
+  ],
+  "nextCursor": "b2xkZXIsMTc5NjUxNjI1ODAwMCw0Nzc5NzYxNjUsMTMwLDQ=",
+  "hasMore": true
+ }
+}

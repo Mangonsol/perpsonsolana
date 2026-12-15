@@ -1,0 +1,23 @@
+{
+ "lastDailyHour": "2026-12-15T16",
+ "generatedAt": 1797354038,
+ "results": {
+  "tick": {
+   "ok": true,
+   "docs": 191,
+   "markets": true,
+   "errors": [],
+   "ms": 1335
+  },
+  "risk": {
+   "ok": true,
+   "tier": "public",
+   "groups": 49,
+   "docs": 49,
+   "metaFetched": 0,
+   "solanaNative": 11,
+   "errors": [],
+   "ms": 2363
+  }
+ }
+}

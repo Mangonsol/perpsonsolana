@@ -1,0 +1,46 @@
+{
+ "url": "https://api.imperial.trade/api/v1/stats/summary",
+ "status": 200,
+ "fetchedAt": "2026-12-06T00:43:29.429Z",
+ "body": {
+  "volume24hUsd": "14086722.103751",
+  "volume7dUsd": "130004234.681565",
+  "volumeAllUsd": "698447439.936117",
+  "openInterestUsd": "917727.400428",
+  "activeTraders24h": 1058,
+  "feeRevenue24hUsd": "1321.658855",
+  "venues": [
+   {
+    "venue": "flash",
+    "volumeUsd": "0",
+    "openInterestUsd": "0",
+    "traderCount": 0
+   },
+   {
+    "venue": "gmtrade",
+    "volumeUsd": "0",
+    "openInterestUsd": "0",
+    "traderCount": 0
+   },
+   {
+    "venue": "jupiter",
+    "volumeUsd": "0",
+    "openInterestUsd": "0",
+    "traderCount": 0
+   },
+   {
+    "venue": "phoenix",
+    "volumeUsd": "0",
+    "openInterestUsd": "0",
+    "traderCount": 0
+   },
+   {
+    "venue": "sunrise",
+    "volumeUsd": "14086722.103751",
+    "openInterestUsd": "917727.400428",
+    "traderCount": 1058
+   }
+  ],
+  "asOf": "2026-12-06T00:43:06.024322726Z"
+ }
+}

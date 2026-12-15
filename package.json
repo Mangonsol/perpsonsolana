@@ -1,0 +1,20 @@
+{
+  "name": "perps-on-solana",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "node --test tests/parsers.test.ts tests/risk.test.ts",
+    "probe": "node probes/probe.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "openapps": "^0.0.181"
+  }
+}

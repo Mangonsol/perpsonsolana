@@ -1,0 +1,43 @@
+# Free data pipeline: every 15 minutes, collect Solana perps + CoinGecko data and publish it
+# as JSON on the `data` branch. The site reads https://raw.githubusercontent.com/<repo>/data/*.json
+name: snapshot
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # GitHub may start scheduled runs a few minutes late
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: snapshot
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Restore the previous snapshot (or the committed seed on the first run)
+        run: |
+          mkdir -p out
+          if git fetch --depth=1 origin data 2>/dev/null; then
+            git --work-tree=out checkout FETCH_HEAD -- .
+          else
+            cp data/*.json out/
+          fi
+      - name: Collect
+        env:
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+        run: node scripts/snapshot.ts out
+      - name: Publish to the data branch (one commit, history not kept)
+        if: always()
+        run: |
+          cd out
+          git init -q -b data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "data $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" data

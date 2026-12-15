@@ -1,0 +1,200 @@
+{
+  "constants": {
+    "INGEST": "DxxWRvCpinsYqq2zZSDb1EAvqrSGpM5eWipRqbLju7Pk",
+    "OWNER": "UYR63oaALJwdW2jJvdSbcFSI8h8YfPSo"
+  },
+  "defs": {
+    "ingestOnly": "@user.id == @const.INGEST"
+  },
+  "boundaries": {
+    "egress": [
+      {
+        "id": "market-data",
+        "title": "Solana perps market data",
+        "description": "Public venue APIs, Dune (onchain SQL), DefiLlama and CoinGecko, read-only.",
+        "allow": [
+          "perp-api.phoenix.trade",
+          "perps-api.jup.ag",
+          "solana.gmxapi.io",
+          "gmx-solana-sqd.squids.live",
+          "api.imperial.trade",
+          "v1.fermi.trade",
+          "api.llama.fi",
+          "api.coingecko.com",
+          "pro-api.coingecko.com",
+          "api.dune.com"
+        ],
+        "mode": "locked"
+      }
+    ]
+  },
+  "venues/$venueId": {
+    "rules": {
+      "read": "true",
+      "create": "@def.ingestOnly",
+      "update": "@def.ingestOnly",
+      "delete": "@def.ingestOnly"
+    },
+    "fields": {
+      "name": "String",
+      "kind": "String",
+      "status": "String",
+      "program": "String?",
+      "note": "String?",
+      "closedAt": "String?",
+      "order": "UInt?"
+    }
+  },
+  "live/$venueId": {
+    "rules": {
+      "read": "true",
+      "create": "@def.ingestOnly",
+      "update": "@def.ingestOnly",
+      "delete": "@def.ingestOnly"
+    },
+    "fields": {
+      "vol24h": "Float?",
+      "oi": "Float?",
+      "oiLong": "Float?",
+      "oiShort": "Float?",
+      "trades24h": "UInt?",
+      "traders24h": "UInt?",
+      "markets": "UInt?",
+      "takerFee": "Float?",
+      "volSource": "String?",
+      "oiSource": "String?",
+      "error": "String?",
+      "updatedAt": "UInt"
+    }
+  },
+  "markets/$marketId": {
+    "rules": {
+      "read": "true",
+      "create": "@def.ingestOnly",
+      "update": "@def.ingestOnly",
+      "delete": "@def.ingestOnly"
+    },
+    "fields": {
+      "venueId": "String",
+      "symbol": "String",
+      "asset": "String?",
+      "mark": "Float?",
+      "index": "Float?",
+      "oiUsd": "Float?",
+      "vol24h": "Float?",
+      "funding1h": "Float?",
+      "change24h": "Float?",
+      "changeRef": "String?",
+      "assetClass": "String?",
+      "takerFee": "Float?",
+      "updatedAt": "UInt",
+      "allInCostBps": "Float?"
+    }
+  },
+  "daily/$dayId": {
+    "rules": {
+      "read": "true",
+      "create": "@def.ingestOnly",
+      "update": "@def.ingestOnly",
+      "delete": "@def.ingestOnly"
+    },
+    "fields": {
+      "venueId": "String",
+      "day": "String",
+      "volume": "Float?",
+      "fees": "Float?",
+      "oi": "Float?",
+      "volSource": "String?",
+      "flag": "String?",
+      "updatedAt": "UInt",
+      "oiRef": "Float?",
+      "oiSource": "String?"
+    }
+  },
+  "health/$checkId": {
+    "rules": {
+      "read": "true",
+      "create": "@def.ingestOnly",
+      "update": "@def.ingestOnly",
+      "delete": "@def.ingestOnly"
+    },
+    "fields": {
+      "venueId": "String",
+      "metric": "String",
+      "ours": "Float?",
+      "ref": "Float?",
+      "diffPct": "Float?",
+      "ok": "Bool",
+      "refSource": "String",
+      "checkedAt": "UInt"
+    }
+  },
+  "risk/$symbol": {
+    "rules": {
+      "read": "true",
+      "create": "@def.ingestOnly",
+      "update": "@def.ingestOnly",
+      "delete": "@def.ingestOnly"
+    },
+    "fields": {
+      "symbol": "String",
+      "cgId": "String",
+      "home": "String",
+      "mint": "String?",
+      "spot": "Float?",
+      "spotChange24h": "Float?",
+      "mcap": "Float?",
+      "oiUsd": "Float?",
+      "venueCount": "Int",
+      "dexLiqUsd": "Float?",
+      "dexVol24h": "Float?",
+      "oiToLiq": "Float?",
+      "premPhoenix": "Float?",
+      "premJupiter": "Float?",
+      "premGmtrade": "Float?",
+      "premImperial": "Float?",
+      "premFermi": "Float?",
+      "maxAbsPremBps": "Float?",
+      "spotSource": "String",
+      "liqSource": "String?",
+      "metaAt": "UInt",
+      "cgTier": "String",
+      "updatedAt": "UInt"
+    }
+  },
+  "functions": {
+    "ingestLive": {
+      "auth": "@user.id == @const.OWNER",
+      "entry": "functions/ingestLive.ts",
+      "actAs": "DxxWRvCpinsYqq2zZSDb1EAvqrSGpM5eWipRqbLju7Pk",
+      "timeout": 50
+    },
+    "ingestMarkets": {
+      "auth": "@user.id == @const.OWNER",
+      "entry": "functions/ingestMarkets.ts",
+      "actAs": "DxxWRvCpinsYqq2zZSDb1EAvqrSGpM5eWipRqbLju7Pk",
+      "timeout": 55
+    },
+    "ingestDaily": {
+      "auth": "@user.id == @const.OWNER",
+      "entry": "functions/ingestDaily.ts",
+      "actAs": "DxxWRvCpinsYqq2zZSDb1EAvqrSGpM5eWipRqbLju7Pk",
+      "timeout": 300
+    },
+    "ingestTick": {
+      "auth": "@user.id == @const.OWNER",
+      "entry": "functions/ingestTick.ts",
+      "actAs": "DxxWRvCpinsYqq2zZSDb1EAvqrSGpM5eWipRqbLju7Pk",
+      "timeout": 55
+    },
+    "ingestRisk": {
+      "auth": "@user.id == @const.OWNER",
+      "entry": "functions/ingestRisk.ts",
+      "actAs": "DxxWRvCpinsYqq2zZSDb1EAvqrSGpM5eWipRqbLju7Pk",
+      "timeout": 300,
+      "secrets": [
+        "COINGECKO_API_KEY"
+      ]
+    }
+  }
+}

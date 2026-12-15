@@ -1,0 +1,12 @@
+{
+  "$schema": "https://bounded.sh/schemas/bounded.schema.json",
+  "appId": "49121f692dea25f76a519a81",
+  "name": "perps-on-solana",
+  "environment": "production",
+  "protocol": "realtime_offchain",
+  "policy": "policy.json",
+  "sourcePush": true,
+  "account": {
+    "keySource": "web"
+  }
+}

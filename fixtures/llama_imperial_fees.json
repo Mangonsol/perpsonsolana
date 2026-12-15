@@ -1,0 +1,1066 @@
+{
+ "url": "https://api.llama.fi/summary/fees/imperial",
+ "status": 200,
+ "fetchedAt": "2026-12-06T00:43:30.805Z",
+ "body": {
+  "id": "9300",
+  "name": "Imperial",
+  "address": null,
+  "symbol": "-",
+  "url": "https://imperial.trade",
+  "description": "Imperial is a fully onchain RFQ on Solana with 1 bps of fees and deepest books.",
+  "chain": "Solana",
+  "logo": "https://icons.llamao.fi/icons/protocols/imperial",
+  "audits": "0",
+  "gecko_id": null,
+  "cmcId": null,
+  "category": "Derivatives",
+  "chains": [
+   "Solana"
+  ],
+  "module": "imperial",
+  "twitter": "imperialperps",
+  "dimensions": {
+   "fees": "imperial",
+   "derivatives": "imperial"
+  },
+  "methodology": {
+   "UserFees": "Fees paid by users",
+   "Fees": "Imperial's trading fee on every open and close (0.5 bps of notional until September 22, 2026, 1 bps since), plus any builder fee an integrator adds to orders it submits, as charged on-chain in each fill's log record.",
+   "Revenue": "Imperial's trading fee on every open and close (0.5 bps of notional until September 22, 2026, 1 bps since).",
+   "ProtocolRevenue": "Imperial's trading fee on every open and close (0.5 bps of notional until September 22, 2026, 1 bps since), all kept by the protocol treasury.",
+   "HoldersRevenue": "Fees going to governance token holders",
+   "SupplySideRevenue": "Builder fees paid to the integrators that submitted the orders.",
+   "Volume": "Notional size of every trader fill on Imperial's perp markets (opens, increases and closes), read from the fill record each fill logs on Imperial's Solana program. Liquidations log a different record and are excluded. Each fill counts once."
+  },
+  "misrepresentedTokens": false,
+  "doublecounted": false,
+  "tvlCodePath": null,
+  "defillamaId": "9300",
+  "displayName": "Imperial",
+  "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/dexs/imperial",
+  "forkedFrom": null,
+  "audit_links": null,
+  "github": null,
+  "governanceID": null,
+  "treasury": null,
+  "parentProtocol": null,
+  "previousNames": null,
+  "hallmarks": null,
+  "defaultChartView": null,
+  "breakdownMethodology": {
+   "Fees": {
+    "Trading Fees": "Imperial's fee charged on the notional of each open and close: 0.5 bps until September 22, 2026, 1 bps since.",
+    "Builder Fees To Integrators": "Optional builder fee set by an integrator on orders it submits, capped at 10 bps of notional."
+   },
+   "Revenue": {
+    "Trading Fees": "Imperial's trading fee: 0.5 bps until September 22, 2026, 1 bps since."
+   },
+   "ProtocolRevenue": {
+    "Trading Fees": "Imperial's trading fee: 0.5 bps until September 22, 2026, 1 bps since."
+   },
+   "SupplySideRevenue": {
+    "Builder Fees To Integrators": "Builder fees paid out to integrators."
+   }
+  },
+  "unknownBreakdownMethodology": null,
+  "slug": "imperial",
+  "protocolType": "protocol",
+  "total24h": 2082,
+  "total48hto24h": 2596,
+  "total7d": 12709,
+  "total30d": 34379,
+  "total1y": 45513.36,
+  "annualized1y": 207654.70500000002,
+  "totalAllTime": 45513.36,
+  "totalDataChart": [
+   [
+    1789516800,
+    5.46
+   ],
+   [
+    1789603200,
+    4.36
+   ],
+   [
+    1789689600,
+    7.05
+   ],
+   [
+    1789776000,
+    3.65
+   ],
+   [
+    1789862400,
+    2.84
+   ],
+   [
+    1789948800,
+    41
+   ],
+   [
+    1790035200,
+    19
+   ],
+   [
+    1790121600,
+    55
+   ],
+   [
+    1790208000,
+    67
+   ],
+   [
+    1790294400,
+    15
+   ],
+   [
+    1790380800,
+    12
+   ],
+   [
+    1790467200,
+    12
+   ],
+   [
+    1790553600,
+    46
+   ],
+   [
+    1790640000,
+    174
+   ],
+   [
+    1790726400,
+    200
+   ],
+   [
+    1790812800,
+    202
+   ],
+   [
+    1790899200,
+    210
+   ],
+   [
+    1790985600,
+    74
+   ],
+   [
+    1791072000,
+    141
+   ],
+   [
+    1791158400,
+    147
+   ],
+   [
+    1791244800,
+    232
+   ],
+   [
+    1791331200,
+    380
+   ],
+   [
+    1791417600,
+    339
+   ],
+   [
+    1791504000,
+    128
+   ],
+   [
+    1791590400,
+    86
+   ],
+   [
+    1791676800,
+    164
+   ],
+   [
+    1791763200,
+    287
+   ],
+   [
+    1791849600,
+    153
+   ],
+   [
+    1791936000,
+    181
+   ],
+   [
+    1792022400,
+    145
+   ],
+   [
+    1792108800,
+    137
+   ],
+   [
+    1792195200,
+    45
+   ],
+   [
+    1792281600,
+    116
+   ],
+   [
+    1792368000,
+    150
+   ],
+   [
+    1792454400,
+    540
+   ],
+   [
+    1792540800,
+    603
+   ],
+   [
+    1792627200,
+    324
+   ],
+   [
+    1792713600,
+    284
+   ],
+   [
+    1792800000,
+    278
+   ],
+   [
+    1792886400,
+    208
+   ],
+   [
+    1792972800,
+    342
+   ],
+   [
+    1793059200,
+    488
+   ],
+   [
+    1793145600,
+    304
+   ],
+   [
+    1793232000,
+    580
+   ],
+   [
+    1793318400,
+    747
+   ],
+   [
+    1793404800,
+    427
+   ],
+   [
+    1793491200,
+    456
+   ],
+   [
+    1793577600,
+    454
+   ],
+   [
+    1793664000,
+    511
+   ],
+   [
+    1793750400,
+    607
+   ],
+   [
+    1793836800,
+    837
+   ],
+   [
+    1793923200,
+    438
+   ],
+   [
+    1794009600,
+    551
+   ],
+   [
+    1794096000,
+    701
+   ],
+   [
+    1794182400,
+    1048
+   ],
+   [
+    1794268800,
+    497
+   ],
+   [
+    1794355200,
+    472
+   ],
+   [
+    1794441600,
+    546
+   ],
+   [
+    1794528000,
+    937
+   ],
+   [
+    1794614400,
+    543
+   ],
+   [
+    1794700800,
+    1103
+   ],
+   [
+    1794787200,
+    565
+   ],
+   [
+    1794873600,
+    1135
+   ],
+   [
+    1794960000,
+    820
+   ],
+   [
+    1795046400,
+    931
+   ],
+   [
+    1795132800,
+    1290
+   ],
+   [
+    1795219200,
+    1325
+   ],
+   [
+    1795305600,
+    700
+   ],
+   [
+    1795392000,
+    1591
+   ],
+   [
+    1795478400,
+    981
+   ],
+   [
+    1795564800,
+    2360
+   ],
+   [
+    1795651200,
+    1145
+   ],
+   [
+    1795737600,
+    1154
+   ],
+   [
+    1795824000,
+    1408
+   ],
+   [
+    1795910400,
+    1132
+   ],
+   [
+    1795996800,
+    1813
+   ],
+   [
+    1796083200,
+    1477
+   ],
+   [
+    1796169600,
+    2201
+   ],
+   [
+    1796256000,
+    2596
+   ],
+   [
+    1796342400,
+    2082
+   ]
+  ],
+  "totalDataChartBreakdown": [
+   [
+    1789516800,
+    {
+     "Solana": {
+      "Imperial": 5.46
+     }
+    }
+   ],
+   [
+    1789603200,
+    {
+     "Solana": {
+      "Imperial": 4.36
+     }
+    }
+   ],
+   [
+    1789689600,
+    {
+     "Solana": {
+      "Imperial": 7.05
+     }
+    }
+   ],
+   [
+    1789776000,
+    {
+     "Solana": {
+      "Imperial": 3.65
+     }
+    }
+   ],
+   [
+    1789862400,
+    {
+     "Solana": {
+      "Imperial": 2.84
+     }
+    }
+   ],
+   [
+    1789948800,
+    {
+     "Solana": {
+      "Imperial": 41
+     }
+    }
+   ],
+   [
+    1790035200,
+    {
+     "Solana": {
+      "Imperial": 19
+     }
+    }
+   ],
+   [
+    1790121600,
+    {
+     "Solana": {
+      "Imperial": 55
+     }
+    }
+   ],
+   [
+    1790208000,
+    {
+     "Solana": {
+      "Imperial": 67
+     }
+    }
+   ],
+   [
+    1790294400,
+    {
+     "Solana": {
+      "Imperial": 15
+     }
+    }
+   ],
+   [
+    1790380800,
+    {
+     "Solana": {
+      "Imperial": 12
+     }
+    }
+   ],
+   [
+    1790467200,
+    {
+     "Solana": {
+      "Imperial": 12
+     }
+    }
+   ],
+   [
+    1790553600,
+    {
+     "Solana": {
+      "Imperial": 46
+     }
+    }
+   ],
+   [
+    1790640000,
+    {
+     "Solana": {
+      "Imperial": 174
+     }
+    }
+   ],
+   [
+    1790726400,
+    {
+     "Solana": {
+      "Imperial": 200
+     }
+    }
+   ],
+   [
+    1790812800,
+    {
+     "Solana": {
+      "Imperial": 202
+     }
+    }
+   ],
+   [
+    1790899200,
+    {
+     "Solana": {
+      "Imperial": 210
+     }
+    }
+   ],
+   [
+    1790985600,
+    {
+     "Solana": {
+      "Imperial": 74
+     }
+    }
+   ],
+   [
+    1791072000,
+    {
+     "Solana": {
+      "Imperial": 141
+     }
+    }
+   ],
+   [
+    1791158400,
+    {
+     "Solana": {
+      "Imperial": 147
+     }
+    }
+   ],
+   [
+    1791244800,
+    {
+     "Solana": {
+      "Imperial": 232
+     }
+    }
+   ],
+   [
+    1791331200,
+    {
+     "Solana": {
+      "Imperial": 380
+     }
+    }
+   ],
+   [
+    1791417600,
+    {
+     "Solana": {
+      "Imperial": 339
+     }
+    }
+   ],
+   [
+    1791504000,
+    {
+     "Solana": {
+      "Imperial": 128
+     }
+    }
+   ],
+   [
+    1791590400,
+    {
+     "Solana": {
+      "Imperial": 86
+     }
+    }
+   ],
+   [
+    1791676800,
+    {
+     "Solana": {
+      "Imperial": 164
+     }
+    }
+   ],
+   [
+    1791763200,
+    {
+     "Solana": {
+      "Imperial": 287
+     }
+    }
+   ],
+   [
+    1791849600,
+    {
+     "Solana": {
+      "Imperial": 153
+     }
+    }
+   ],
+   [
+    1791936000,
+    {
+     "Solana": {
+      "Imperial": 181
+     }
+    }
+   ],
+   [
+    1792022400,
+    {
+     "Solana": {
+      "Imperial": 145
+     }
+    }
+   ],
+   [
+    1792108800,
+    {
+     "Solana": {
+      "Imperial": 137
+     }
+    }
+   ],
+   [
+    1792195200,
+    {
+     "Solana": {
+      "Imperial": 45
+     }
+    }
+   ],
+   [
+    1792281600,
+    {
+     "Solana": {
+      "Imperial": 116
+     }
+    }
+   ],
+   [
+    1792368000,
+    {
+     "Solana": {
+      "Imperial": 150
+     }
+    }
+   ],
+   [
+    1792454400,
+    {
+     "Solana": {
+      "Imperial": 540
+     }
+    }
+   ],
+   [
+    1792540800,
+    {
+     "Solana": {
+      "Imperial": 603
+     }
+    }
+   ],
+   [
+    1792627200,
+    {
+     "Solana": {
+      "Imperial": 324
+     }
+    }
+   ],
+   [
+    1792713600,
+    {
+     "Solana": {
+      "Imperial": 284
+     }
+    }
+   ],
+   [
+    1792800000,
+    {
+     "Solana": {
+      "Imperial": 278
+     }
+    }
+   ],
+   [
+    1792886400,
+    {
+     "Solana": {
+      "Imperial": 208
+     }
+    }
+   ],
+   [
+    1792972800,
+    {
+     "Solana": {
+      "Imperial": 342
+     }
+    }
+   ],
+   [
+    1793059200,
+    {
+     "Solana": {
+      "Imperial": 488
+     }
+    }
+   ],
+   [
+    1793145600,
+    {
+     "Solana": {
+      "Imperial": 304
+     }
+    }
+   ],
+   [
+    1793232000,
+    {
+     "Solana": {
+      "Imperial": 580
+     }
+    }
+   ],
+   [
+    1793318400,
+    {
+     "Solana": {
+      "Imperial": 747
+     }
+    }
+   ],
+   [
+    1793404800,
+    {
+     "Solana": {
+      "Imperial": 427
+     }
+    }
+   ],
+   [
+    1793491200,
+    {
+     "Solana": {
+      "Imperial": 456
+     }
+    }
+   ],
+   [
+    1793577600,
+    {
+     "Solana": {
+      "Imperial": 454
+     }
+    }
+   ],
+   [
+    1793664000,
+    {
+     "Solana": {
+      "Imperial": 511
+     }
+    }
+   ],
+   [
+    1793750400,
+    {
+     "Solana": {
+      "Imperial": 607
+     }
+    }
+   ],
+   [
+    1793836800,
+    {
+     "Solana": {
+      "Imperial": 837
+     }
+    }
+   ],
+   [
+    1793923200,
+    {
+     "Solana": {
+      "Imperial": 438
+     }
+    }
+   ],
+   [
+    1794009600,
+    {
+     "Solana": {
+      "Imperial": 551
+     }
+    }
+   ],
+   [
+    1794096000,
+    {
+     "Solana": {
+      "Imperial": 701
+     }
+    }
+   ],
+   [
+    1794182400,
+    {
+     "Solana": {
+      "Imperial": 1048
+     }
+    }
+   ],
+   [
+    1794268800,
+    {
+     "Solana": {
+      "Imperial": 497
+     }
+    }
+   ],
+   [
+    1794355200,
+    {
+     "Solana": {
+      "Imperial": 472
+     }
+    }
+   ],
+   [
+    1794441600,
+    {
+     "Solana": {
+      "Imperial": 546
+     }
+    }
+   ],
+   [
+    1794528000,
+    {
+     "Solana": {
+      "Imperial": 937
+     }
+    }
+   ],
+   [
+    1794614400,
+    {
+     "Solana": {
+      "Imperial": 543
+     }
+    }
+   ],
+   [
+    1794700800,
+    {
+     "Solana": {
+      "Imperial": 1103
+     }
+    }
+   ],
+   [
+    1794787200,
+    {
+     "Solana": {
+      "Imperial": 565
+     }
+    }
+   ],
+   [
+    1794873600,
+    {
+     "Solana": {
+      "Imperial": 1135
+     }
+    }
+   ],
+   [
+    1794960000,
+    {
+     "Solana": {
+      "Imperial": 820
+     }
+    }
+   ],
+   [
+    1795046400,
+    {
+     "Solana": {
+      "Imperial": 931
+     }
+    }
+   ],
+   [
+    1795132800,
+    {
+     "Solana": {
+      "Imperial": 1290
+     }
+    }
+   ],
+   [
+    1795219200,
+    {
+     "Solana": {
+      "Imperial": 1325
+     }
+    }
+   ],
+   [
+    1795305600,
+    {
+     "Solana": {
+      "Imperial": 700
+     }
+    }
+   ],
+   [
+    1795392000,
+    {
+     "Solana": {
+      "Imperial": 1591
+     }
+    }
+   ],
+   [
+    1795478400,
+    {
+     "Solana": {
+      "Imperial": 981
+     }
+    }
+   ],
+   [
+    1795564800,
+    {
+     "Solana": {
+      "Imperial": 2360
+     }
+    }
+   ],
+   [
+    1795651200,
+    {
+     "Solana": {
+      "Imperial": 1145
+     }
+    }
+   ],
+   [
+    1795737600,
+    {
+     "Solana": {
+      "Imperial": 1154
+     }
+    }
+   ],
+   [
+    1795824000,
+    {
+     "Solana": {
+      "Imperial": 1408
+     }
+    }
+   ],
+   [
+    1795910400,
+    {
+     "Solana": {
+      "Imperial": 1132
+     }
+    }
+   ],
+   [
+    1795996800,
+    {
+     "Solana": {
+      "Imperial": 1813
+     }
+    }
+   ],
+   [
+    1796083200,
+    {
+     "Solana": {
+      "Imperial": 1477
+     }
+    }
+   ],
+   [
+    1796169600,
+    {
+     "Solana": {
+      "Imperial": 2201
+     }
+    }
+   ],
+   [
+    1796256000,
+    {
+     "Solana": {
+      "Imperial": 2596
+     }
+    }
+   ],
+   [
+    1796342400,
+    {
+     "Solana": {
+      "Imperial": 2082
+     }
+    }
+   ]
+  ],
+  "hasLabelBreakdown": true,
+  "change_1d": -19.8,
+  "chainBreakdown": {
+   "Solana": {
+    "total24h": 2082,
+    "total48hto24h": 2596,
+    "totalLastFullDay": 2082,
+    "total7d": 12709,
+    "total14dto7d": 9256,
+    "total30d": 34379,
+    "total60dto30d": 9696,
+    "total1y": 45513.36,
+    "annualized1y": 207654.70500000002,
+    "total7DaysAgo": 1154,
+    "total30DaysAgo": 607,
+    "totalAllTime": 45513.36,
+    "average1y": 568.917,
+    "monthlyAverage1y": 17317.83348,
+    "change_1d": -19.8,
+    "change_7d": 80.42,
+    "change_1m": 243,
+    "change_7dover7d": 37.31,
+    "change_30dover30d": 254.57
+   }
+  }
+ }
+}

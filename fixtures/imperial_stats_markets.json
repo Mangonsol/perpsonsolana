@@ -1,0 +1,1658 @@
+{
+ "url": "https://api.imperial.trade/api/v1/stats/markets",
+ "status": 200,
+ "fetchedAt": "2026-12-06T00:43:29.841Z",
+ "body": {
+  "period": "24h",
+  "rows": [
+   {
+    "symbol": "BTC",
+    "volumeUsd": "5858219.522395",
+    "openInterestUsd": "88274.053851",
+    "longOiUsd": "62452.881929",
+    "shortOiUsd": "25821.171922",
+    "traderCount": 61,
+    "positionCount": 62,
+    "byVenue": {
+     "armadaUsd": "5858219.522395",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "ZEC",
+    "volumeUsd": "4801533.512125",
+    "openInterestUsd": "7501.41757",
+    "longOiUsd": "3612.638492",
+    "shortOiUsd": "3888.779078",
+    "traderCount": 16,
+    "positionCount": 16,
+    "byVenue": {
+     "armadaUsd": "4801533.512125",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "SOL",
+    "volumeUsd": "1426116.496471",
+    "openInterestUsd": "412990.636359",
+    "longOiUsd": "261090.599376",
+    "shortOiUsd": "151900.036983",
+    "traderCount": 44,
+    "positionCount": 46,
+    "byVenue": {
+     "armadaUsd": "1426116.496471",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "HYPE",
+    "volumeUsd": "665335.748189",
+    "openInterestUsd": "17185.053658",
+    "longOiUsd": "16801.523456",
+    "shortOiUsd": "383.530202",
+    "traderCount": 26,
+    "positionCount": 26,
+    "byVenue": {
+     "armadaUsd": "665335.748189",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "SPY",
+    "volumeUsd": "448217.464156",
+    "openInterestUsd": "6735.36301",
+    "longOiUsd": "2976.047157",
+    "shortOiUsd": "3759.315853",
+    "traderCount": 14,
+    "positionCount": 14,
+    "byVenue": {
+     "armadaUsd": "448217.464156",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "ETH",
+    "volumeUsd": "336230.628851",
+    "openInterestUsd": "16220.426462",
+    "longOiUsd": "6403.993852",
+    "shortOiUsd": "9816.43261",
+    "traderCount": 19,
+    "positionCount": 19,
+    "byVenue": {
+     "armadaUsd": "336230.628851",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "XAU",
+    "volumeUsd": "148427.617606",
+    "openInterestUsd": "21308.499725",
+    "longOiUsd": "17308.599091",
+    "shortOiUsd": "3999.900634",
+    "traderCount": 10,
+    "positionCount": 10,
+    "byVenue": {
+     "armadaUsd": "148427.617606",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "QQQ",
+    "volumeUsd": "76963.780857",
+    "openInterestUsd": "942.419964",
+    "longOiUsd": "942.419964",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "76963.780857",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "US500",
+    "volumeUsd": "56037.575405",
+    "openInterestUsd": "14430.682699",
+    "longOiUsd": "8955.835069",
+    "shortOiUsd": "5474.84763",
+    "traderCount": 15,
+    "positionCount": 15,
+    "byVenue": {
+     "armadaUsd": "56037.575405",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "GOOGL",
+    "volumeUsd": "44852.000474",
+    "openInterestUsd": "3957.265079",
+    "longOiUsd": "657.28656",
+    "shortOiUsd": "3299.978519",
+    "traderCount": 4,
+    "positionCount": 4,
+    "byVenue": {
+     "armadaUsd": "44852.000474",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "AMZN",
+    "volumeUsd": "27350.418007",
+    "openInterestUsd": "681.210394",
+    "longOiUsd": "0",
+    "shortOiUsd": "681.210394",
+    "traderCount": 3,
+    "positionCount": 3,
+    "byVenue": {
+     "armadaUsd": "27350.418007",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "ANT",
+    "volumeUsd": "25996.379625",
+    "openInterestUsd": "28646.506116",
+    "longOiUsd": "2954.283365",
+    "shortOiUsd": "25692.222751",
+    "traderCount": 11,
+    "positionCount": 11,
+    "byVenue": {
+     "armadaUsd": "25996.379625",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "XRP",
+    "volumeUsd": "21159.647173",
+    "openInterestUsd": "560.301303",
+    "longOiUsd": "199.377152",
+    "shortOiUsd": "360.924151",
+    "traderCount": 5,
+    "positionCount": 5,
+    "byVenue": {
+     "armadaUsd": "21159.647173",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "NEAR",
+    "volumeUsd": "18351.791289",
+    "openInterestUsd": "15777.566863",
+    "longOiUsd": "15743.075443",
+    "shortOiUsd": "34.49142",
+    "traderCount": 13,
+    "positionCount": 13,
+    "byVenue": {
+     "armadaUsd": "18351.791289",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "LINK",
+    "volumeUsd": "13469.266312",
+    "openInterestUsd": "4015.931449",
+    "longOiUsd": "4009.460845",
+    "shortOiUsd": "6.470604",
+    "traderCount": 3,
+    "positionCount": 3,
+    "byVenue": {
+     "armadaUsd": "13469.266312",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "BNB",
+    "volumeUsd": "12990.168993",
+    "openInterestUsd": "407.103895",
+    "longOiUsd": "123.396957",
+    "shortOiUsd": "283.706938",
+    "traderCount": 7,
+    "positionCount": 7,
+    "byVenue": {
+     "armadaUsd": "12990.168993",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "AAPL",
+    "volumeUsd": "12830.686603",
+    "openInterestUsd": "82306.69792",
+    "longOiUsd": "79706.93442",
+    "shortOiUsd": "2599.7635",
+    "traderCount": 3,
+    "positionCount": 3,
+    "byVenue": {
+     "armadaUsd": "12830.686603",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "BRENTOIL",
+    "volumeUsd": "11412.645634",
+    "openInterestUsd": "5928.76876",
+    "longOiUsd": "5928.76876",
+    "shortOiUsd": "0",
+    "traderCount": 3,
+    "positionCount": 3,
+    "byVenue": {
+     "armadaUsd": "11412.645634",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "DOGE",
+    "volumeUsd": "8776.953498",
+    "openInterestUsd": "1223.49295",
+    "longOiUsd": "380.939869",
+    "shortOiUsd": "842.553081",
+    "traderCount": 15,
+    "positionCount": 15,
+    "byVenue": {
+     "armadaUsd": "8776.953498",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "JUP",
+    "volumeUsd": "7969.266345",
+    "openInterestUsd": "216.137907",
+    "longOiUsd": "216.137907",
+    "shortOiUsd": "0",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "7969.266345",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "TSLA",
+    "volumeUsd": "7116.118958",
+    "openInterestUsd": "1438.624408",
+    "longOiUsd": "430.04333",
+    "shortOiUsd": "1008.581078",
+    "traderCount": 7,
+    "positionCount": 7,
+    "byVenue": {
+     "armadaUsd": "7116.118958",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "LIT",
+    "volumeUsd": "6593.390362",
+    "openInterestUsd": "102.885988",
+    "longOiUsd": "102.885988",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "6593.390362",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "SUI",
+    "volumeUsd": "5181.309658",
+    "openInterestUsd": "126.675734",
+    "longOiUsd": "38.035881",
+    "shortOiUsd": "88.639853",
+    "traderCount": 5,
+    "positionCount": 5,
+    "byVenue": {
+     "armadaUsd": "5181.309658",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "USDJPY",
+    "volumeUsd": "4999.764501",
+    "openInterestUsd": "60225.547146",
+    "longOiUsd": "59998.287652",
+    "shortOiUsd": "227.259494",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "4999.764501",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "WLD",
+    "volumeUsd": "4375.067643",
+    "openInterestUsd": "0",
+    "longOiUsd": "0",
+    "shortOiUsd": "0",
+    "traderCount": 0,
+    "positionCount": 0,
+    "byVenue": {
+     "armadaUsd": "4375.067643",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "SKHYNIXUSD",
+    "volumeUsd": "4004.208206",
+    "openInterestUsd": "41.3294",
+    "longOiUsd": "0",
+    "shortOiUsd": "41.3294",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "4004.208206",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "STRK",
+    "volumeUsd": "2834.349432",
+    "openInterestUsd": "249.5",
+    "longOiUsd": "249.5",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "2834.349432",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "XMR",
+    "volumeUsd": "2815.298894",
+    "openInterestUsd": "74.642304",
+    "longOiUsd": "74.642304",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "2815.298894",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "NVDA",
+    "volumeUsd": "2789.825182",
+    "openInterestUsd": "12963.826281",
+    "longOiUsd": "12262.689977",
+    "shortOiUsd": "701.136304",
+    "traderCount": 7,
+    "positionCount": 7,
+    "byVenue": {
+     "armadaUsd": "2789.825182",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "PAXG",
+    "volumeUsd": "2777.563076",
+    "openInterestUsd": "1415.316728",
+    "longOiUsd": "104.559993",
+    "shortOiUsd": "1310.756735",
+    "traderCount": 3,
+    "positionCount": 3,
+    "byVenue": {
+     "armadaUsd": "2777.563076",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "SNDK",
+    "volumeUsd": "1625.406623",
+    "openInterestUsd": "224.630685",
+    "longOiUsd": "153.377945",
+    "shortOiUsd": "71.25274",
+    "traderCount": 8,
+    "positionCount": 8,
+    "byVenue": {
+     "armadaUsd": "1625.406623",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "ADA",
+    "volumeUsd": "1617.242453",
+    "openInterestUsd": "0",
+    "longOiUsd": "0",
+    "shortOiUsd": "0",
+    "traderCount": 0,
+    "positionCount": 0,
+    "byVenue": {
+     "armadaUsd": "1617.242453",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "UNI",
+    "volumeUsd": "1523.518938",
+    "openInterestUsd": "143.065844",
+    "longOiUsd": "0",
+    "shortOiUsd": "143.065844",
+    "traderCount": 4,
+    "positionCount": 4,
+    "byVenue": {
+     "armadaUsd": "1523.518938",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "US100",
+    "volumeUsd": "1359.658632",
+    "openInterestUsd": "874.550211",
+    "longOiUsd": "0",
+    "shortOiUsd": "874.550211",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "1359.658632",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "VARIATIONAL",
+    "volumeUsd": "1355.936897",
+    "openInterestUsd": "1985.988061",
+    "longOiUsd": "1493.113928",
+    "shortOiUsd": "492.874133",
+    "traderCount": 4,
+    "positionCount": 5,
+    "byVenue": {
+     "armadaUsd": "1355.936897",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "1000SHIB",
+    "volumeUsd": "1114.344611",
+    "openInterestUsd": "0",
+    "longOiUsd": "0",
+    "shortOiUsd": "0",
+    "traderCount": 0,
+    "positionCount": 0,
+    "byVenue": {
+     "armadaUsd": "1114.344611",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "TRX",
+    "volumeUsd": "1107.469583",
+    "openInterestUsd": "414.896387",
+    "longOiUsd": "0",
+    "shortOiUsd": "414.896387",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "1107.469583",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "AAVE",
+    "volumeUsd": "1042.931441",
+    "openInterestUsd": "18.185793",
+    "longOiUsd": "18.185793",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "1042.931441",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "VVV",
+    "volumeUsd": "1028.331084",
+    "openInterestUsd": "438.92035",
+    "longOiUsd": "438.92035",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "1028.331084",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "EWY",
+    "volumeUsd": "1022.320117",
+    "openInterestUsd": "0",
+    "longOiUsd": "0",
+    "shortOiUsd": "0",
+    "traderCount": 0,
+    "positionCount": 0,
+    "byVenue": {
+     "armadaUsd": "1022.320117",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "XAG",
+    "volumeUsd": "999.530384",
+    "openInterestUsd": "2281.087121",
+    "longOiUsd": "2281.087121",
+    "shortOiUsd": "0",
+    "traderCount": 4,
+    "positionCount": 4,
+    "byVenue": {
+     "armadaUsd": "999.530384",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "AVAX",
+    "volumeUsd": "782.859875",
+    "openInterestUsd": "1921.392477",
+    "longOiUsd": "1921.392477",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "782.859875",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "MSFT",
+    "volumeUsd": "713.303397",
+    "openInterestUsd": "1211.606238",
+    "longOiUsd": "1135.153092",
+    "shortOiUsd": "76.453146",
+    "traderCount": 3,
+    "positionCount": 3,
+    "byVenue": {
+     "armadaUsd": "713.303397",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "LTC",
+    "volumeUsd": "704.495501",
+    "openInterestUsd": "0",
+    "longOiUsd": "0",
+    "shortOiUsd": "0",
+    "traderCount": 0,
+    "positionCount": 0,
+    "byVenue": {
+     "armadaUsd": "704.495501",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "DOT",
+    "volumeUsd": "559.60583",
+    "openInterestUsd": "559.60583",
+    "longOiUsd": "0",
+    "shortOiUsd": "559.60583",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "559.60583",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "ENA",
+    "volumeUsd": "498.262677",
+    "openInterestUsd": "547.229479",
+    "longOiUsd": "499.99788",
+    "shortOiUsd": "47.231599",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "498.262677",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "CRWD",
+    "volumeUsd": "498.053812",
+    "openInterestUsd": "498.053812",
+    "longOiUsd": "498.053812",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "498.053812",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "NOW",
+    "volumeUsd": "438.016495",
+    "openInterestUsd": "0",
+    "longOiUsd": "0",
+    "shortOiUsd": "0",
+    "traderCount": 0,
+    "positionCount": 0,
+    "byVenue": {
+     "armadaUsd": "438.016495",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "PUMP",
+    "volumeUsd": "383.9745",
+    "openInterestUsd": "0",
+    "longOiUsd": "0",
+    "shortOiUsd": "0",
+    "traderCount": 0,
+    "positionCount": 0,
+    "byVenue": {
+     "armadaUsd": "383.9745",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "ARB",
+    "volumeUsd": "337.371313",
+    "openInterestUsd": "136.849503",
+    "longOiUsd": "133.823529",
+    "shortOiUsd": "3.025974",
+    "traderCount": 4,
+    "positionCount": 4,
+    "byVenue": {
+     "armadaUsd": "337.371313",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "ZK",
+    "volumeUsd": "318.33887",
+    "openInterestUsd": "0",
+    "longOiUsd": "0",
+    "shortOiUsd": "0",
+    "traderCount": 0,
+    "positionCount": 0,
+    "byVenue": {
+     "armadaUsd": "318.33887",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "SOXL",
+    "volumeUsd": "307.454182",
+    "openInterestUsd": "78.427719",
+    "longOiUsd": "71.122762",
+    "shortOiUsd": "7.304957",
+    "traderCount": 5,
+    "positionCount": 5,
+    "byVenue": {
+     "armadaUsd": "307.454182",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "MSTR",
+    "volumeUsd": "280.568577",
+    "openInterestUsd": "0",
+    "longOiUsd": "0",
+    "shortOiUsd": "0",
+    "traderCount": 0,
+    "positionCount": 0,
+    "byVenue": {
+     "armadaUsd": "280.568577",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "WTI",
+    "volumeUsd": "259.692784",
+    "openInterestUsd": "37438.166509",
+    "longOiUsd": "32801.160427",
+    "shortOiUsd": "4637.006082",
+    "traderCount": 15,
+    "positionCount": 15,
+    "byVenue": {
+     "armadaUsd": "259.692784",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "TAO",
+    "volumeUsd": "239.613233",
+    "openInterestUsd": "1089.397957",
+    "longOiUsd": "1089.397957",
+    "shortOiUsd": "0",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "239.613233",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "CRV",
+    "volumeUsd": "128.871329",
+    "openInterestUsd": "128.871329",
+    "longOiUsd": "128.871329",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "128.871329",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "JTO",
+    "volumeUsd": "116.934865",
+    "openInterestUsd": "181.679705",
+    "longOiUsd": "181.679705",
+    "shortOiUsd": "0",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "116.934865",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "EURUSD",
+    "volumeUsd": "110.408655",
+    "openInterestUsd": "7396.5228",
+    "longOiUsd": "7396.5228",
+    "shortOiUsd": "0",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "110.408655",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "WLFI",
+    "volumeUsd": "100.999584",
+    "openInterestUsd": "112.991694",
+    "longOiUsd": "100.999584",
+    "shortOiUsd": "11.99211",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "100.999584",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "ORDI",
+    "volumeUsd": "99",
+    "openInterestUsd": "99",
+    "longOiUsd": "99",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "99",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "OP",
+    "volumeUsd": "87.145595",
+    "openInterestUsd": "151.356343",
+    "longOiUsd": "5.535886",
+    "shortOiUsd": "145.820457",
+    "traderCount": 4,
+    "positionCount": 4,
+    "byVenue": {
+     "armadaUsd": "87.145595",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "STONK",
+    "volumeUsd": "58.233672",
+    "openInterestUsd": "19.323816",
+    "longOiUsd": "19.323816",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "58.233672",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "FARTCOIN",
+    "volumeUsd": "56.88464",
+    "openInterestUsd": "16.796988",
+    "longOiUsd": "16.796988",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "56.88464",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "MET",
+    "volumeUsd": "51.43773",
+    "openInterestUsd": "19.553597",
+    "longOiUsd": "19.553597",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "51.43773",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "DRAM",
+    "volumeUsd": "48.740247",
+    "openInterestUsd": "48.676845",
+    "longOiUsd": "44.450532",
+    "shortOiUsd": "4.226313",
+    "traderCount": 3,
+    "positionCount": 3,
+    "byVenue": {
+     "armadaUsd": "48.740247",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "XTEN",
+    "volumeUsd": "45.697893",
+    "openInterestUsd": "75.123229",
+    "longOiUsd": "75.123229",
+    "shortOiUsd": "0",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "45.697893",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "ASTER",
+    "volumeUsd": "45.259399",
+    "openInterestUsd": "16.110023",
+    "longOiUsd": "16.110023",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "45.259399",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "MU",
+    "volumeUsd": "44.470716",
+    "openInterestUsd": "25.418728",
+    "longOiUsd": "0",
+    "shortOiUsd": "25.418728",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "44.470716",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "HBAR",
+    "volumeUsd": "39.467475",
+    "openInterestUsd": "21.93448",
+    "longOiUsd": "21.93448",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "39.467475",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "USELESS",
+    "volumeUsd": "30.121725",
+    "openInterestUsd": "8861.712625",
+    "longOiUsd": "8861.712625",
+    "shortOiUsd": "0",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "30.121725",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "FET",
+    "volumeUsd": "20.949668",
+    "openInterestUsd": "20.949668",
+    "longOiUsd": "20.949668",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "20.949668",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "SPX",
+    "volumeUsd": "19.920852",
+    "openInterestUsd": "19.920852",
+    "longOiUsd": "19.920852",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "19.920852",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "INJ",
+    "volumeUsd": "10.817618",
+    "openInterestUsd": "10.817618",
+    "longOiUsd": "10.817618",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "10.817618",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "COIN",
+    "volumeUsd": "7.491475",
+    "openInterestUsd": "65.543688",
+    "longOiUsd": "0",
+    "shortOiUsd": "65.543688",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "7.491475",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "BB",
+    "volumeUsd": "0",
+    "openInterestUsd": "11074.984455",
+    "longOiUsd": "10176.159875",
+    "shortOiUsd": "898.82458",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "AERO",
+    "volumeUsd": "0",
+    "openInterestUsd": "8810.7104",
+    "longOiUsd": "8810.7104",
+    "shortOiUsd": "0",
+    "traderCount": 2,
+    "positionCount": 3,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "CBRS",
+    "volumeUsd": "0",
+    "openInterestUsd": "6514.570321",
+    "longOiUsd": "6514.570321",
+    "shortOiUsd": "0",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "MRNA",
+    "volumeUsd": "0",
+    "openInterestUsd": "4000",
+    "longOiUsd": "0",
+    "shortOiUsd": "4000",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "IWM",
+    "volumeUsd": "0",
+    "openInterestUsd": "2999.997",
+    "longOiUsd": "2999.997",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "USDCHF",
+    "volumeUsd": "0",
+    "openInterestUsd": "2679.096546",
+    "longOiUsd": "0",
+    "shortOiUsd": "2679.096546",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "MORPHO",
+    "volumeUsd": "0",
+    "openInterestUsd": "1500",
+    "longOiUsd": "1500",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "ONDO",
+    "volumeUsd": "0",
+    "openInterestUsd": "1308.182076",
+    "longOiUsd": "1308.182076",
+    "shortOiUsd": "0",
+    "traderCount": 3,
+    "positionCount": 3,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "STRC",
+    "volumeUsd": "0",
+    "openInterestUsd": "1285.048984",
+    "longOiUsd": "0",
+    "shortOiUsd": "1285.048984",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "XCU",
+    "volumeUsd": "0",
+    "openInterestUsd": "1056.5821",
+    "longOiUsd": "0",
+    "shortOiUsd": "1056.5821",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "NBIS",
+    "volumeUsd": "0",
+    "openInterestUsd": "999.802961",
+    "longOiUsd": "999.802961",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "AUDUSD",
+    "volumeUsd": "0",
+    "openInterestUsd": "994.23",
+    "longOiUsd": "994.23",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "SPCX",
+    "volumeUsd": "0",
+    "openInterestUsd": "394.961566",
+    "longOiUsd": "224.961566",
+    "shortOiUsd": "170",
+    "traderCount": 4,
+    "positionCount": 4,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "QNT",
+    "volumeUsd": "0",
+    "openInterestUsd": "249.419912",
+    "longOiUsd": "249.419912",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "AMD",
+    "volumeUsd": "0",
+    "openInterestUsd": "249.3",
+    "longOiUsd": "249.3",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "BE",
+    "volumeUsd": "0",
+    "openInterestUsd": "234.67",
+    "longOiUsd": "234.67",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "PLTR",
+    "volumeUsd": "0",
+    "openInterestUsd": "93.074914",
+    "longOiUsd": "3.28491",
+    "shortOiUsd": "89.790004",
+    "traderCount": 3,
+    "positionCount": 3,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "ORCL",
+    "volumeUsd": "0",
+    "openInterestUsd": "54.766488",
+    "longOiUsd": "54.766488",
+    "shortOiUsd": "0",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "META",
+    "volumeUsd": "0",
+    "openInterestUsd": "52.647663",
+    "longOiUsd": "39.704623",
+    "shortOiUsd": "12.94304",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "PYTH",
+    "volumeUsd": "0",
+    "openInterestUsd": "49.984406",
+    "longOiUsd": "49.984406",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "SKR",
+    "volumeUsd": "0",
+    "openInterestUsd": "45",
+    "longOiUsd": "45",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "WIF",
+    "volumeUsd": "0",
+    "openInterestUsd": "39.978444",
+    "longOiUsd": "39.978444",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "STABLECOINX",
+    "volumeUsd": "0",
+    "openInterestUsd": "29.842096",
+    "longOiUsd": "0",
+    "shortOiUsd": "29.842096",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "TUR30",
+    "volumeUsd": "0",
+    "openInterestUsd": "29.6424",
+    "longOiUsd": "0",
+    "shortOiUsd": "29.6424",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "PENGU",
+    "volumeUsd": "0",
+    "openInterestUsd": "20.959419",
+    "longOiUsd": "20.959419",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "ANSEM",
+    "volumeUsd": "0",
+    "openInterestUsd": "20.015897",
+    "longOiUsd": "20",
+    "shortOiUsd": "0.015897",
+    "traderCount": 2,
+    "positionCount": 2,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "GRASS",
+    "volumeUsd": "0",
+    "openInterestUsd": "18.057616",
+    "longOiUsd": "18.057616",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "1000BONK",
+    "volumeUsd": "0",
+    "openInterestUsd": "16",
+    "longOiUsd": "16",
+    "shortOiUsd": "0",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   },
+   {
+    "symbol": "CRCL",
+    "volumeUsd": "0",
+    "openInterestUsd": "11.41479",
+    "longOiUsd": "0",
+    "shortOiUsd": "11.41479",
+    "traderCount": 1,
+    "positionCount": 1,
+    "byVenue": {
+     "armadaUsd": "0",
+     "jupiterUsd": "0",
+     "flashUsd": "0",
+     "phoenixUsd": "0",
+     "gmtradeUsd": "0"
+    }
+   }
+  ]
+ }
+}

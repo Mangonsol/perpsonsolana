@@ -1,0 +1,201 @@
+{
+ "url": "https://v1.fermi.trade/config",
+ "status": 200,
+ "fetchedAt": "2026-12-06T00:44:52.360Z",
+ "body": {
+  "version": 1,
+  "generated_ts_ms": 1796517892388,
+  "mode": "mainnet",
+  "cluster": "mainnet-beta",
+  "rpc_url": "https://beta.helius-rpc.com/?api-key=%3Credacted%3E",
+  "program_id": "FRMiX94PWHbndvySq8xyRx185GvPeggUeKaLmZgVdd4",
+  "group": "2mDvxS4A6bJyR3RjLwvBWeNuFvCAaQ26ss7w1jUChRse",
+  "group_num": 1,
+  "authority_state": "B26BWduuUnojTFmyMK3mP19Gs4wdgcEVMM7xEQMrtbvU",
+  "ctm_signer": "6s8nfTaY2gpiH1AnvZSqc71ucJTshSvvHoUCfUPPdQMs",
+  "admins": {
+   "group_admin": "C6McwyLwidpExcbdK28JDPU4LSXD1WDyXNdPnZewd6Wo",
+   "security_admin": "HUkCAMm2CRfgvxPXUdGgNHqY8gkV65cwkSP5k2HU9wi5"
+  },
+  "queue_mode": "v5",
+  "address_lookup_tables": [],
+  "tokens": {
+   "0": {
+    "token_index": 0,
+    "symbol": "USDC",
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "bank": "147eAzRXsDhNnL1We6qDXN7XfDrRVJvLszp59v1XnEXv",
+    "vault": "HwA5W62F4vGrAetTuGHs8GiRc8cDwB4ignXLZnbNsHUA",
+    "oracle": "Dpw1EAVrSB1ibxiDQyTAW6Zip3J4Btk2x4SgApQCeFbX",
+    "mint_info": "56ksrBAeKCPdpwgtEBdTtjzmvuTZZ8wByyPjU1Lr1u7J",
+    "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "decimals": 6,
+    "collateral_weight": {
+     "init_asset_weight": "1",
+     "maint_asset_weight": "1",
+     "init_liab_weight": "1.80000000000000071054",
+     "maint_liab_weight": "1.39999999999999857891"
+    }
+   },
+   "USDC": {
+    "token_index": 0,
+    "symbol": "USDC",
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "bank": "147eAzRXsDhNnL1We6qDXN7XfDrRVJvLszp59v1XnEXv",
+    "vault": "HwA5W62F4vGrAetTuGHs8GiRc8cDwB4ignXLZnbNsHUA",
+    "oracle": "Dpw1EAVrSB1ibxiDQyTAW6Zip3J4Btk2x4SgApQCeFbX",
+    "mint_info": "56ksrBAeKCPdpwgtEBdTtjzmvuTZZ8wByyPjU1Lr1u7J",
+    "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "decimals": 6,
+    "collateral_weight": {
+     "init_asset_weight": "1",
+     "maint_asset_weight": "1",
+     "init_liab_weight": "1.80000000000000071054",
+     "maint_liab_weight": "1.39999999999999857891"
+    }
+   }
+  },
+  "markets": [
+   {
+    "market_index": 0,
+    "name": "SOL-PERP",
+    "base_symbol": "SOL",
+    "quote_symbol": "USDC",
+    "perp_market": "2jUszh9DyyAEFUvDR9mRLYEprLoC9w6pgpYRQVGoMPRM",
+    "bids": "CXKCPKH2DNks4D2nT5t4tHsj8xh3n9FJEq6TVhCVDtdM",
+    "asks": "C2hyQhp9oQECFPQwjGUMBGAXSY96yrvYWGfUpecvJKLe",
+    "event_queue": "9TMUoCYcqwaeY7UidexCRnXqafjNR9seg1PF1pPy9ZJZ",
+    "oracle": "7UVimffxr9ow1uXYxsr4LHAcV58mLzhmwaeKvJ1pjLiE",
+    "settle_token_index": 0,
+    "base_mint": "So11111111111111111111111111111111111111112",
+    "quote_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "base_decimals": 5,
+    "quote_decimals": 6,
+    "base_lot_size": "100",
+    "quote_lot_size": "1",
+    "fees": {
+     "maker_fee": "-0.00050000002374872565",
+     "taker_fee": "0.00100000004749745131",
+     "maker_fee_bps": -5.0000002374872565,
+     "taker_fee_bps": 10.000000474974513,
+     "net_protocol_fee_bps": 5.0000002374872565
+    },
+    "risk": {
+     "maint_base_asset_weight": "0.98000001907348632813",
+     "init_base_asset_weight": "0.97500002384185791016",
+     "maint_base_liab_weight": "1.01999998092651367188",
+     "init_base_liab_weight": "1.02499997615814208984",
+     "maint_unsettled_pnl_asset_weight": "0.20000000298023223877",
+     "init_unsettled_pnl_asset_weight": "0.20000000298023223877"
+    },
+    "execution_queue": {
+     "address": "2qzZteLYcn5nWGnhoZDTBjDPnPHSF7CAS8VJfq2s8Jko",
+     "direct_pool": "GYomPovq6CXZ4sdSf7dSJ4v7NEE8Ki4Wwv42W7ytD7Fz",
+     "layout_version": 7,
+     "capacity": 1024,
+     "replay_cache_capacity": 512,
+     "bytes": 119000,
+     "soft_limit": 0,
+     "gap_wait_slots": 0
+    }
+   },
+   {
+    "market_index": 1,
+    "name": "ETH-PERP",
+    "base_symbol": "ETH",
+    "quote_symbol": "USDC",
+    "perp_market": "6DefNnu4epthsW4HG6oiFQE3uF1W6YbGLAtKqYfqj1TY",
+    "bids": "ALdK3AWq9Ym2TqBbsew1zjreN3MR5J1HNwE1fGASsGeL",
+    "asks": "BVtpJ3PdG7rJ7zS1mC2SgvJ69cyJwR3RP9YqYDrLbmfv",
+    "event_queue": "58rMkcrWNmNM61iexT31Thkw4XREXu5gM9K1sXAbP8KM",
+    "oracle": "6FfFYAvU9TQATyADwLfCDPKzkcuGuEWP6NNCyZCexR2F",
+    "settle_token_index": 0,
+    "base_mint": null,
+    "quote_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "base_decimals": 6,
+    "quote_decimals": 6,
+    "base_lot_size": "100",
+    "quote_lot_size": "10",
+    "fees": {
+     "maker_fee": "-0.00050000002374872565",
+     "taker_fee": "0.00100000004749745131",
+     "maker_fee_bps": -5.0000002374872565,
+     "taker_fee_bps": 10.000000474974513,
+     "net_protocol_fee_bps": 5.0000002374872565
+    },
+    "risk": {
+     "maint_base_asset_weight": "0.98000001907348632813",
+     "init_base_asset_weight": "0.97500002384185791016",
+     "maint_base_liab_weight": "1.01999998092651367188",
+     "init_base_liab_weight": "1.02499997615814208984",
+     "maint_unsettled_pnl_asset_weight": "0.20000000298023223877",
+     "init_unsettled_pnl_asset_weight": "0.20000000298023223877"
+    },
+    "execution_queue": {
+     "address": "2L27coMt2RXQLFhqgvFmhA1q6EBt8j9BLRNaJQ5nERD6",
+     "direct_pool": "qmjH9HKmvaMZcoi5FPb8pUYdmbtLxizAMh5WYDKi1nq",
+     "layout_version": 7,
+     "capacity": 1024,
+     "replay_cache_capacity": 512,
+     "bytes": 119000,
+     "soft_limit": 0,
+     "gap_wait_slots": 0
+    }
+   },
+   {
+    "market_index": 2,
+    "name": "BTC-PERP",
+    "base_symbol": "BTC",
+    "quote_symbol": "USDC",
+    "perp_market": "BBWb85XLqJNKUCA9Ma7yvEWLQKhpK7mTUhBJxFSgfL8N",
+    "bids": "7Ud5Eim6AxXupuSngvXKXsMdYj51k1xTRQpcDHB5196M",
+    "asks": "Gh6JZSWKEb9u55Vt5NUPj6VWTtodRYZG8VV4YoEYSEYi",
+    "event_queue": "DVqPiCuFyy2kZKUVwk1NY93cy9HY6ojRPqe9oco4JmXW",
+    "oracle": "4ffwrWMb9YcmJnP3EmL3JfUAAz5ivnYEPDq6bN1mYnbq",
+    "settle_token_index": 0,
+    "base_mint": null,
+    "quote_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "base_decimals": 6,
+    "quote_decimals": 6,
+    "base_lot_size": "100",
+    "quote_lot_size": "100",
+    "fees": {
+     "maker_fee": "-0.00050000002374872565",
+     "taker_fee": "0.00100000004749745131",
+     "maker_fee_bps": -5.0000002374872565,
+     "taker_fee_bps": 10.000000474974513,
+     "net_protocol_fee_bps": 5.0000002374872565
+    },
+    "risk": {
+     "maint_base_asset_weight": "0.98000001907348632813",
+     "init_base_asset_weight": "0.97500002384185791016",
+     "maint_base_liab_weight": "1.01999998092651367188",
+     "init_base_liab_weight": "1.02499997615814208984",
+     "maint_unsettled_pnl_asset_weight": "0.20000000298023223877",
+     "init_unsettled_pnl_asset_weight": "0.20000000298023223877"
+    },
+    "execution_queue": {
+     "address": "J22zX4ZZH8xUKekv21MG9PVkEBKgNttPa2hEtb6u4TLe",
+     "direct_pool": "8hBAM13QVwH6ko97JTVNVtKRSprQyPGYrd1zVydYGzt8",
+     "layout_version": 7,
+     "capacity": 1024,
+     "replay_cache_capacity": 512,
+     "bytes": 119000,
+     "soft_limit": 0,
+     "gap_wait_slots": 0
+    }
+   }
+  ],
+  "endpoints": {
+   "config": "http://10.164.0.2:9191/config",
+   "bootstrap": "http://10.164.0.2:9191/state/bootstrap",
+   "markets": "http://10.164.0.2:9191/state/markets",
+   "market": "http://10.164.0.2:9191/state/markets/:market",
+   "full_state": "http://10.164.0.2:9191/state/full?view=confirmed",
+   "relay_intent": "http://127.0.0.1:9191/ingest/relay-intent",
+   "bridge_health": "http://127.0.0.1:9192/healthz",
+   "relayer_grpc": "0.0.0.0:9190",
+   "engine_health": "http://0.0.0.0:9193/healthz"
+  }
+ }
+}

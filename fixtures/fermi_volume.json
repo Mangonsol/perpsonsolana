@@ -1,0 +1,66 @@
+{
+ "url": "https://v1.fermi.trade/api/volume?start_timestamp=1796431492&end_timestamp=1796517892&limit=1000&cursor=0",
+ "status": 200,
+ "fetchedAt": "2026-12-06T00:44:52.543Z",
+ "body": {
+  "version": 1,
+  "generated_ts_ms": 1796517892580,
+  "start_timestamp": 1796431492,
+  "end_timestamp": 1796517892,
+  "volume_in_quote_units": 360538.18337081146,
+  "dailyVolume": 360538.18337081146,
+  "total_base_ui": 615.6709999999995,
+  "total_quote_ui": 360538.18337081146,
+  "total_trades": 389,
+  "unique_users": 2,
+  "scanned_trades": 44246,
+  "volume_reporting_scale": {
+   "markets": [
+    "0",
+    "1",
+    "2"
+   ],
+   "quote_ui_multiplier": 1,
+   "forward_start_ts_ms": 1781798306061,
+   "forward_start_timestamp": 1781798306,
+   "scale_end_markets": [
+    "0"
+   ],
+   "scale_end_ts_ms": 1783799286446,
+   "scale_end_timestamp": 1783799286
+  },
+  "markets": [
+   {
+    "market": "0",
+    "name": "SOL-PERP",
+    "base_symbol": "SOL",
+    "quote_symbol": "USDC",
+    "total_base_ui": 615.4089999999999,
+    "total_quote_ui": 348956.42574583145,
+    "total_trades": 294,
+    "users": 2
+   },
+   {
+    "market": "2",
+    "name": "BTC-PERP",
+    "base_symbol": "BTC",
+    "quote_symbol": "USDC",
+    "total_base_ui": 0.2619999999999998,
+    "total_quote_ui": 11581.757624980071,
+    "total_trades": 95,
+    "users": 2
+   }
+  ],
+  "sources": {
+   "harness_ok": true,
+   "harness_error": null,
+   "stats_mtime_ms": 1789150730126.02,
+   "audit_ingested_this_refresh": 0,
+   "audit_load_error": null,
+   "audit_save_error": null,
+   "audit_total_trades_seen": 43824,
+   "audit_last_ingest_ts_ms": 1796475875043,
+   "audit_last_checkpoint_ts_ms": 1796517878421
+  }
+ }
+}

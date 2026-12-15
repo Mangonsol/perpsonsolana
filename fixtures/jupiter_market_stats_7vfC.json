@@ -1,0 +1,12 @@
+{
+ "url": "https://perps-api.jup.ag/v1/market-stats?mint=7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+ "status": 200,
+ "fetchedAt": "2026-12-06T00:44:53.227Z",
+ "body": {
+  "price": "1338.24209957",
+  "priceChange24H": "-4.645238320976747",
+  "priceHigh24H": "1421.256442",
+  "priceLow24H": "1243.53500005",
+  "volume": "26747779.21"
+ }
+}

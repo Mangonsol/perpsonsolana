@@ -1,0 +1,6 @@
+{
+ "url": "https://api.llama.fi/summary/fees/fermi",
+ "status": 400,
+ "fetchedAt": "2026-12-06T00:43:30.980Z",
+ "body": "Fees for fermi not found, please visit /overview/fees to see available protocols"
+}

@@ -1,0 +1,91 @@
+{
+ "url": "https://api.imperial.trade/api/v1/stats/volume",
+ "status": 200,
+ "fetchedAt": "2026-12-06T00:43:30.299Z",
+ "body": {
+  "period": "7d",
+  "grouping": "day",
+  "rows": [
+   {
+    "timestamp": "2026-11-29T00:00:00Z",
+    "totalUsd": "11464307.60797",
+    "jupiterUsd": "0",
+    "flashUsd": "0",
+    "phoenixUsd": "0",
+    "gmtradeUsd": "0",
+    "sunriseUsd": "11464307.60797",
+    "tradeCount": 5900
+   },
+   {
+    "timestamp": "2026-11-30T00:00:00Z",
+    "totalUsd": "18392329.986516",
+    "jupiterUsd": "0",
+    "flashUsd": "0",
+    "phoenixUsd": "0",
+    "gmtradeUsd": "0",
+    "sunriseUsd": "18392329.986516",
+    "tradeCount": 6872
+   },
+   {
+    "timestamp": "2026-12-01T00:00:00Z",
+    "totalUsd": "14896509.868263",
+    "jupiterUsd": "0",
+    "flashUsd": "0",
+    "phoenixUsd": "0",
+    "gmtradeUsd": "0",
+    "sunriseUsd": "14896509.868263",
+    "tradeCount": 7722
+   },
+   {
+    "timestamp": "2026-12-02T00:00:00Z",
+    "totalUsd": "22043340.993531",
+    "jupiterUsd": "0",
+    "flashUsd": "0",
+    "phoenixUsd": "0",
+    "gmtradeUsd": "0",
+    "sunriseUsd": "22043340.993531",
+    "tradeCount": 9699
+   },
+   {
+    "timestamp": "2026-12-03T00:00:00Z",
+    "totalUsd": "26992209.284457",
+    "jupiterUsd": "0",
+    "flashUsd": "0",
+    "phoenixUsd": "0",
+    "gmtradeUsd": "0",
+    "sunriseUsd": "26992209.284457",
+    "tradeCount": 10947
+   },
+   {
+    "timestamp": "2026-12-04T00:00:00Z",
+    "totalUsd": "21365537.815234",
+    "jupiterUsd": "0",
+    "flashUsd": "0",
+    "phoenixUsd": "0",
+    "gmtradeUsd": "0",
+    "sunriseUsd": "21365537.815234",
+    "tradeCount": 11158
+   },
+   {
+    "timestamp": "2026-12-05T00:00:00Z",
+    "totalUsd": "14706861.349245",
+    "jupiterUsd": "0",
+    "flashUsd": "0",
+    "phoenixUsd": "0",
+    "gmtradeUsd": "0",
+    "sunriseUsd": "14706861.349245",
+    "tradeCount": 11462
+   },
+   {
+    "timestamp": "2026-12-06T00:00:00Z",
+    "totalUsd": "143385.293465",
+    "jupiterUsd": "0",
+    "flashUsd": "0",
+    "phoenixUsd": "0",
+    "gmtradeUsd": "0",
+    "sunriseUsd": "143385.293465",
+    "tradeCount": 220
+   }
+  ]
+ }
+}

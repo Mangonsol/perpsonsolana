@@ -1,0 +1,1919 @@
+{
+ "url": "https://api.imperial.trade/api/v1/funding-rates",
+ "status": 200,
+ "fetchedAt": "2026-12-06T00:43:30.390Z",
+ "body": {
+  "rows": [
+   {
+    "symbol": "1000BONK",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.00034848,
+     "shortFundingRatePerHourPercent": 0.00034848,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "AAPL",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0005764353239566522,
+     "shortFundingRatePerHourPercent": -0.0005764353239566522,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00039852,
+     "shortFundingRatePerHourPercent": -0.00039852,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "AAVE",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0012950012950012951,
+     "shortFundingRatePerHourPercent": 0.0012950012950012951,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00113148,
+     "shortFundingRatePerHourPercent": -0.00113148,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ADA",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.003700541234086002,
+     "shortFundingRatePerHourPercent": 0.003700541234086002,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "AERO",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.004520832668856781,
+     "shortFundingRatePerHourPercent": 0.004520832668856781,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.000999,
+     "shortFundingRatePerHourPercent": -0.000999,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "AMAT",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.00037433747111166463,
+     "shortFundingRatePerHourPercent": 0.00037433747111166463,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "AMD",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0009462226894620031,
+     "shortFundingRatePerHourPercent": 0.0009462226894620031,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00045863999999999996,
+     "shortFundingRatePerHourPercent": -0.00045863999999999996,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "AMZN",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0002869846046894319,
+     "shortFundingRatePerHourPercent": -0.0002869846046894319,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00039815999999999994,
+     "shortFundingRatePerHourPercent": -0.00039815999999999994,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ANSEM",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.01845025320226393,
+     "shortFundingRatePerHourPercent": 0.01845025320226393,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00029988,
+     "shortFundingRatePerHourPercent": -0.00029988,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ANT",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0006221323586593048,
+     "shortFundingRatePerHourPercent": -0.0006221323586593048,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00061956,
+     "shortFundingRatePerHourPercent": -0.00061956,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ARB",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0009698380370478132,
+     "shortFundingRatePerHourPercent": -0.0009698380370478132,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00109728,
+     "shortFundingRatePerHourPercent": -0.00109728,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ARM",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0005151477345975506,
+     "shortFundingRatePerHourPercent": 0.0005151477345975506,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ASML",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ASTER",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.00250884,
+     "shortFundingRatePerHourPercent": 0.00250884,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "AUDUSD",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "AVAX",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0011232,
+     "shortFundingRatePerHourPercent": -0.0011232,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "AVGO",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.00020714134350497976,
+     "shortFundingRatePerHourPercent": 0.00020714134350497976,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "BABA",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "BB",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00038088000000000005,
+     "shortFundingRatePerHourPercent": -0.00038088000000000005,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "BE",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00036108,
+     "shortFundingRatePerHourPercent": -0.00036108,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "BNB",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0012451858777089582,
+     "shortFundingRatePerHourPercent": -0.0012451858777089582,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.00080388,
+     "shortFundingRatePerHourPercent": 0.00080388,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "BP",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0032489368478240506,
+     "shortFundingRatePerHourPercent": -0.0032489368478240506,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "BRENTOIL",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00039888000000000006,
+     "shortFundingRatePerHourPercent": -0.00039888000000000006,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "BTC",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0012497685613775224,
+     "shortFundingRatePerHourPercent": -0.0012497685613775224,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00110952,
+     "shortFundingRatePerHourPercent": -0.00110952,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "CBRS",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0007989100641707781,
+     "shortFundingRatePerHourPercent": 0.0007989100641707781,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00033408,
+     "shortFundingRatePerHourPercent": -0.00033408,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "CHIP",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.018963410909535156,
+     "shortFundingRatePerHourPercent": 0.018963410909535156,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "COIN",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.003243522773391985,
+     "shortFundingRatePerHourPercent": 0.003243522773391985,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00819936,
+     "shortFundingRatePerHourPercent": -0.00819936,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "CRCL",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.005133927986692339,
+     "shortFundingRatePerHourPercent": -0.005133927986692339,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.01332684,
+     "shortFundingRatePerHourPercent": -0.01332684,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "CRDO",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0005371797790570354,
+     "shortFundingRatePerHourPercent": 0.0005371797790570354,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "CRM",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0003091445648579682,
+     "shortFundingRatePerHourPercent": 0.0003091445648579682,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "CRV",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.00021519526092696824,
+     "shortFundingRatePerHourPercent": 0.00021519526092696824,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0011966400000000001,
+     "shortFundingRatePerHourPercent": -0.0011966400000000001,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "CRWD",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0004768463123608203,
+     "shortFundingRatePerHourPercent": -0.0004768463123608203,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.00144468,
+     "shortFundingRatePerHourPercent": 0.00144468,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "CRWV",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.001166678439405712,
+     "shortFundingRatePerHourPercent": 0.001166678439405712,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "CSCO",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0005733465306329629,
+     "shortFundingRatePerHourPercent": -0.0005733465306329629,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "DELL",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0007428800988479479,
+     "shortFundingRatePerHourPercent": 0.0007428800988479479,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "DOGE",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0016159521544377056,
+     "shortFundingRatePerHourPercent": -0.0016159521544377056,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0011664,
+     "shortFundingRatePerHourPercent": -0.0011664,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "DOT",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00121788,
+     "shortFundingRatePerHourPercent": -0.00121788,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "DRAM",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0015328800000000001,
+     "shortFundingRatePerHourPercent": -0.0015328800000000001,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "DRV",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.00870803821473645,
+     "shortFundingRatePerHourPercent": 0.00870803821473645,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ENA",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0008158530026142319,
+     "shortFundingRatePerHourPercent": -0.0008158530026142319,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00060012,
+     "shortFundingRatePerHourPercent": -0.00060012,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ETH",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.001271408271632638,
+     "shortFundingRatePerHourPercent": -0.001271408271632638,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00109512,
+     "shortFundingRatePerHourPercent": -0.00109512,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "EURUSD",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "FARTCOIN",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.011011533202544438,
+     "shortFundingRatePerHourPercent": 0.011011533202544438,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00118908,
+     "shortFundingRatePerHourPercent": -0.00118908,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "FET",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.00734599643194459,
+     "shortFundingRatePerHourPercent": 0.00734599643194459,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.00231336,
+     "shortFundingRatePerHourPercent": 0.00231336,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "FIL",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.000690092197988914,
+     "shortFundingRatePerHourPercent": 0.000690092197988914,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "GBPUSD",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "GOOGL",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00039779999999999997,
+     "shortFundingRatePerHourPercent": -0.00039779999999999997,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "GRASS",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00094464,
+     "shortFundingRatePerHourPercent": -0.00094464,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "HBAR",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00142812,
+     "shortFundingRatePerHourPercent": -0.00142812,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "HOOD",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0012314842429664978,
+     "shortFundingRatePerHourPercent": 0.0012314842429664978,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "HYPE",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0013019706767494602,
+     "shortFundingRatePerHourPercent": -0.0013019706767494602,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00105012,
+     "shortFundingRatePerHourPercent": -0.00105012,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "IBM",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.000202790362648921,
+     "shortFundingRatePerHourPercent": -0.000202790362648921,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "INJ",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.00549936,
+     "shortFundingRatePerHourPercent": 0.00549936,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "INTC",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "IREN",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0021798686599636854,
+     "shortFundingRatePerHourPercent": 0.0021798686599636854,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "IWM",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00039743999999999994,
+     "shortFundingRatePerHourPercent": -0.00039743999999999994,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "JTO",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.006443298969072164,
+     "shortFundingRatePerHourPercent": 0.006443298969072164,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0011394,
+     "shortFundingRatePerHourPercent": -0.0011394,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "JUP",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.007591066128733073,
+     "shortFundingRatePerHourPercent": 0.007591066128733073,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00132336,
+     "shortFundingRatePerHourPercent": -0.00132336,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "KLAC",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0001875444732100953,
+     "shortFundingRatePerHourPercent": 0.0001875444732100953,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "LINK",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0006166148560209424,
+     "shortFundingRatePerHourPercent": 0.0006166148560209424,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.0009219600000000001,
+     "shortFundingRatePerHourPercent": 0.0009219600000000001,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "LIT",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.001297610354425289,
+     "shortFundingRatePerHourPercent": -0.001297610354425289,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0012272399999999999,
+     "shortFundingRatePerHourPercent": -0.0012272399999999999,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "LLY",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0005065153915447459,
+     "shortFundingRatePerHourPercent": -0.0005065153915447459,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "LTC",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0016229127142832727,
+     "shortFundingRatePerHourPercent": 0.0016229127142832727,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "MEGA",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0018506696175235504,
+     "shortFundingRatePerHourPercent": -0.0018506696175235504,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "MET",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.012577200048822164,
+     "shortFundingRatePerHourPercent": 0.012577200048822164,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00066996,
+     "shortFundingRatePerHourPercent": -0.00066996,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "META",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.00004002885675786051,
+     "shortFundingRatePerHourPercent": -0.00004002885675786051,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00009756000000000001,
+     "shortFundingRatePerHourPercent": -0.00009756000000000001,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "METADAO",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.030169029545285407,
+     "shortFundingRatePerHourPercent": -0.030169029545285407,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "MON",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "MORPHO",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.007464605770159131,
+     "shortFundingRatePerHourPercent": 0.007464605770159131,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00093888,
+     "shortFundingRatePerHourPercent": -0.00093888,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "MRNA",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.002487104146261834,
+     "shortFundingRatePerHourPercent": -0.002487104146261834,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00040968000000000005,
+     "shortFundingRatePerHourPercent": -0.00040968000000000005,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "MRVL",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0007346127901201624,
+     "shortFundingRatePerHourPercent": 0.0007346127901201624,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "MSFT",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0002012062426164273,
+     "shortFundingRatePerHourPercent": -0.0002012062426164273,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00037944000000000004,
+     "shortFundingRatePerHourPercent": -0.00037944000000000004,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "MSTR",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.004917697278016548,
+     "shortFundingRatePerHourPercent": 0.004917697278016548,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "MU",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.001898991292617121,
+     "shortFundingRatePerHourPercent": 0.001898991292617121,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00085788,
+     "shortFundingRatePerHourPercent": -0.00085788,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "NBIS",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0028043512676120047,
+     "shortFundingRatePerHourPercent": 0.0028043512676120047,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00805068,
+     "shortFundingRatePerHourPercent": -0.00805068,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "NEAR",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.001240870736722683,
+     "shortFundingRatePerHourPercent": -0.001240870736722683,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00089028,
+     "shortFundingRatePerHourPercent": -0.00089028,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "NET",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0014877145940097435,
+     "shortFundingRatePerHourPercent": -0.0014877145940097435,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "NFLX",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0005627135467369104,
+     "shortFundingRatePerHourPercent": -0.0005627135467369104,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "NVDA",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0004118301532738836,
+     "shortFundingRatePerHourPercent": 0.0004118301532738836,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00165996,
+     "shortFundingRatePerHourPercent": -0.00165996,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ONDO",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.001833395406579764,
+     "shortFundingRatePerHourPercent": 0.001833395406579764,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.0005652,
+     "shortFundingRatePerHourPercent": 0.0005652,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "OP",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00081864,
+     "shortFundingRatePerHourPercent": -0.00081864,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "OPEN",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.00024493827160493824,
+     "shortFundingRatePerHourPercent": -0.00024493827160493824,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ORCA",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.004414308301234097,
+     "shortFundingRatePerHourPercent": 0.004414308301234097,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ORCL",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00017892000000000003,
+     "shortFundingRatePerHourPercent": -0.00017892000000000003,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ORDI",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00124236,
+     "shortFundingRatePerHourPercent": -0.00124236,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ORE",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0004236709033757004,
+     "shortFundingRatePerHourPercent": -0.0004236709033757004,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "PANW",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "PAXG",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0011991600000000001,
+     "shortFundingRatePerHourPercent": -0.0011991600000000001,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "PEARL",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0026481167399978692,
+     "shortFundingRatePerHourPercent": -0.0026481167399978692,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "PENGU",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0010400399999999999,
+     "shortFundingRatePerHourPercent": -0.0010400399999999999,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "PLTR",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0007225715490599646,
+     "shortFundingRatePerHourPercent": -0.0007225715490599646,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0004194,
+     "shortFundingRatePerHourPercent": -0.0004194,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "PONS",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.001187789523696401,
+     "shortFundingRatePerHourPercent": -0.001187789523696401,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "PUMP",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.000657689009935946,
+     "shortFundingRatePerHourPercent": -0.000657689009935946,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "PYTH",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00127296,
+     "shortFundingRatePerHourPercent": -0.00127296,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "QCOM",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0003405283682100291,
+     "shortFundingRatePerHourPercent": 0.0003405283682100291,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "QNT",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00023292,
+     "shortFundingRatePerHourPercent": -0.00023292,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "QQQ",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.00012209450046126488,
+     "shortFundingRatePerHourPercent": -0.00012209450046126488,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "RAY",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.012991388601144696,
+     "shortFundingRatePerHourPercent": 0.012991388601144696,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "RENDER",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.00789421748569173,
+     "shortFundingRatePerHourPercent": 0.00789421748569173,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "SHAZ",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0008994380972062311,
+     "shortFundingRatePerHourPercent": 0.0008994380972062311,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "SKHY",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0020929329755093084,
+     "shortFundingRatePerHourPercent": 0.0020929329755093084,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "SKHYNIXUSD",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0017096400000000001,
+     "shortFundingRatePerHourPercent": -0.0017096400000000001,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "SKR",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0010926,
+     "shortFundingRatePerHourPercent": -0.0010926,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "SNDK",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0029326381513308224,
+     "shortFundingRatePerHourPercent": 0.0029326381513308224,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00417348,
+     "shortFundingRatePerHourPercent": -0.00417348,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "SNOW",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0005991607117349795,
+     "shortFundingRatePerHourPercent": -0.0005991607117349795,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "SOL",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.00134666046799938,
+     "shortFundingRatePerHourPercent": -0.00134666046799938,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0011556,
+     "shortFundingRatePerHourPercent": -0.0011556,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "SOXL",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.004297841349031542,
+     "shortFundingRatePerHourPercent": 0.004297841349031542,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0010346399999999999,
+     "shortFundingRatePerHourPercent": -0.0010346399999999999,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "SPCX",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00039383999999999996,
+     "shortFundingRatePerHourPercent": -0.00039383999999999996,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "SPX",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.00957996,
+     "shortFundingRatePerHourPercent": 0.00957996,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "SPY",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.00028530059111098866,
+     "shortFundingRatePerHourPercent": -0.00028530059111098866,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00040176000000000003,
+     "shortFundingRatePerHourPercent": -0.00040176000000000003,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "STABLECOINX",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00014256,
+     "shortFundingRatePerHourPercent": -0.00014256,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "STONK",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.001516208548439607,
+     "shortFundingRatePerHourPercent": -0.001516208548439607,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0004446,
+     "shortFundingRatePerHourPercent": -0.0004446,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "STRC",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.00912816,
+     "shortFundingRatePerHourPercent": 0.00912816,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "STRK",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.01656144,
+     "shortFundingRatePerHourPercent": 0.01656144,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "SUI",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0017422115492145332,
+     "shortFundingRatePerHourPercent": 0.0017422115492145332,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.0014688000000000001,
+     "shortFundingRatePerHourPercent": 0.0014688000000000001,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "TAO",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0001887366818873668,
+     "shortFundingRatePerHourPercent": -0.0001887366818873668,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.002997,
+     "shortFundingRatePerHourPercent": 0.002997,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "TLT",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0006217358865953744,
+     "shortFundingRatePerHourPercent": -0.0006217358865953744,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "TRX",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.000027864855451062254,
+     "shortFundingRatePerHourPercent": -0.000027864855451062254,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00050004,
+     "shortFundingRatePerHourPercent": -0.00050004,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "TSLA",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.000025030539979485844,
+     "shortFundingRatePerHourPercent": 0.000025030539979485844,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0004967999999999999,
+     "shortFundingRatePerHourPercent": -0.0004967999999999999,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "TSM",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.00004885106063168179,
+     "shortFundingRatePerHourPercent": -0.00004885106063168179,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "TUR30",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00038951999999999997,
+     "shortFundingRatePerHourPercent": -0.00038951999999999997,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "TXN",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.006468765239825697,
+     "shortFundingRatePerHourPercent": -0.006468765239825697,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "UNI",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.000668736565560067,
+     "shortFundingRatePerHourPercent": 0.000668736565560067,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00116028,
+     "shortFundingRatePerHourPercent": -0.00116028,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "US100",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.00009935999999999998,
+     "shortFundingRatePerHourPercent": 0.00009935999999999998,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "US500",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00029844,
+     "shortFundingRatePerHourPercent": -0.00029844,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "USDCHF",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "USDJPY",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0001709528969622773,
+     "shortFundingRatePerHourPercent": -0.0001709528969622773,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "USELESS",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0006037200000000001,
+     "shortFundingRatePerHourPercent": -0.0006037200000000001,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "VARIATIONAL",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "VIRTUAL",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.009030960480989367,
+     "shortFundingRatePerHourPercent": 0.009030960480989367,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "VVV",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.014433798397489771,
+     "shortFundingRatePerHourPercent": -0.014433798397489771,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00991512,
+     "shortFundingRatePerHourPercent": -0.00991512,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "WIF",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00108792,
+     "shortFundingRatePerHourPercent": -0.00108792,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "WLD",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.007757417701827831,
+     "shortFundingRatePerHourPercent": 0.007757417701827831,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "WLFI",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": -0.049910760000000005,
+     "shortFundingRatePerHourPercent": 0.049910760000000005,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "WTI",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00038303999999999996,
+     "shortFundingRatePerHourPercent": -0.00038303999999999996,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "WTIOIL",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0006017571308220002,
+     "shortFundingRatePerHourPercent": -0.0006017571308220002,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "XAG",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.000015438799633328462,
+     "shortFundingRatePerHourPercent": -0.000015438799633328462,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00423288,
+     "shortFundingRatePerHourPercent": -0.00423288,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "XAU",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0006260977547890698,
+     "shortFundingRatePerHourPercent": -0.0006260977547890698,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0004010400000000001,
+     "shortFundingRatePerHourPercent": -0.0004010400000000001,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "XCU",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.00057833379439157,
+     "shortFundingRatePerHourPercent": -0.00057833379439157,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00040211999999999995,
+     "shortFundingRatePerHourPercent": -0.00040211999999999995,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "XLM",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.0006117068685674613,
+     "shortFundingRatePerHourPercent": 0.0006117068685674613,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "XMR",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00181404,
+     "shortFundingRatePerHourPercent": -0.00181404,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "XPL",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.009469644425949046,
+     "shortFundingRatePerHourPercent": 0.009469644425949046,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "XRP",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0,
+     "shortFundingRatePerHourPercent": 0,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.00060624,
+     "shortFundingRatePerHourPercent": -0.00060624,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "XTEN",
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0041022,
+     "shortFundingRatePerHourPercent": -0.0041022,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ZEC",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": 0.0012525291557315902,
+     "shortFundingRatePerHourPercent": -0.0012525291557315902,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    },
+    "sunrise": {
+     "source": "sunrise_onchain_funding",
+     "longFundingRatePerHourPercent": 0.0016866000000000001,
+     "shortFundingRatePerHourPercent": -0.0016866000000000001,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "ZRO",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.006981593681756236,
+     "shortFundingRatePerHourPercent": 0.006981593681756236,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "kBONK",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.008843511690930863,
+     "shortFundingRatePerHourPercent": 0.008843511690930863,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "kPEPE",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.004401709401709401,
+     "shortFundingRatePerHourPercent": 0.004401709401709401,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   },
+   {
+    "symbol": "kSHIB",
+    "phoenix": {
+     "source": "phoenix_market_ws",
+     "longFundingRatePerHourPercent": -0.005910181187497694,
+     "shortFundingRatePerHourPercent": 0.005910181187497694,
+     "longBorrowRatePerHourPercent": null,
+     "shortBorrowRatePerHourPercent": null
+    }
+   }
+  ]
+ }
+}

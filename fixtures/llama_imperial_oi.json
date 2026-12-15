@@ -1,0 +1,6 @@
+{
+ "url": "https://api.llama.fi/summary/open-interest/imperial",
+ "status": 400,
+ "fetchedAt": "2026-12-06T00:43:30.788Z",
+ "body": "Open-interest for imperial not found, please visit /overview/open-interest to see available protocols"
+}

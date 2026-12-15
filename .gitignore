@@ -1,0 +1,26 @@
+node_modules/
+.env*
+.next/
+dist/
+out/
+.DS_Store
+
+# Bounded (managed) - never commit private keys or secrets.
+# Public markers bounded.json and .bounded/app.json ARE safe to commit; everything below is not.
+.bounded/credentials
+.bounded/*.key
+*.key
+*.keypair.json
+.env
+.env.*
+!.env.example
+web/node_modules/
+web/dist/
+.bounded/
+
+# Site: public build config (no secrets) is committed; seeded data copy is not
+!site/.env.production
+site/public/data/
+
+# Old front end, replaced by site/ (kept locally only)
+web/

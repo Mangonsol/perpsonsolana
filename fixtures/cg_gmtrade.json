@@ -1,0 +1,2779 @@
+{
+ "url": "https://api.coingecko.com/api/v3/derivatives/exchanges/gmx-perpetuals-v2-solana?include_tickers=all",
+ "status": 200,
+ "fetchedAt": "2026-12-06T00:43:31.488Z",
+ "body": {
+  "name": "GMX Perpetuals V2 (Solana)",
+  "open_interest_btc": 2967.26,
+  "trade_volume_24h_btc": "44440.87",
+  "number_of_perpetual_pairs": 92,
+  "number_of_futures_pairs": 0,
+  "image": "https://coin-images.coingecko.com/markets/images/22179/small/Square_-_Dark.png?1777432143",
+  "year_established": null,
+  "country": null,
+  "description": "GMX Perpetuals V2 (Solana) is a perpetual DEX built on Solana that supports both crypto and RWA markets. The protocol utilizes isolated liquidity pools combined with a cross-pool coordination system that optimizes liquidity utilization. It aims to provide a seamless trading experience with fast execution and low fees while maintaining security and decentralization.",
+  "url": "https://gmtrade.xyz/",
+  "tickers": [
+   {
+    "symbol": "AAPL/USD[USDC-USDC]",
+    "base": "AAPL",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "apple",
+    "trade_url": "https://gmtrade.xyz/trade/AAPL-USD",
+    "contract_type": "perpetual",
+    "last": 345.795,
+    "h24_percentage_change": 0,
+    "index": 345.794999,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.000796,
+    "open_interest_usd": 121.18574895,
+    "h24_volume": 412.6929172312908,
+    "converted_volume": {
+     "btc": "3.307481957233104",
+     "eth": "106.9363605312704",
+     "usd": "142831.9130252051"
+    },
+    "converted_last": {
+     "btc": "0.008014389923196695",
+     "eth": "0.2591184778471464",
+     "usd": "346.0973209413139"
+    },
+    "last_traded": 1796502360,
+    "expired_at": null
+   },
+   {
+    "symbol": "AAVE/USD[WSOL-USDC]",
+    "base": "AAVE",
+    "target": "USD",
+    "coin_id": "aave",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/AAVE-USD",
+    "contract_type": "perpetual",
+    "last": 77.384,
+    "h24_percentage_change": 1.112,
+    "index": 77.38382,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.010274,
+    "open_interest_usd": 6580.775773502904,
+    "h24_volume": 1807.6467125122904,
+    "converted_volume": {
+     "btc": "3.242018438156454",
+     "eth": "104.8198167169293",
+     "usd": "140004.9045081572"
+    },
+    "converted_last": {
+     "btc": "0.001793502245607857",
+     "eth": "0.05798689311986713",
+     "usd": "77.45147519095515"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "ADA/USD[USDC-USDC]",
+    "base": "ADA",
+    "target": "USD",
+    "coin_id": "cardano",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/ADA-USD",
+    "contract_type": "perpetual",
+    "last": 0.123,
+    "h24_percentage_change": 3.98,
+    "index": 0.1231922,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.008562,
+    "open_interest_usd": 6370.735882076731,
+    "h24_volume": 206439.79520835658,
+    "converted_volume": {
+     "btc": "0.5894247810325652",
+     "eth": "19.05707777263053",
+     "usd": "25454.00705066053"
+    },
+    "converted_last": {
+     "btc": "0.000002855189719780857",
+     "eth": "0.00009231300463845409",
+     "usd": "0.123299904579784"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "AMZN/USD[USDC-USDC]",
+    "base": "AMZN",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "amazon",
+    "trade_url": "https://gmtrade.xyz/trade/AMZN-USD",
+    "contract_type": "perpetual",
+    "last": 254.475,
+    "h24_percentage_change": 0,
+    "index": 254.475,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.001142,
+    "open_interest_usd": 578.4798450127998,
+    "h24_volume": 57.252118165340406,
+    "converted_volume": {
+     "btc": "0.3376668622717614",
+     "eth": "10.91732798251241",
+     "usd": "14581.97037115235"
+    },
+    "converted_last": {
+     "btc": "0.005897892918068138",
+     "eth": "0.1906886300867311",
+     "usd": "254.6974826161116"
+    },
+    "last_traded": 1796494856,
+    "expired_at": null
+   },
+   {
+    "symbol": "APE/USD[APE-USDC]",
+    "base": "APE",
+    "target": "USD",
+    "coin_id": "apecoin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/APE-USD",
+    "contract_type": "perpetual",
+    "last": 0.034,
+    "h24_percentage_change": -7.706,
+    "index": 0.0337672,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.011416,
+    "open_interest_usd": 2517.109361168382,
+    "h24_volume": 5.920769267217892,
+    "converted_volume": {
+     "btc": "0.000004633668359347452",
+     "eth": "0.0001498141597337811",
+     "usd": "0.2001025930444147"
+    },
+    "converted_last": {
+     "btc": "0.0000007826125542508711",
+     "eth": "0.0000253031579128192",
+     "usd": "0.03379672201589454"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "ARB/USD[WGMX-USDC]",
+    "base": "ARB",
+    "target": "USD",
+    "coin_id": "arbitrum",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/ARB-USD",
+    "contract_type": "perpetual",
+    "last": 0.104,
+    "h24_percentage_change": 2.842,
+    "index": 0.10371455,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.001412,
+    "open_interest_usd": 37103.87881586708,
+    "h24_volume": 10580022.965373334,
+    "converted_volume": {
+     "btc": "25.4318561237127",
+     "eth": "822.2539595347724",
+     "usd": "1098261.67123537"
+    },
+    "converted_last": {
+     "btc": "0.000002403761901741325",
+     "eth": "0.00007771759685455067",
+     "usd": "0.1038052256436303"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "ASTER/USD[USDC-USDC]",
+    "base": "ASTER",
+    "target": "USD",
+    "coin_id": "aster-2",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/ASTER-USD",
+    "contract_type": "perpetual",
+    "last": 0.388,
+    "h24_percentage_change": -22.038,
+    "index": 0.38829275,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.010274,
+    "open_interest_usd": 2.0514683231965,
+    "h24_volume": 0.5148996472378121,
+    "converted_volume": {
+     "btc": "0.000004633761066181807",
+     "eth": "0.0001498171570990247",
+     "usd": "0.2001065965415381"
+    },
+    "converted_last": {
+     "btc": "0.000008999347913791933",
+     "eth": "0.0002909637982910289",
+     "usd": "0.3886322269106482"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "AUD/USD[USDC-USDC]",
+    "base": "AUD",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/AUD-USD",
+    "contract_type": "perpetual",
+    "last": 0.658,
+    "h24_percentage_change": 0,
+    "index": 0.6584,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.000691,
+    "open_interest_usd": 17911405.404760875,
+    "h24_volume": 59738.239233360386,
+    "converted_volume": {
+     "btc": "0.9115783459009175",
+     "eth": "29.47283519917004",
+     "usd": "39366.04362501253"
+    },
+    "converted_last": {
+     "btc": "0.00001525954493469324",
+     "eth": "0.0004933663190847973",
+     "usd": "0.6589756265033812"
+    },
+    "last_traded": 1796508059,
+    "expired_at": null
+   },
+   {
+    "symbol": "AVAX/USD[USDC-USDC]",
+    "base": "AVAX",
+    "target": "USD",
+    "coin_id": "avalanche-2",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/AVAX-USD",
+    "contract_type": "perpetual",
+    "last": 5.403,
+    "h24_percentage_change": 0.877,
+    "index": 5.4025495,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.008562,
+    "open_interest_usd": 2577.1990263999824,
+    "h24_volume": 5609.258314588561,
+    "converted_volume": {
+     "btc": "0.70235383048586",
+     "eth": "22.7082606673344",
+     "usd": "30330.79016787688"
+    },
+    "converted_last": {
+     "btc": "0.0001252133153966502",
+     "eth": "0.00404835352443562",
+     "usd": "5.407272845501258"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "BCH/USD[USDC-USDC]",
+    "base": "BCH",
+    "target": "USD",
+    "coin_id": "bitcoin-cash",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/BCH-USD",
+    "contract_type": "perpetual",
+    "last": 158.657,
+    "h24_percentage_change": -22.646,
+    "index": 158.65746,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.008562,
+    "open_interest_usd": 52.210324610542315,
+    "h24_volume": 0.00126015883526687,
+    "converted_volume": {
+     "btc": "0.000004633802784257267",
+     "eth": "0.0001498185059133843",
+     "usd": "0.2001083981152436"
+    },
+    "converted_last": {
+     "btc": "0.003677157715817581",
+     "eth": "0.1188885890576298",
+     "usd": "158.7961711769974"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "BCH/USD[WSOL-USDC]",
+    "base": "BCH",
+    "target": "USD",
+    "coin_id": "bitcoin-cash",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/BCH-USD",
+    "contract_type": "perpetual",
+    "last": 158.66,
+    "h24_percentage_change": -6.403,
+    "index": 158.66018,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.000708,
+    "open_interest_usd": 3558.9490795142738,
+    "h24_volume": 272.6834924417879,
+    "converted_volume": {
+     "btc": "1.002717398352293",
+     "eth": "32.41951146148648",
+     "usd": "43301.83689048039"
+    },
+    "converted_last": {
+     "btc": "0.003677220756464941",
+     "eth": "0.1188906272659954",
+     "usd": "158.7988935550413"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "BNB/USD[USDC-USDC]",
+    "base": "BNB",
+    "target": "USD",
+    "coin_id": "binancecoin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/BNB-USD",
+    "contract_type": "perpetual",
+    "last": 427.853,
+    "h24_percentage_change": -0.475,
+    "index": 427.852595,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.00145,
+    "open_interest_usd": 28198.33525415699,
+    "h24_volume": 1147.5951127181227,
+    "converted_volume": {
+     "btc": "11.37979977101032",
+     "eth": "367.9277428634701",
+     "usd": "491430.8202294573"
+    },
+    "converted_last": {
+     "btc": "0.009916214913164655",
+     "eth": "0.320607624401623",
+     "usd": "428.2266583250644"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "BNB/USD[WSOL-USDC]",
+    "base": "BNB",
+    "target": "USD",
+    "coin_id": "binancecoin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/BNB-USD",
+    "contract_type": "perpetual",
+    "last": 427.889,
+    "h24_percentage_change": -0.46,
+    "index": 427.889205,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.00718,
+    "open_interest_usd": 90973.01093997194,
+    "h24_volume": 11463.21615682445,
+    "converted_volume": {
+     "btc": "113.6814415380338",
+     "eth": "3675.508974868444",
+     "usd": "4909274.783746314"
+    },
+    "converted_last": {
+     "btc": "0.00991706341246608",
+     "eth": "0.3206350577870144",
+     "usd": "428.2633003324858"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "BOME/USD[USDC-USDC]",
+    "base": "BOME",
+    "target": "USD",
+    "coin_id": "book-of-meme",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/BOME-USD",
+    "contract_type": "perpetual",
+    "last": 0,
+    "h24_percentage_change": 0,
+    "index": 0.00039001665,
+    "index_basis_percentage": -21.79,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.003974,
+    "open_interest_usd": 2.0553246350479997,
+    "h24_volume": 100276.70040606188,
+    "converted_volume": {
+     "btc": "0.001158974489678417",
+     "eth": "0.03747156159197201",
+     "usd": "50.04971928755783"
+    },
+    "converted_last": {
+     "btc": "0.00000001155776451543828",
+     "eth": "0.0000003736816373118994",
+     "usd": "0.0004991161364991648"
+    },
+    "last_traded": 1796350540,
+    "expired_at": null
+   },
+   {
+    "symbol": "BOME/USD[WSOL-USDC]",
+    "base": "BOME",
+    "target": "USD",
+    "coin_id": "book-of-meme",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/BOME-USD",
+    "contract_type": "perpetual",
+    "last": 0,
+    "h24_percentage_change": 2.345,
+    "index": 0.0003900301,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.011416,
+    "open_interest_usd": 3293.272363290102,
+    "h24_volume": 164226311.61597592,
+    "converted_volume": {
+     "btc": "1.48454246047215",
+     "eth": "47.99771240772958",
+     "usd": "64109.20523169402"
+    },
+    "converted_last": {
+     "btc": "0.00000000903961396845823",
+     "eth": "0.00000029226566641749",
+     "usd": "0.0003903710958424611"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "BONK/USD[USDC-USDC]",
+    "base": "BONK",
+    "target": "USD",
+    "coin_id": "bonk",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/BONK-USD",
+    "contract_type": "perpetual",
+    "last": 0,
+    "h24_percentage_change": -53.09,
+    "index": 0.00000176935,
+    "index_basis_percentage": 1.424,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.010274,
+    "open_interest_usd": 2.05457706464,
+    "h24_volume": 286723933.1613643,
+    "converted_volume": {
+     "btc": "0.01159275558367721",
+     "eth": "0.3748129564050815",
+     "usd": "500.6272078458831"
+    },
+    "converted_last": {
+     "btc": "0.00000000004043176813270406",
+     "eth": "0.000000001307225916833883",
+     "usd": "0.000001746025182920942"
+    },
+    "last_traded": 1796491558,
+    "expired_at": null
+   },
+   {
+    "symbol": "BONK/USD[WSOL-USDC]",
+    "base": "BONK",
+    "target": "USD",
+    "coin_id": "bonk",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/BONK-USD",
+    "contract_type": "perpetual",
+    "last": 0,
+    "h24_percentage_change": 4.575,
+    "index": 0.0000017693,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.004268,
+    "open_interest_usd": 8286.110997179945,
+    "h24_volume": 110798802281.55644,
+    "converted_volume": {
+     "btc": "4.543476681729691",
+     "eth": "146.8981136663004",
+     "usd": "196207.7116755457"
+    },
+    "converted_last": {
+     "btc": "0.0000000000410065505056998",
+     "eth": "0.00000000132580958134376",
+     "usd": "0.000001770846865085711"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "BTC/USD[USDC-USDC]",
+    "base": "BTC",
+    "target": "USD",
+    "coin_id": "bitcoin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/BTC-USD",
+    "contract_type": "perpetual",
+    "last": 43206.555,
+    "h24_percentage_change": -3.557,
+    "index": 43206.555,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.000889,
+    "open_interest_usd": 914637.7842341261,
+    "h24_volume": 17309.873614472028,
+    "converted_volume": {
+     "btc": "17333.86050092731",
+     "eth": "560432.3711796056",
+     "usd": "748553881.0106343"
+    },
+    "converted_last": {
+     "btc": "1.001385734349627",
+     "eth": "32.37645656240104",
+     "usd": "43244.32966308899"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "BTC/USD[WBTC-USDC]",
+    "base": "BTC",
+    "target": "USD",
+    "coin_id": "bitcoin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/BTC-USD",
+    "contract_type": "perpetual",
+    "last": 43206.555,
+    "h24_percentage_change": -3.557,
+    "index": 43206.555,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.001113,
+    "open_interest_usd": 3153.7107744751474,
+    "h24_volume": 1.0000149291591993,
+    "converted_volume": {
+     "btc": "1.001400684196675",
+     "eth": "32.37693991567537",
+     "usd": "43244.975264571"
+    },
+    "converted_last": {
+     "btc": "1.001385734349627",
+     "eth": "32.37645656240104",
+     "usd": "43244.32966308899"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "BTC/USD[WBTC-WBTC]",
+    "base": "BTC",
+    "target": "USD",
+    "coin_id": "bitcoin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/BTC-USD",
+    "contract_type": "perpetual",
+    "last": 42844.525,
+    "h24_percentage_change": -4.424,
+    "index": 43202.58,
+    "index_basis_percentage": 0.836,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.005409,
+    "open_interest_usd": 2.0868287124586002,
+    "h24_volume": 0.0006383291427224365,
+    "converted_volume": {
+     "btc": "0.0006338576921049692",
+     "eth": "0.02049366725651311",
+     "usd": "27.37281954058849"
+    },
+    "converted_last": {
+     "btc": "0.9929950705393195",
+     "eth": "32.10517252762238",
+     "usd": "42881.98314719741"
+    },
+    "last_traded": 1796511645,
+    "expired_at": null
+   },
+   {
+    "symbol": "BTC/USD[WSOL-USDC]",
+    "base": "BTC",
+    "target": "USD",
+    "coin_id": "bitcoin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/BTC-USD",
+    "contract_type": "perpetual",
+    "last": 43202.665,
+    "h24_percentage_change": -3.565,
+    "index": 43202.665,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.008562,
+    "open_interest_usd": 2.0551221467967675,
+    "h24_volume": 0.00007405873457111963,
+    "converted_volume": {
+     "btc": "0.00007415468336081448",
+     "eth": "0.002397543526310876",
+     "usd": "3.202331991876985"
+    },
+    "converted_last": {
+     "btc": "1.001295576953218",
+     "eth": "32.37354162470171",
+     "usd": "43240.43626213653"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "BZ/USD[USDC-USDC]",
+    "base": "BZ",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "crude-oil-brent-futures",
+    "trade_url": "https://gmtrade.xyz/trade/BZ-USD",
+    "contract_type": "perpetual",
+    "last": 91.465,
+    "h24_percentage_change": -0.044,
+    "index": 91.465,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.001142,
+    "open_interest_usd": 308610.5036787737,
+    "h24_volume": 1364.3278423910087,
+    "converted_volume": {
+     "btc": "2.892180815233942",
+     "eth": "93.50898791847379",
+     "usd": "124897.3460766023"
+    },
+    "converted_last": {
+     "btc": "0.002119857651050603",
+     "eth": "0.06853850299983444",
+     "usd": "91.54496609679794"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "DOGE/USD[USDC-USDC]",
+    "base": "DOGE",
+    "target": "USD",
+    "coin_id": "dogecoin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/DOGE-USD",
+    "contract_type": "perpetual",
+    "last": 0.045,
+    "h24_percentage_change": -2.636,
+    "index": 0.0448067,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.008562,
+    "open_interest_usd": 17969.987728355856,
+    "h24_volume": 5411869.027135415,
+    "converted_volume": {
+     "btc": "5.620073525370151",
+     "eth": "181.7062697521086",
+     "usd": "242699.9945428131"
+    },
+    "converted_last": {
+     "btc": "0.000001038471828714033",
+     "eth": "0.00003357551131430253",
+     "usd": "0.04484587363919964"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "DOGE/USD[WSOL-USDC]",
+    "base": "DOGE",
+    "target": "USD",
+    "coin_id": "dogecoin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/DOGE-USD",
+    "contract_type": "perpetual",
+    "last": 0.045,
+    "h24_percentage_change": -2.608,
+    "index": 0.04480985,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.008267,
+    "open_interest_usd": 68552.50372475997,
+    "h24_volume": 76082394.2450797,
+    "converted_volume": {
+     "btc": "79.01497760399239",
+     "eth": "2554.684875590171",
+     "usd": "3412221.307554231"
+    },
+    "converted_last": {
+     "btc": "0.000001038544835346087",
+     "eth": "0.00003357787173943181",
+     "usd": "0.04484902639318428"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "DOT/USD[USDC-USDC]",
+    "base": "DOT",
+    "target": "USD",
+    "coin_id": "polkadot",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/DOT-USD",
+    "contract_type": "perpetual",
+    "last": 0.512,
+    "h24_percentage_change": -10.876,
+    "index": 0.5120274,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.008562,
+    "open_interest_usd": 2.02853460824829,
+    "h24_volume": 0.39045781534347573,
+    "converted_volume": {
+     "btc": "0.000004633605782234265",
+     "eth": "0.0001498121365122418",
+     "usd": "0.2000998906838565"
+    },
+    "converted_last": {
+     "btc": "0.00001186710983914664",
+     "eth": "0.000383683283123571",
+     "usd": "0.5124750557440725"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "ENA/USD[USDC-USDC]",
+    "base": "ENA",
+    "target": "USD",
+    "coin_id": "ethena",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/ENA-USD",
+    "contract_type": "perpetual",
+    "last": 0.089,
+    "h24_percentage_change": 6.058,
+    "index": 0.0891522,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.010274,
+    "open_interest_usd": 2.0574802795285,
+    "h24_volume": 5031.052854755037,
+    "converted_volume": {
+     "btc": "0.01039543589985598",
+     "eth": "0.3361016312834763",
+     "usd": "448.9215710036539"
+    },
+    "converted_last": {
+     "btc": "0.000002066254559427033",
+     "eth": "0.00006680542641602624",
+     "usd": "0.08923014406007707"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "ETH/USD[USDC-USDC]",
+    "base": "ETH",
+    "target": "USD",
+    "coin_id": "ethereum",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/ETH-USD",
+    "contract_type": "perpetual",
+    "last": 1338.622,
+    "h24_percentage_change": -4.962,
+    "index": 1338.6217,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.001712,
+    "open_interest_usd": 740303.43132914,
+    "h24_volume": 317122.87202907266,
+    "converted_volume": {
+     "btc": "9838.687966891277",
+     "eth": "318101.050039381",
+     "usd": "424878696.8878107"
+    },
+    "converted_last": {
+     "btc": "0.03102484505119297",
+     "eth": "1.003084539453271",
+     "usd": "1339.792031300912"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "ETH/USD[WETH-USDC]",
+    "base": "ETH",
+    "target": "USD",
+    "coin_id": "ethereum",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/ETH-USD",
+    "contract_type": "perpetual",
+    "last": 1338.622,
+    "h24_percentage_change": -4.972,
+    "index": 1338.6217,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.004308,
+    "open_interest_usd": 2.0689316822992128,
+    "h24_volume": 0.1891389759543163,
+    "converted_volume": {
+     "btc": "0.005868007422123977",
+     "eth": "0.1897223825877987",
+     "usd": "253.406892792008"
+    },
+    "converted_last": {
+     "btc": "0.03102484505119297",
+     "eth": "1.003084539453271",
+     "usd": "1339.792031300912"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "ETH/USD[WSOL-USDC]",
+    "base": "ETH",
+    "target": "USD",
+    "coin_id": "ethereum",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/ETH-USD",
+    "contract_type": "perpetual",
+    "last": 1338.571,
+    "h24_percentage_change": -19.694,
+    "index": 1338.5712,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.008562,
+    "open_interest_usd": 2.067068126485842,
+    "h24_volume": 0.00014936500949669316,
+    "converted_volume": {
+     "btc": "0.000004633851455345302",
+     "eth": "0.0001498200795301371",
+     "usd": "0.2001104999512333"
+    },
+    "converted_last": {
+     "btc": "0.03102367462740925",
+     "eth": "1.003046697717071",
+     "usd": "1339.74148714973"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "EUR/USD[USDC-USDC]",
+    "base": "EUR",
+    "target": "USD",
+    "coin_id": "euro-coin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/EUR-USD",
+    "contract_type": "perpetual",
+    "last": 1.083,
+    "h24_percentage_change": 0,
+    "index": 1.0827375,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.00016,
+    "open_interest_usd": 16898852.094871588,
+    "h24_volume": 102.78331812466458,
+    "converted_volume": {
+     "btc": "0.002579274547938565",
+     "eth": "0.08339221091268643",
+     "usd": "111.3846493081027"
+    },
+    "converted_last": {
+     "btc": "0.00002509429151538186",
+     "eth": "0.000811339937591245",
+     "usd": "1.083684116648245"
+    },
+    "last_traded": 1796490356,
+    "expired_at": null
+   },
+   {
+    "symbol": "FARTCOIN/USD[USDC-USDC]",
+    "base": "FARTCOIN",
+    "target": "USD",
+    "coin_id": "fartcoin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/FARTCOIN-USD",
+    "contract_type": "perpetual",
+    "last": 0.084,
+    "h24_percentage_change": 0,
+    "index": 0.0559417,
+    "index_basis_percentage": -33.517,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.002793,
+    "open_interest_usd": 2.0575554262457674,
+    "h24_volume": 5827.521005906787,
+    "converted_volume": {
+     "btc": "0.01136470704699826",
+     "eth": "0.3674397701406491",
+     "usd": "490.7790486789915"
+    },
+    "converted_last": {
+     "btc": "0.000001950178649803059",
+     "eth": "0.00006305250032873522",
+     "usd": "0.08421746539935882"
+    },
+    "last_traded": 1796246732,
+    "expired_at": null
+   },
+   {
+    "symbol": "FARTCOIN/USD[WSOL-USDC]",
+    "base": "FARTCOIN",
+    "target": "USD",
+    "coin_id": "fartcoin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/FARTCOIN-USD",
+    "contract_type": "perpetual",
+    "last": 0.056,
+    "h24_percentage_change": -1.849,
+    "index": 0.055939,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.00936,
+    "open_interest_usd": 22783.725560106657,
+    "h24_volume": 14029516.965062054,
+    "converted_volume": {
+     "btc": "18.18901483527604",
+     "eth": "588.0809247893416",
+     "usd": "785483.2826177119"
+    },
+    "converted_last": {
+     "btc": "0.000001296481901734212",
+     "eth": "0.00004191740358943572",
+     "usd": "0.05598790639576646"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "GBP/USD[USDC-USDC]",
+    "base": "GBP",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/GBP-USD",
+    "contract_type": "perpetual",
+    "last": 1.299,
+    "h24_percentage_change": 0,
+    "index": 1.29877,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.000242,
+    "open_interest_usd": 16344076.963575229,
+    "h24_volume": 46159.671175789925,
+    "converted_volume": {
+     "btc": "1.389462131624927",
+     "eth": "44.92360816271534",
+     "usd": "60003.20996522999"
+    },
+    "converted_last": {
+     "btc": "0.00003010121381353514",
+     "eth": "0.0009732220143343897",
+     "usd": "1.299905489723263"
+    },
+    "last_traded": 1796486142,
+    "expired_at": null
+   },
+   {
+    "symbol": "GMX/USD[WGMX-USDC]",
+    "base": "GMX",
+    "target": "USD",
+    "coin_id": "gmx",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/GMX-USD",
+    "contract_type": "perpetual",
+    "last": 6.477,
+    "h24_percentage_change": -7.205,
+    "index": 6.4767815,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.002859,
+    "open_interest_usd": 9977.887563901866,
+    "h24_volume": 31941.412637341466,
+    "converted_volume": {
+     "btc": "4.794740700368949",
+     "eth": "155.0218948488352",
+     "usd": "207058.4195314607"
+    },
+    "converted_last": {
+     "btc": "0.0001501104774171323",
+     "eth": "0.004853319939507157",
+     "usd": "6.482444025953841"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "GMX/USD[WSOL-USDC]",
+    "base": "GMX",
+    "target": "USD",
+    "coin_id": "gmx",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/GMX-USD",
+    "contract_type": "perpetual",
+    "last": 6.476,
+    "h24_percentage_change": -7.212,
+    "index": 6.476335,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.006535,
+    "open_interest_usd": 6202.100951213041,
+    "h24_volume": 61588.159822321984,
+    "converted_volume": {
+     "btc": "9.244390735234594",
+     "eth": "298.8864378815751",
+     "usd": "399214.275554393"
+    },
+    "converted_last": {
+     "btc": "0.0001501001290167474",
+     "eth": "0.004852985358611848",
+     "usd": "6.481997135587447"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "GOOGL/USD[USDC-USDC]",
+    "base": "GOOGL",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "alphabet-class-a",
+    "trade_url": "https://gmtrade.xyz/trade/GOOGL-USD",
+    "contract_type": "perpetual",
+    "last": 285.22,
+    "h24_percentage_change": 0,
+    "index": 285.22,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.001142,
+    "open_interest_usd": 12.064330000000002,
+    "h24_volume": 47.60328515444905,
+    "converted_volume": {
+     "btc": "0.3146796515892269",
+     "eth": "10.17411345226229",
+     "usd": "13589.27946025575"
+    },
+    "converted_last": {
+     "btc": "0.006610460823622731",
+     "eth": "0.2137271286898024",
+     "usd": "285.4693623804593"
+    },
+    "last_traded": 1796501164,
+    "expired_at": null
+   },
+   {
+    "symbol": "HYPE/USD[USDC-USDC]",
+    "base": "HYPE",
+    "target": "USD",
+    "coin_id": "hyperliquid",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/HYPE-USD",
+    "contract_type": "perpetual",
+    "last": 59.543,
+    "h24_percentage_change": -1.45,
+    "index": 59.543352,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.010274,
+    "open_interest_usd": 566.3367882558008,
+    "h24_volume": 10.633673603860649,
+    "converted_volume": {
+     "btc": "0.01467467073785493",
+     "eth": "0.4744563692234653",
+     "usd": "633.7181340986817"
+    },
+    "converted_last": {
+     "btc": "0.001380018917688725",
+     "eth": "0.04461829344199636",
+     "usd": "59.5954096116515"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "LINK/USD[USDC-USDC]",
+    "base": "LINK",
+    "target": "USD",
+    "coin_id": "chainlink",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/LINK-USD",
+    "contract_type": "perpetual",
+    "last": 7.337,
+    "h24_percentage_change": -19.662,
+    "index": 7.3373165,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.006826,
+    "open_interest_usd": 2.0308764120128604,
+    "h24_volume": 0.02724825895134822,
+    "converted_volume": {
+     "btc": "0.000004633698489068617",
+     "eth": "0.0001498151338774853",
+     "usd": "0.2001038941809798"
+    },
+    "converted_last": {
+     "btc": "0.0001700548463423695",
+     "eth": "0.005498154364467115",
+     "usd": "7.343731375214301"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "LINK/USD[WSOL-USDC]",
+    "base": "LINK",
+    "target": "USD",
+    "coin_id": "chainlink",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/LINK-USD",
+    "contract_type": "perpetual",
+    "last": 7.338,
+    "h24_percentage_change": -1.756,
+    "index": 7.33763,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.005372,
+    "open_interest_usd": 69414.35656932447,
+    "h24_volume": 523619.12132022536,
+    "converted_volume": {
+     "btc": "89.04777378123848",
+     "eth": "2879.061765024288",
+     "usd": "3845482.468013232"
+    },
+    "converted_last": {
+     "btc": "0.0001700621122405121",
+     "eth": "0.005498389282968076",
+     "usd": "7.344045149301343"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "LIT/USD[WGMX-USDC]",
+    "base": "LIT",
+    "target": "USD",
+    "coin_id": "lighter",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/LIT-USD",
+    "contract_type": "perpetual",
+    "last": 2.092,
+    "h24_percentage_change": -0.765,
+    "index": 2.09208525,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.006114,
+    "open_interest_usd": 19057.128127198,
+    "h24_volume": 290452.73839978373,
+    "converted_volume": {
+     "btc": "14.08337077382465",
+     "eth": "455.3386636839417",
+     "usd": "608183.1482314169"
+    },
+    "converted_last": {
+     "btc": "0.00004848765018162809",
+     "eth": "0.001567685903712178",
+     "usd": "2.093914320044399"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "LTC/USD[USDC-USDC]",
+    "base": "LTC",
+    "target": "USD",
+    "coin_id": "litecoin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/LTC-USD",
+    "contract_type": "perpetual",
+    "last": 32.536,
+    "h24_percentage_change": -2.367,
+    "index": 32.53586,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.008562,
+    "open_interest_usd": 2.092185708934366,
+    "h24_volume": 0.006144540208864927,
+    "converted_volume": {
+     "btc": "0.000004633438909932426",
+     "eth": "0.0001498067412548035",
+     "usd": "0.2000926843890345"
+    },
+    "converted_last": {
+     "btc": "0.0007540741458974611",
+     "eth": "0.0243804639830776",
+     "usd": "32.56430547892815"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "LTC/USD[WSOL-USDC]",
+    "base": "LTC",
+    "target": "USD",
+    "coin_id": "litecoin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/LTC-USD",
+    "contract_type": "perpetual",
+    "last": 32.536,
+    "h24_percentage_change": -2.367,
+    "index": 32.53586,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.00172,
+    "open_interest_usd": 6571.667357100691,
+    "h24_volume": 5584.948805084407,
+    "converted_volume": {
+     "btc": "4.21146550007507",
+     "eth": "136.1636431896927",
+     "usd": "181869.9789729434"
+    },
+    "converted_last": {
+     "btc": "0.0007540741458974611",
+     "eth": "0.0243804639830776",
+     "usd": "32.56430547892815"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "MELANIA/USD[USDC-USDC]",
+    "base": "MELANIA",
+    "target": "USD",
+    "coin_id": "melania-meme",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/MELANIA-USD",
+    "contract_type": "perpetual",
+    "last": 0.041,
+    "h24_percentage_change": 3.247,
+    "index": 0.0405329,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.010274,
+    "open_interest_usd": 2971.3869287048906,
+    "h24_volume": 1051905.4764404516,
+    "converted_volume": {
+     "btc": "0.9881802133010709",
+     "eth": "31.94950023184161",
+     "usd": "42674.05600528864"
+    },
+    "converted_last": {
+     "btc": "0.0000009394192115483408",
+     "eth": "0.00003037297641985446",
+     "usd": "0.04056833713775652"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "MELANIA/USD[WSOL-USDC]",
+    "base": "MELANIA",
+    "target": "USD",
+    "coin_id": "melania-meme",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/MELANIA-USD",
+    "contract_type": "perpetual",
+    "last": 0.041,
+    "h24_percentage_change": 3.216,
+    "index": 0.0405329,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.011416,
+    "open_interest_usd": 2289.6502322817037,
+    "h24_volume": 679824.579300096,
+    "converted_volume": {
+     "btc": "0.6386402702772787",
+     "eth": "20.6482959167193",
+     "usd": "27579.35272757979"
+    },
+    "converted_last": {
+     "btc": "0.0000009394192115483408",
+     "eth": "0.00003037297641985446",
+     "usd": "0.04056833713775652"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "META/USD[USDC-USDC]",
+    "base": "META",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "meta-platforms",
+    "trade_url": "https://gmtrade.xyz/trade/META-USD",
+    "contract_type": "perpetual",
+    "last": 625.59,
+    "h24_percentage_change": 0,
+    "index": 625.55,
+    "index_basis_percentage": -0.006,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.001142,
+    "open_interest_usd": 2.0584,
+    "h24_volume": 19.99301760197734,
+    "converted_volume": {
+     "btc": "0.2898811039113161",
+     "eth": "9.372335401942888",
+     "usd": "12518.36688964089"
+    },
+    "converted_last": {
+     "btc": "0.01449911712590331",
+     "eth": "0.4687804306747545",
+     "usd": "626.1369413491043"
+    },
+    "last_traded": 1796503554,
+    "expired_at": null
+   },
+   {
+    "symbol": "MSFT/USD[USDC-USDC]",
+    "base": "MSFT",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "microsoft",
+    "trade_url": "https://gmtrade.xyz/trade/MSFT-USD",
+    "contract_type": "perpetual",
+    "last": 450,
+    "h24_percentage_change": 0,
+    "index": 450,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.001142,
+    "open_interest_usd": 2.0769349999999998,
+    "h24_volume": 43.333333333333336,
+    "converted_volume": {
+     "btc": "0.4519458174764857",
+     "eth": "14.61215556220162",
+     "usd": "19517.04847633039"
+    },
+    "converted_last": {
+     "btc": "0.01042951886484197",
+     "eth": "0.3372035898969605",
+     "usd": "450.3934263768553"
+    },
+    "last_traded": 1796504473,
+    "expired_at": null
+   },
+   {
+    "symbol": "MSTR/USD[USDC-USDC]",
+    "base": "MSTR",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "microstrategy",
+    "trade_url": "https://gmtrade.xyz/trade/MSTR-USD",
+    "contract_type": "perpetual",
+    "last": 64.4,
+    "h24_percentage_change": -0.023,
+    "index": 64.4,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.001142,
+    "open_interest_usd": 47.080673000000004,
+    "h24_volume": 66.4965695435053,
+    "converted_volume": {
+     "btc": "0.09925145197040326",
+     "eth": "3.208963552453656",
+     "usd": "4286.123080568886"
+    },
+    "converted_last": {
+     "btc": "0.001492580033101829",
+     "eth": "0.04825758042080946",
+     "usd": "64.45630368593218"
+    },
+    "last_traded": 1796504163,
+    "expired_at": null
+   },
+   {
+    "symbol": "NATGAS/USD[USDC-USDC]",
+    "base": "NATGAS",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "natural-gas-futures",
+    "trade_url": "https://gmtrade.xyz/trade/NATGAS-USD",
+    "contract_type": "perpetual",
+    "last": 3.554,
+    "h24_percentage_change": 0.367,
+    "index": 3.5535,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.001142,
+    "open_interest_usd": 116517.883,
+    "h24_volume": 3719.6687772618543,
+    "converted_volume": {
+     "btc": "0.3063460953800432",
+     "eth": "9.904675800654243",
+     "usd": "13229.3991068474"
+    },
+    "converted_last": {
+     "btc": "0.00008235843396936882",
+     "eth": "0.002662784348219665",
+     "usd": "3.5566067569559"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "NEAR/USD[WGMX-USDC]",
+    "base": "NEAR",
+    "target": "USD",
+    "coin_id": "near",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/NEAR-USD",
+    "contract_type": "perpetual",
+    "last": 2.827,
+    "h24_percentage_change": -0.557,
+    "index": 2.82676665,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.00043,
+    "open_interest_usd": 41623.756990399386,
+    "h24_volume": 298006.1237757359,
+    "converted_volume": {
+     "btc": "19.5239149747313",
+     "eth": "631.2404535280707",
+     "usd": "843130.2609176361"
+    },
+    "converted_last": {
+     "btc": "0.00006551514689484702",
+     "eth": "0.0021182130270689",
+     "usd": "2.829238037914055"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "NVDA/USD[USDC-USDC]",
+    "base": "NVDA",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "nvidia",
+    "trade_url": "https://gmtrade.xyz/trade/NVDA-USD",
+    "contract_type": "perpetual",
+    "last": 138.735,
+    "h24_percentage_change": 0,
+    "index": 138.735,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.001142,
+    "open_interest_usd": 501.96437944836504,
+    "h24_volume": 151.360507442246,
+    "converted_volume": {
+     "btc": "0.4866877036507037",
+     "eth": "15.73541818721394",
+     "usd": "21017.35902330574"
+    },
+    "converted_last": {
+     "btc": "0.003215420666030782",
+     "eth": "0.1039598667652329",
+     "usd": "138.8562933519845"
+    },
+    "last_traded": 1796504473,
+    "expired_at": null
+   },
+   {
+    "symbol": "NZD/USD[USDC-USDC]",
+    "base": "NZD",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/NZD-USD",
+    "contract_type": "perpetual",
+    "last": 0.538,
+    "h24_percentage_change": 0,
+    "index": 0.53799,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.000023,
+    "open_interest_usd": 16828107.075531773,
+    "h24_volume": 186934.70138850165,
+    "converted_volume": {
+     "btc": "2.330858406040651",
+     "eth": "75.36050629410538",
+     "usd": "100656.9255495421"
+    },
+    "converted_last": {
+     "btc": "0.00001246883745354741",
+     "eth": "0.0004031381318414794",
+     "usd": "0.538460354347743"
+    },
+    "last_traded": 1796502639,
+    "expired_at": null
+   },
+   {
+    "symbol": "ONDO/USD[WGMX-USDC]",
+    "base": "ONDO",
+    "target": "USD",
+    "coin_id": "ondo-finance",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/ONDO-USD",
+    "contract_type": "perpetual",
+    "last": 0.225,
+    "h24_percentage_change": 1.139,
+    "index": 0.22455255,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.010274,
+    "open_interest_usd": 8502.699679857,
+    "h24_volume": 230331.0803635313,
+    "converted_volume": {
+     "btc": "1.198732544264268",
+     "eth": "38.75700523586452",
+     "usd": "51766.65049627956"
+    },
+    "converted_last": {
+     "btc": "0.000005204389014163048",
+     "eth": "0.000168266502178926",
+     "usd": "0.2247488719914669"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "PEPE/USD[USDC-USDC]",
+    "base": "PEPE",
+    "target": "USD",
+    "coin_id": "pepe",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/PEPE-USD",
+    "contract_type": "perpetual",
+    "last": 0,
+    "h24_percentage_change": -7.892,
+    "index": 0.00000301805,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.002052,
+    "open_interest_usd": 651.8828683629538,
+    "h24_volume": 239226987.32759562,
+    "converted_volume": {
+     "btc": "0.01673356063521756",
+     "eth": "0.541023683937631",
+     "usd": "722.630239002372"
+    },
+    "converted_last": {
+     "btc": "0.00000000006994846535563629",
+     "eth": "0.000000002261549543307825",
+     "usd": "0.000003020688623281484"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "PEPE/USD[WSOL-USDC]",
+    "base": "PEPE",
+    "target": "USD",
+    "coin_id": "pepe",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/PEPE-USD",
+    "contract_type": "perpetual",
+    "last": 0,
+    "h24_percentage_change": 10.185,
+    "index": 0.0000030179,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.007215,
+    "open_interest_usd": 7982.069310677241,
+    "h24_volume": 14520363944.593468,
+    "converted_volume": {
+     "btc": "1.015626694193065",
+     "eth": "32.83689034127587",
+     "usd": "43859.31821451706"
+    },
+    "converted_last": {
+     "btc": "0.00000000006994498884934801",
+     "eth": "0.000000002261437142111193",
+     "usd": "0.000003020538492139359"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "PUMP/USD[USDC-USDC]",
+    "base": "PUMP",
+    "target": "USD",
+    "coin_id": "pump-fun",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/PUMP-USD",
+    "contract_type": "perpetual",
+    "last": 0.002,
+    "h24_percentage_change": 0.891,
+    "index": 0.00220845,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.00087,
+    "open_interest_usd": 2466.7858687693697,
+    "h24_volume": 29885266.94490606,
+    "converted_volume": {
+     "btc": "1.529665496700007",
+     "eth": "49.45661477899585",
+     "usd": "66057.8204227266"
+    },
+    "converted_last": {
+     "btc": "0.00000005118460208235614",
+     "eth": "0.000001654882818017649",
+     "usd": "0.00221038080551548"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "QQQ/USD[USDC-USDC]",
+    "base": "QQQ",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "invesco-qqq-etf",
+    "trade_url": "https://gmtrade.xyz/trade/QQQ-USD",
+    "contract_type": "perpetual",
+    "last": 654.645,
+    "h24_percentage_change": 0,
+    "index": 654.645,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.001142,
+    "open_interest_usd": 85.91606469342797,
+    "h24_volume": 41.59047546522983,
+    "converted_volume": {
+     "btc": "0.6310321708280954",
+     "eth": "20.40231348169001",
+     "usd": "27250.80085250866"
+    },
+    "converted_last": {
+     "btc": "0.01517251639394328",
+     "eth": "0.4905525424624349",
+     "usd": "655.2173435788364"
+    },
+    "last_traded": 1796503258,
+    "expired_at": null
+   },
+   {
+    "symbol": "SHIB/USD[USDC-USDC]",
+    "base": "SHIB",
+    "target": "USD",
+    "coin_id": "shiba-inu",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/SHIB-USD",
+    "contract_type": "perpetual",
+    "last": 0,
+    "h24_percentage_change": -19.057,
+    "index": 0.0000030135,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.008562,
+    "open_interest_usd": 2.06402,
+    "h24_volume": 66344.41679110669,
+    "converted_volume": {
+     "btc": "0.000004633693853726901",
+     "eth": "0.0001498149840092231",
+     "usd": "0.2001036940061236"
+    },
+    "converted_last": {
+     "btc": "0.00000000006984301133155844",
+     "eth": "0.000000002258140040343312",
+     "usd": "0.000003016134645303674"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "SOL/USD[USDC-USDC]",
+    "base": "SOL",
+    "target": "USD",
+    "coin_id": "solana",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/SOL-USD",
+    "contract_type": "perpetual",
+    "last": 57.405,
+    "h24_percentage_change": 1.409,
+    "index": 57.40467,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.005656,
+    "open_interest_usd": 909273.3588316656,
+    "h24_volume": 12144459.395745562,
+    "converted_volume": {
+     "btc": "16157.61189058716",
+     "eth": "522402.3087042338",
+     "usd": "697758187.676401"
+    },
+    "converted_last": {
+     "btc": "0.001330451308211174",
+     "eth": "0.04301569066855634",
+     "usd": "57.4548578029615"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "SOL/USD[WSOL-USDC]",
+    "base": "SOL",
+    "target": "USD",
+    "coin_id": "solana",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/SOL-USD",
+    "contract_type": "perpetual",
+    "last": 57.426,
+    "h24_percentage_change": 1.484,
+    "index": 57.426015,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.000208,
+    "open_interest_usd": 32640.153992669017,
+    "h24_volume": 299454.3065019018,
+    "converted_volume": {
+     "btc": "398.5575159300632",
+     "eth": "12886.02349673861",
+     "usd": "17211502.03899737"
+    },
+    "converted_last": {
+     "btc": "0.001330946015055996",
+     "eth": "0.04303168535883711",
+     "usd": "57.47622146448597"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "SOL/USD[WSOL-WSOL]",
+    "base": "SOL",
+    "target": "USD",
+    "coin_id": "solana",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/SOL-USD",
+    "contract_type": "perpetual",
+    "last": 57.426,
+    "h24_percentage_change": 1.484,
+    "index": 57.426015,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.008562,
+    "open_interest_usd": 97.4494286871636,
+    "h24_volume": 110642.09551124809,
+    "converted_volume": {
+     "btc": "147.2586561181405",
+     "eth": "4761.115841482431",
+     "usd": "6359289.584899303"
+    },
+    "converted_last": {
+     "btc": "0.001330946015055996",
+     "eth": "0.04303168535883711",
+     "usd": "57.47622146448597"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "SPCX/USD[USDC-USDC]",
+    "base": "SPCX",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "spacex",
+    "trade_url": "https://gmtrade.xyz/trade/SPCX-USD",
+    "contract_type": "perpetual",
+    "last": 132.215,
+    "h24_percentage_change": 1.77,
+    "index": 132.215,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.001142,
+    "open_interest_usd": 75975.12822134215,
+    "h24_volume": 182.2864082531936,
+    "converted_volume": {
+     "btc": "0.5585817949902874",
+     "eth": "18.05987303563564",
+     "usd": "24122.06850744514"
+    },
+    "converted_last": {
+     "btc": "0.003064308526033515",
+     "eth": "0.0990741614182814",
+     "usd": "132.3305930409242"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "SPY/USD[USDC-USDC]",
+    "base": "SPY",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "spdr-s-p-500-etf-trust",
+    "trade_url": "https://gmtrade.xyz/trade/SPY-USD",
+    "contract_type": "perpetual",
+    "last": 728.22,
+    "h24_percentage_change": 0,
+    "index": 728.22,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.001142,
+    "open_interest_usd": 263.578305,
+    "h24_volume": 26.707770224849625,
+    "converted_volume": {
+     "btc": "0.4507668747027634",
+     "eth": "14.57403839296936",
+     "usd": "19466.13643693143"
+    },
+    "converted_last": {
+     "btc": "0.01687774272834494",
+     "eth": "0.5456853294105879",
+     "usd": "728.8566687914523"
+    },
+    "last_traded": 1796502639,
+    "expired_at": null
+   },
+   {
+    "symbol": "SUI/USD[USDC-USDC]",
+    "base": "SUI",
+    "target": "USD",
+    "coin_id": "sui",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/SUI-USD",
+    "contract_type": "perpetual",
+    "last": 0.567,
+    "h24_percentage_change": 3.134,
+    "index": 0.5667743,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.008562,
+    "open_interest_usd": 4724.841196129601,
+    "h24_volume": 64659.328079629326,
+    "converted_volume": {
+     "btc": "0.8493625274587904",
+     "eth": "27.46129491634984",
+     "usd": "36679.28539521047"
+    },
+    "converted_last": {
+     "btc": "0.00001313596278657245",
+     "eth": "0.0004247073969363041",
+     "usd": "0.5672698199096526"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "SUI/USD[WSOL-USDC]",
+    "base": "SUI",
+    "target": "USD",
+    "coin_id": "sui",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/SUI-USD",
+    "contract_type": "perpetual",
+    "last": 0.567,
+    "h24_percentage_change": 3.147,
+    "index": 0.56683665,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.003954,
+    "open_interest_usd": 3142.078605497998,
+    "h24_volume": 54936.08577410774,
+    "converted_volume": {
+     "btc": "0.7217177647361707",
+     "eth": "23.33432867951709",
+     "usd": "31167.01174321085"
+    },
+    "converted_last": {
+     "btc": "0.00001313740785435295",
+     "eth": "0.0004247541183670377",
+     "usd": "0.5673322244210629"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "TAO/USD[WGMX-USDC]",
+    "base": "TAO",
+    "target": "USD",
+    "coin_id": "bittensor",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/TAO-USD",
+    "contract_type": "perpetual",
+    "last": 145.867,
+    "h24_percentage_change": 2.02,
+    "index": 145.867145,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.00946,
+    "open_interest_usd": 33014.445080645055,
+    "h24_volume": 2492.05775520151,
+    "converted_volume": {
+     "btc": "8.424950272451877",
+     "eth": "272.392572791726",
+     "usd": "363827.1591852299"
+    },
+    "converted_last": {
+     "btc": "0.003380720312306978",
+     "eth": "0.1093042776489343",
+     "usd": "145.9946738496879"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "TON/USD[WSOL-USDC]",
+    "base": "TON",
+    "target": "USD",
+    "coin_id": "the-open-network",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/TON-USD",
+    "contract_type": "perpetual",
+    "last": 0.776,
+    "h24_percentage_change": 13.776,
+    "index": 0.77550425,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.010274,
+    "open_interest_usd": 3029.1591354674115,
+    "h24_volume": 17284.54787703957,
+    "converted_volume": {
+     "btc": "0.3106661721639149",
+     "eth": "10.04435102623562",
+     "usd": "13415.95940844081"
+    },
+    "converted_last": {
+     "btc": "0.00001797363601142251",
+     "eth": "0.0005811173712896665",
+     "usd": "0.7761822585051408"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "TRUMP/USD[USDC-USDC]",
+    "base": "TRUMP",
+    "target": "USD",
+    "coin_id": "official-trump",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/TRUMP-USD",
+    "contract_type": "perpetual",
+    "last": 0.755,
+    "h24_percentage_change": 10.102,
+    "index": 0.754696,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.010274,
+    "open_interest_usd": 11229.586273607689,
+    "h24_volume": 77467.04204778551,
+    "converted_volume": {
+     "btc": "1.355004638320068",
+     "eth": "43.80954042940718",
+     "usd": "58515.18077854819"
+    },
+    "converted_last": {
+     "btc": "0.00001749136926493507",
+     "eth": "0.0005655248899575034",
+     "usd": "0.7553558162509049"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "TRUMP/USD[WSOL-USDC]",
+    "base": "TRUMP",
+    "target": "USD",
+    "coin_id": "official-trump",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/TRUMP-USD",
+    "contract_type": "perpetual",
+    "last": 0.755,
+    "h24_percentage_change": 10.112,
+    "index": 0.754696,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.003665,
+    "open_interest_usd": 3732.3220562039983,
+    "h24_volume": 49495.06732385155,
+    "converted_volume": {
+     "btc": "0.8657364993543092",
+     "eth": "27.99069250176036",
+     "usd": "37386.38697880137"
+    },
+    "converted_last": {
+     "btc": "0.00001749136926493507",
+     "eth": "0.0005655248899575034",
+     "usd": "0.7553558162509049"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "TRX/USD[USDC-USDC]",
+    "base": "TRX",
+    "target": "USD",
+    "coin_id": "tron",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/TRX-USD",
+    "contract_type": "perpetual",
+    "last": 0.255,
+    "h24_percentage_change": -3.957,
+    "index": 0.254941555,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.008562,
+    "open_interest_usd": 11608.675118111094,
+    "h24_volume": 18310.74893215416,
+    "converted_volume": {
+     "btc": "0.1081928344116707",
+     "eth": "3.498053231173243",
+     "usd": "4672.25209825961"
+    },
+    "converted_last": {
+     "btc": "0.000005908706127343663",
+     "eth": "0.0001910382390220297",
+     "usd": "0.2551644455162077"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "TSLA/USD[USDC-USDC]",
+    "base": "TSLA",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "tesla",
+    "trade_url": "https://gmtrade.xyz/trade/TSLA-USD",
+    "contract_type": "perpetual",
+    "last": 410.535,
+    "h24_percentage_change": -0.028,
+    "index": 410.65,
+    "index_basis_percentage": 0.028,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.000958,
+    "open_interest_usd": 2.0572350000000004,
+    "h24_volume": 36.53525277990914,
+    "converted_volume": {
+     "btc": "0.3476274521194774",
+     "eth": "11.23937032192113",
+     "usd": "15012.113338281"
+    },
+    "converted_last": {
+     "btc": "0.009514850060395336",
+     "eth": "0.3076308350629971",
+     "usd": "410.8939228836051"
+    },
+    "last_traded": 1796504473,
+    "expired_at": null
+   },
+   {
+    "symbol": "UNI/USD[USDC-USDC]",
+    "base": "UNI",
+    "target": "USD",
+    "coin_id": "uniswap",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/UNI-USD",
+    "contract_type": "perpetual",
+    "last": 3.772,
+    "h24_percentage_change": 2.32,
+    "index": 3.77211205,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.008562,
+    "open_interest_usd": 11779.263532232233,
+    "h24_volume": 14767.353750163567,
+    "converted_volume": {
+     "btc": "1.291037994823761",
+     "eth": "41.74139307763188",
+     "usd": "55752.81406619221"
+    },
+    "converted_last": {
+     "btc": "0.00008742514174616165",
+     "eth": "0.002826599388341295",
+     "usd": "3.775409935282052"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "UNI/USD[WSOL-USDC]",
+    "base": "UNI",
+    "target": "USD",
+    "coin_id": "uniswap",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/UNI-USD",
+    "contract_type": "perpetual",
+    "last": 3.772,
+    "h24_percentage_change": 2.298,
+    "index": 3.7718203,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.005447,
+    "open_interest_usd": 7887.783613201882,
+    "h24_volume": 98733.37284507479,
+    "converted_volume": {
+     "btc": "8.631111500269707",
+     "eth": "279.0581061704598",
+     "usd": "372730.1261376119"
+    },
+    "converted_last": {
+     "btc": "0.00008741837994143095",
+     "eth": "0.002826380768013845",
+     "usd": "3.775117930210618"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "USD/CAD[USDC-USDC]",
+    "base": "USDCAD",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/USDCAD-USD",
+    "contract_type": "perpetual",
+    "last": 1.423,
+    "h24_percentage_change": 0,
+    "index": 1.4234,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.00042,
+    "open_interest_usd": 13618743.654995896,
+    "h24_volume": 1404.1725876345652,
+    "converted_volume": {
+     "btc": "0.04632327033386287",
+     "eth": "1.497707924476015",
+     "usd": "2000.446685702979"
+    },
+    "converted_last": {
+     "btc": "0.0000329897270049246",
+     "eth": "0.00106661242190963",
+     "usd": "1.424644451344035"
+    },
+    "last_traded": 1796505057,
+    "expired_at": null
+   },
+   {
+    "symbol": "USD/CHF[USDC-USDC]",
+    "base": "USDCHF",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/USDCHF-USD",
+    "contract_type": "perpetual",
+    "last": 0.853,
+    "h24_percentage_change": 0,
+    "index": 0.852645,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.000411,
+    "open_interest_usd": 16746466.84146475,
+    "h24_volume": 7330.131531880209,
+    "converted_volume": {
+     "btc": "0.1448544286783608",
+     "eth": "4.683383193013341",
+     "usd": "6255.464255234102"
+    },
+    "converted_last": {
+     "btc": "0.00001976150469447375",
+     "eth": "0.0006389221220170976",
+     "usd": "0.8533904511846528"
+    },
+    "last_traded": 1796499957,
+    "expired_at": null
+   },
+   {
+    "symbol": "USD/JPY[USDC-USDC]",
+    "base": "USDJPY",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/USDJPY-USD",
+    "contract_type": "perpetual",
+    "last": 160.719,
+    "h24_percentage_change": 0,
+    "index": 160.719,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.000479,
+    "open_interest_usd": 17518567.06186665,
+    "h24_volume": 31.110198545287115,
+    "converted_volume": {
+     "btc": "0.1158835429426886",
+     "eth": "3.746706554410672",
+     "usd": "5004.371404187281"
+    },
+    "converted_last": {
+     "btc": "0.003724937427641195",
+     "eth": "0.1204333861436657",
+     "usd": "160.8595135419151"
+    },
+    "last_traded": 1796471754,
+    "expired_at": null
+   },
+   {
+    "symbol": "USD/MXN[USDC-USDC]",
+    "base": "USDMXN",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/USDMXN-USD",
+    "contract_type": "perpetual",
+    "last": 19.774,
+    "h24_percentage_change": 0,
+    "index": 19.774425,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.000891,
+    "open_interest_usd": 16264187.070016854,
+    "h24_volume": 100.12933372272516,
+    "converted_volume": {
+     "btc": "0.04588988300530469",
+     "eth": "1.483695795546626",
+     "usd": "1981.731076058163"
+    },
+    "converted_last": {
+     "btc": "0.0004583060857308951",
+     "eth": "0.01481779355144045",
+     "usd": "19.79171340084921"
+    },
+    "last_traded": 1796505667,
+    "expired_at": null
+   },
+   {
+    "symbol": "VVV/USD[WGMX-USDC]",
+    "base": "VVV",
+    "target": "USD",
+    "coin_id": "venice-token",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/VVV-USD",
+    "contract_type": "perpetual",
+    "last": 23.707,
+    "h24_percentage_change": 9.719,
+    "index": 23.7065315,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.002422,
+    "open_interest_usd": 33260.63651662368,
+    "h24_volume": 23072.3760733389,
+    "converted_volume": {
+     "btc": "12.67687182537038",
+     "eth": "409.8642270631048",
+     "usd": "547444.2120638798"
+    },
+    "converted_last": {
+     "btc": "0.0005494393722204902",
+     "eth": "0.01776428339067861",
+     "usd": "23.727257666213"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "WIF/USD[WSOL-USDC]",
+    "base": "WIF",
+    "target": "USD",
+    "coin_id": "dogwifcoin",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/WIF-USD",
+    "contract_type": "perpetual",
+    "last": 0.122,
+    "h24_percentage_change": 7.289,
+    "index": 0.12159335,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.011416,
+    "open_interest_usd": 5069.923049053138,
+    "h24_volume": 735771.0323326653,
+    "converted_volume": {
+     "btc": "2.073501097005381",
+     "eth": "67.03971895793623",
+     "usd": "89543.08207107995"
+    },
+    "converted_last": {
+     "btc": "0.000002818133639254074",
+     "eth": "0.0000911149202835502",
+     "usd": "0.1216996567358671"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "WLD/USD[WGMX-USDC]",
+    "base": "WLD",
+    "target": "USD",
+    "coin_id": "worldcoin-wld",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/WLD-USD",
+    "contract_type": "perpetual",
+    "last": 0.195,
+    "h24_percentage_change": 4.061,
+    "index": 0.1948562,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.010274,
+    "open_interest_usd": 41603.607870424545,
+    "h24_volume": 3583859.2910595415,
+    "converted_volume": {
+     "btc": "16.18515784561129",
+     "eth": "523.2929149768383",
+     "usd": "698947.7456250387"
+    },
+    "converted_last": {
+     "btc": "0.000004516125364069825",
+     "eth": "0.0001460138003415113",
+     "usd": "0.1950265590417195"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "WLFI/USD[USDC-USDC]",
+    "base": "WLFI",
+    "target": "USD",
+    "coin_id": "world-liberty-financial",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/WLFI-USD",
+    "contract_type": "perpetual",
+    "last": 0.01,
+    "h24_percentage_change": 0,
+    "index": 0.00716314,
+    "index_basis_percentage": -28.517,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.010274,
+    "open_interest_usd": 804.275425269224,
+    "h24_volume": 212629.57791575318,
+    "converted_volume": {
+     "btc": "0.04938313972595205",
+     "eth": "1.596638561353859",
+     "usd": "2132.585577019859"
+    },
+    "converted_last": {
+     "btc": "0.0000002322496249581906",
+     "eth": "0.000007509014394913909",
+     "usd": "0.01002958101090159"
+    },
+    "last_traded": 1796394664,
+    "expired_at": null
+   },
+   {
+    "symbol": "WTI/USD[USDC-USDC]",
+    "base": "WTI",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "crude-oil-wti-futures",
+    "trade_url": "https://gmtrade.xyz/trade/WTI-USD",
+    "contract_type": "perpetual",
+    "last": 83.185,
+    "h24_percentage_change": 0.265,
+    "index": 83.185,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.001142,
+    "open_interest_usd": 3800943.515470165,
+    "h24_volume": 2670.2782020107347,
+    "converted_volume": {
+     "btc": "5.148174886332755",
+     "eth": "166.4490064772594",
+     "usd": "222321.2936944832"
+    },
+    "converted_last": {
+     "btc": "0.001927954503937511",
+     "eth": "0.06233395694573035",
+     "usd": "83.25772705146379"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "XAG/USD[USDC-USDC]",
+    "base": "XAG",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "silver",
+    "trade_url": "https://gmtrade.xyz/trade/XAG-USD",
+    "contract_type": "perpetual",
+    "last": 46.165,
+    "h24_percentage_change": -0.431,
+    "index": 46.165,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.000725,
+    "open_interest_usd": 1045672.7380640758,
+    "h24_volume": 16552.641717431456,
+    "converted_volume": {
+     "btc": "17.71054455826768",
+     "eth": "572.6111895928218",
+     "usd": "764820.7889519944"
+    },
+    "converted_last": {
+     "btc": "0.001069952751989844",
+     "eth": "0.03459334161687373",
+     "usd": "46.20536117486116"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "XAU/USD[USDC-USDC]",
+    "base": "XAU",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "gold",
+    "trade_url": "https://gmtrade.xyz/trade/XAU-USD",
+    "contract_type": "perpetual",
+    "last": 3794.565,
+    "h24_percentage_change": -0.077,
+    "index": 3794.565,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.001142,
+    "open_interest_usd": 2770513.3751870818,
+    "h24_volume": 5.581209540360374,
+    "converted_volume": {
+     "btc": "0.4908424155816701",
+     "eth": "15.86974689367348",
+     "usd": "21196.77812848659"
+    },
+    "converted_last": {
+     "btc": "0.08794552722526466",
+     "eth": "2.843424311327466",
+     "usd": "3797.882515465982"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "XCU/USD[USDC-USDC]",
+    "base": "XCU",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "copper-futures",
+    "trade_url": "https://gmtrade.xyz/trade/XCU-USD",
+    "contract_type": "perpetual",
+    "last": 5.669,
+    "h24_percentage_change": 1.196,
+    "index": 5.6685,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.000588,
+    "open_interest_usd": 867573.6759971587,
+    "h24_volume": 4676.138775781904,
+    "converted_volume": {
+     "btc": "0.6143378912070302",
+     "eth": "19.86255981789029",
+     "usd": "26529.86694396841"
+    },
+    "converted_last": {
+     "btc": "0.0001313771726341261",
+     "eth": "0.004247641220735379",
+     "usd": "5.67345586092712"
+    },
+    "last_traded": 1796515862,
+    "expired_at": null
+   },
+   {
+    "symbol": "XLM/USD[USDC-USDC]",
+    "base": "XLM",
+    "target": "USD",
+    "coin_id": "stellar",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/XLM-USD",
+    "contract_type": "perpetual",
+    "last": 0.119,
+    "h24_percentage_change": 14.827,
+    "index": 0.1188291,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.008562,
+    "open_interest_usd": 2.0263842225215,
+    "h24_volume": 1.6826215127439323,
+    "converted_volume": {
+     "btc": "0.000004634053092710023",
+     "eth": "0.0001498265987995418",
+     "usd": "0.2001192075574766"
+    },
+    "converted_last": {
+     "btc": "0.000002754067422538208",
+     "eth": "0.00008904355356494424",
+     "usd": "0.1189329900050621"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "XMR/USD[WGMX-USDC]",
+    "base": "XMR",
+    "target": "USD",
+    "coin_id": "monero",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/XMR-USD",
+    "contract_type": "perpetual",
+    "last": 253.151,
+    "h24_percentage_change": -7.786,
+    "index": 253.1512,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.010274,
+    "open_interest_usd": 9717.171238629759,
+    "h24_volume": 640.9092420460931,
+    "converted_volume": {
+     "btc": "3.760350133864803",
+     "eth": "121.5783374900621",
+     "usd": "162388.7931088848"
+    },
+    "converted_last": {
+     "btc": "0.005867211591238632",
+     "eth": "0.1896966520593853",
+     "usd": "253.372525243139"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "XPD/USD[USDC-USDC]",
+    "base": "XPD",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "palladium",
+    "trade_url": "https://gmtrade.xyz/trade/XPD-USD",
+    "contract_type": "perpetual",
+    "last": 964.43,
+    "h24_percentage_change": -0.01,
+    "index": 964.43,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.000119,
+    "open_interest_usd": 470569.65190506814,
+    "h24_volume": 27.396650968378214,
+    "converted_volume": {
+     "btc": "0.6123785193515187",
+     "eth": "19.79921008602021",
+     "usd": "26445.25247469264"
+    },
+    "converted_last": {
+     "btc": "0.02235231306404344",
+     "eth": "0.7226872404540569",
+     "usd": "965.2731826680678"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "XPL/USD[USDC-USDC]",
+    "base": "XPL",
+    "target": "USD",
+    "coin_id": "plasma",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/XPL-USD",
+    "contract_type": "perpetual",
+    "last": 0.046,
+    "h24_percentage_change": 0,
+    "index": 0.0242787,
+    "index_basis_percentage": -46.937,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.008471,
+    "open_interest_usd": 282.0045912163592,
+    "h24_volume": 10705.098274356866,
+    "converted_volume": {
+     "btc": "0.0113520634214791",
+     "eth": "0.3670309808216377",
+     "usd": "490.2330401916202"
+    },
+    "converted_last": {
+     "btc": "0.000001060435236607961",
+     "eth": "0.00003428562460755999",
+     "usd": "0.04579435215143526"
+    },
+    "last_traded": 1796246732,
+    "expired_at": null
+   },
+   {
+    "symbol": "XPT/USD[USDC-USDC]",
+    "base": "XPT",
+    "target": "USD",
+    "coin_id": null,
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": "platinum",
+    "trade_url": "https://gmtrade.xyz/trade/XPT-USD",
+    "contract_type": "perpetual",
+    "last": 1371.865,
+    "h24_percentage_change": 0.279,
+    "index": 1371.865,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.000466,
+    "open_interest_usd": 605836.010166036,
+    "h24_volume": 6.596624206405732,
+    "converted_volume": {
+     "btc": "0.209741746741763",
+     "eth": "6.781297475859469",
+     "usd": "9057.589826864998"
+    },
+    "converted_last": {
+     "btc": "0.03179531532781431",
+     "eth": "1.027995117453319",
+     "usd": "1373.064395281076"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "XRP/USD[USDC-USDC]",
+    "base": "XRP",
+    "target": "USD",
+    "coin_id": "ripple",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/XRP-USD",
+    "contract_type": "perpetual",
+    "last": 0.739,
+    "h24_percentage_change": 2.038,
+    "index": 0.7390396,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.001292,
+    "open_interest_usd": 26482.236614754802,
+    "h24_volume": 883573.0531711192,
+    "converted_volume": {
+     "btc": "15.13428585193407",
+     "eth": "489.316485825856",
+     "usd": "653566.3772177881"
+    },
+    "converted_last": {
+     "btc": "0.00001712850544458949",
+     "eth": "0.0005537929026578083",
+     "usd": "0.7396857281604012"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "XRP/USD[WSOL-USDC]",
+    "base": "XRP",
+    "target": "USD",
+    "coin_id": "ripple",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/XRP-USD",
+    "contract_type": "perpetual",
+    "last": 0.739,
+    "h24_percentage_change": 2.056,
+    "index": 0.73908735,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": -0.000255,
+    "open_interest_usd": 17695.061775935927,
+    "h24_volume": 398294.0669886803,
+    "converted_volume": {
+     "btc": "6.82262288216203",
+     "eth": "220.5866788480123",
+     "usd": "294631.4721317349"
+    },
+    "converted_last": {
+     "btc": "0.00001712961213242459",
+     "eth": "0.000553828683705403",
+     "usd": "0.7397335199073113"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   },
+   {
+    "symbol": "ZEC/USD[WGMX-USDC]",
+    "base": "ZEC",
+    "target": "USD",
+    "coin_id": "zcash",
+    "target_coin_id": "unstable-states-dollar",
+    "rwa_id": null,
+    "trade_url": "https://gmtrade.xyz/trade/ZEC-USD",
+    "contract_type": "perpetual",
+    "last": 835.043,
+    "h24_percentage_change": -5.605,
+    "index": 835.04339,
+    "index_basis_percentage": 0,
+    "bid_ask_spread": 0,
+    "funding_rate": 0.010123,
+    "open_interest_usd": 50714.71562864572,
+    "h24_volume": 1722.3204928930572,
+    "converted_volume": {
+     "btc": "33.3330283633517",
+     "eth": "1077.711922469369",
+     "usd": "1439469.744543612"
+    },
+    "converted_last": {
+     "btc": "0.01935355730881466",
+     "eth": "0.6257325085060614",
+     "usd": "835.7734524343215"
+    },
+    "last_traded": 1796517351,
+    "expired_at": null
+   }
+  ]
+ }
+}

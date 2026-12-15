@@ -1,0 +1,19 @@
+{
+ "url": "https://api.imperial.trade/api/v1/stats/open-interest",
+ "status": 200,
+ "fetchedAt": "2026-12-06T00:43:29.882Z",
+ "body": {
+  "grouping": "venue",
+  "asOf": "2026-12-06T00:42:39.394786769Z",
+  "rows": [
+   {
+    "label": "sunrise",
+    "longUsd": "657868.741883",
+    "shortUsd": "259838.860312",
+    "totalUsd": "917707.602195",
+    "traderCount": 231,
+    "positionCount": 438
+   }
+  ]
+ }
+}
