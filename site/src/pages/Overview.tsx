@@ -3,12 +3,12 @@ import { FRESH, MARKETS, VENUE_BY_ID, VENUE_MARKETS, getDataVersion, inScope, sa
 import { usePriceSeries, type PriceSource } from "../lib/prices";
 
 const SOURCE_LABEL: Record<PriceSource, string> = { phoenix: "Phoenix candles", coingecko: "CoinGecko", sample: "sample path" };
-import { arrow, dayLabel, fmtFee, fmtM, fmtPrice, freshLabel, pctLabel, signedOr, splitM, tone } from "../lib/format";
+import { arrow, fmtFee, fmtM, fmtPrice, freshLabel, pctLabel, signedOr, splitM, tone } from "../lib/format";
 import { useApp, useMobile } from "../lib/app";
 import { LEGEND, THRESHOLDS, DIVERGING, type ColorBy } from "../lib/scales";
 import { buildGroups, hiddenVenues, symOfKey, venueOfKey, type GroupBy } from "../lib/mapdata";
 import { MarketMap, SPEC_MOBILE, SPEC_OVERVIEW } from "../components/MarketMap";
-import { BigNum, ChangePill, Dash, Fresh, Kpi, Legend, LineChart, Link, Segmented, SectionCard, SEG_COLORS, ShareBar, Sparkline, Swatch } from "../components/ui";
+import { BigNum, ChangePill, Dash, Fresh, Kpi, Legend, Link, Segmented, SectionCard, SEG_COLORS, ShareBar, Sparkline, Swatch } from "../components/ui";
 import { ProtocolsTable } from "../components/ProtocolsTable";
 
 export function Overview() {
@@ -20,8 +20,7 @@ export function Overview() {
 
   return (
     <>
-      <Hero totals={totals} mobile={mobile} />
-      <MarketShare share={share} mobile={mobile} />
+      <Hero totals={totals} share={share} mobile={mobile} />
       <MapAndDetail mobile={mobile} />
       <SectionCard pad={mobile ? "22px 0 8px" : "28px 0 12px"} gap={12}>
         <div className="between" style={{ padding: mobile ? "0 22px" : "0 36px" }}>
@@ -34,19 +33,64 @@ export function Overview() {
   );
 }
 
-function Hero({ totals, mobile }: { totals: ReturnType<typeof scopedTotals>; mobile: boolean }) {
-  const series = totals.daily.map((d) => d.volume);
-  const dates = totals.daily;
-  const axis = niceAxis(series);
-  const chart = (h: number, ticks: number, labels: boolean) => (
-    <LineChart values={series} height={h} lo={axis.lo} hi={axis.hi} grid={axis.grid.slice(-ticks)} gridLabels={labels} fmtGrid={(g) => (g >= 1000 ? `$${+(g / 1000).toFixed(2)}B` : `$${+g.toFixed(1)}M`)} endDot={!mobile} width={mobile ? 2 : 2.25}
-      label={`Daily volume over the last ${series.length} days, ${fmtM(series.at(-1))} on ${dayLabel(dates.at(-1)!.date)}`} />
-  );
+function Hero({ totals, share, mobile }: { totals: ReturnType<typeof scopedTotals>; share: (ShareSlice & { color: string })[]; mobile: boolean }) {
+  const { scope } = useApp();
+  const venues = scopedVenues(scope);
   const week = totals.weekChange;
-  const why30 = totals.dailyExcludes.length ? `Daily history for ${totals.dailyExcludes.join(" and ")} isn't captured yet` : undefined;
-  const excl = totals.dailyExcludes.length ? `Daily chart and 30d total leave out ${totals.dailyExcludes.join(" and ")}: daily history not captured yet` : null;
-  const weekPill = week == null ? <span className="pill flat">—</span>
+  const weekPill = week == null ? null
     : <span className={`pill ${week >= 0 ? "up" : "down"}`} style={{ padding: mobile ? "5px 11px" : "6px 12px", fontSize: mobile ? 13 : 14, alignSelf: mobile ? "flex-start" : undefined }}>{arrow(week)} this week</span>;
+
+  // 24h volume by venue: exact rolling-24h figures, Jupiter included.
+  const byVenue = (
+    <div style={{ display: "flex", flexDirection: "column", gap: mobile ? 10 : 12, marginTop: mobile ? 16 : 26 }}>
+      {mobile && <ShareBar slices={share} height={mobile ? 10 : 12} label={`Share of 24h volume: ${share.map((s) => `${s.name} ${pctLabel(s.pct)}`).join(", ")}`} />}
+      <div style={{ display: "flex", flexDirection: "column", gap: mobile ? 4 : 10, marginTop: 6 }}>
+        {share.map((s) => (
+          <div key={s.name} style={{ display: "grid", gridTemplateColumns: mobile ? "minmax(0,1fr) auto auto" : "150px minmax(0,1fr) 90px 56px", alignItems: "center", gap: mobile ? 12 : 18, minHeight: mobile ? 32 : 34, fontSize: mobile ? 14 : 15 }}>
+            <span className="row" style={{ gap: 10, minWidth: 0 }}><Swatch color={s.color} /><span>{s.name}</span></span>
+            {!mobile && <span style={{ height: 6, borderRadius: 999, background: "var(--hair)", overflow: "hidden" }}><span style={{ display: "block", height: "100%", width: `${Math.max(s.pct, 0.5)}%`, background: s.color, borderRadius: 999 }} /></span>}
+            <span style={{ fontVariantNumeric: "tabular-nums", textAlign: "right" }}>{fmtM((s.pct / 100) * totals.vol24h)}</span>
+            <span className="muted" style={{ textAlign: "right", fontVariantNumeric: "tabular-nums" }}>{pctLabel(s.pct)}</span>
+          </div>
+        ))}
+      </div>
+      <span className="cap" style={{ marginTop: 2 }}>Rolling 24h volume reported by each venue</span>
+    </div>
+  );
+
+  // Open interest by venue.
+  const oiRows = venues.filter((v) => v.oi != null).sort((a, b) => (b.oi ?? 0) - (a.oi ?? 0));
+  const oiList = (
+    <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
+      {oiRows.map((v) => (
+        <div key={v.id} className="row" style={{ justifyContent: "space-between", fontSize: 13 }}>
+          <span className="muted">{v.name}</span><span style={{ fontVariantNumeric: "tabular-nums" }}>{fmtM(v.oi)}</span>
+        </div>
+      ))}
+    </div>
+  );
+
+  // Long vs short: only pool venues report a split; order books are always 50/50.
+  const split = venues.filter((v) => v.oiLong != null && v.oiShort != null);
+  const long = split.reduce((a, v) => a + (v.oiLong ?? 0), 0);
+  const short = split.reduce((a, v) => a + (v.oiShort ?? 0), 0);
+  const longPct = long + short > 0 ? (long / (long + short)) * 100 : null;
+  const books = venues.filter((v) => v.oiLong == null && v.oi != null).map((v) => v.name);
+  const lsBody = longPct == null ? <Dash why="No venue in scope reports long and short open interest" /> : (
+    <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+      <div className="row" style={{ alignItems: "baseline", gap: 10 }}>
+        <span style={{ fontSize: mobile ? 30 : 44, fontWeight: 500, letterSpacing: "-0.03em", lineHeight: 1 }}>{longPct.toFixed(0)}%</span>
+        <span className="muted" style={{ fontSize: mobile ? 13 : 15 }}>long</span>
+      </div>
+      <div role="img" aria-label={`${longPct.toFixed(0)}% long, ${(100 - longPct).toFixed(0)}% short`} style={{ display: "flex", height: 8, borderRadius: 999, overflow: "hidden", gap: 2 }}>
+        <span style={{ width: `${longPct}%`, background: "var(--up)" }} /><span style={{ flex: 1, background: "var(--down)" }} />
+      </div>
+      <div className="row" style={{ justifyContent: "space-between", fontSize: 13 }}>
+        <span className="muted">Long {fmtM(long)}</span><span className="muted">Short {fmtM(short)}</span>
+      </div>
+      <span className="cap">{split.map((v) => v.name).join(", ")}{books.length ? `. ${books.join(" and ")} ${books.length > 1 ? "are order books" : "is an order book"}: every long has a short` : ""}</span>
+    </div>
+  );
 
   if (mobile) {
     return (
@@ -57,19 +101,19 @@ function Hero({ totals, mobile }: { totals: ReturnType<typeof scopedTotals>; mob
             <Fresh f={FRESH.totals} />
           </div>
           <div style={{ marginTop: 8 }}><BigNum value={totals.vol24h} format={splitM} size={68} unitSize={36} /></div>
-          <div style={{ marginTop: 10, display: "flex" }}>{weekPill}</div>
-          <div style={{ marginTop: 18 }}>{chart(120, 1, false)}</div>
-          <div className="row muted" style={{ justifyContent: "space-between", fontSize: 11, marginTop: 6 }}><span>{dayLabel(dates[0].date)}</span><span>{dayLabel(dates.at(-1)!.date)}</span></div>
-          {excl && <span className="muted" style={{ fontSize: 11, marginTop: 4 }}>{excl}</span>}
+          {weekPill && <div style={{ marginTop: 10, display: "flex" }}>{weekPill}</div>}
+          {byVenue}
         </section>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 12 }}>
-          {[{ l: "Open interest", v: totals.oi, f: freshLabel(FRESH.totals) }, { l: "30d volume", v: totals.vol30d, f: "daily" }].map((k) => (
-            <div key={k.l} className="card" style={{ borderRadius: 20, padding: 18, display: "flex", flexDirection: "column", gap: 14 }}>
-              <span style={{ fontSize: 13, fontWeight: 500, color: "var(--muted)" }}>{k.l}</span>
-              <BigNum value={k.v} why={why30} format={splitM} size={30} unitSize={18} unitGap={2} />
-              <span className="muted" style={{ fontSize: 11 }}>{k.f}</span>
-            </div>
-          ))}
+          <div className="card" style={{ borderRadius: 20, padding: 18, display: "flex", flexDirection: "column", gap: 14 }}>
+            <span style={{ fontSize: 13, fontWeight: 500, color: "var(--muted)" }}>Open interest</span>
+            <BigNum value={totals.oi} format={splitM} size={30} unitSize={18} unitGap={2} />
+            {oiList}
+          </div>
+          <div className="card" style={{ borderRadius: 20, padding: 18, display: "flex", flexDirection: "column", gap: 14 }}>
+            <span style={{ fontSize: 13, fontWeight: 500, color: "var(--muted)" }}>Long vs short</span>
+            {lsBody}
+          </div>
         </div>
       </>
     );
@@ -77,7 +121,7 @@ function Hero({ totals, mobile }: { totals: ReturnType<typeof scopedTotals>; mob
 
   return (
     <section style={{ display: "flex", flexWrap: "wrap", gap: 20 }}>
-      <div className="card" style={{ flex: "2 1 620px", minWidth: 0, padding: "32px 36px 24px", display: "flex", flexDirection: "column", gap: 6 }}>
+      <div className="card" style={{ flex: "2 1 620px", minWidth: 0, padding: "32px 36px 28px", display: "flex", flexDirection: "column", gap: 6 }}>
         <div className="row" style={{ justifyContent: "space-between", gap: 12, flexWrap: "wrap" }}>
           <h1 style={{ margin: 0, fontSize: 15, fontWeight: 500, color: "var(--muted)", letterSpacing: "-0.005em" }}>Solana perps · 24h volume</h1>
           <Fresh f={FRESH.totals} />
@@ -86,45 +130,16 @@ function Hero({ totals, mobile }: { totals: ReturnType<typeof scopedTotals>; mob
           <BigNum value={totals.vol24h} format={splitM} size={104} unitSize={52} unitGap={4} />
           {weekPill}
         </div>
-        <div style={{ marginTop: 22 }}>{chart(200, 2, true)}</div>
-        <div className="row muted" style={{ justifyContent: "space-between", fontSize: 12, marginTop: 10 }}>
-          <span>{dayLabel(dates[0].date)}</span><span>{dayLabel(dates[Math.floor((dates.length - 1) / 2)].date)}</span><span>{dayLabel(dates.at(-1)!.date)}</span>
-        </div>
-        {excl && <span className="cap" style={{ marginTop: 4 }}>{excl}</span>}
+        {byVenue}
       </div>
       <div style={{ flex: "1 1 280px", minWidth: 0, display: "flex", flexDirection: "column", gap: 20 }}>
-        <Kpi label="Open interest" right={<Fresh f={FRESH.totals} />}><BigNum value={totals.oi} format={splitM} size={52} unitSize={28} /></Kpi>
-        <Kpi label="30d volume" right={<span className="cap">daily</span>}><BigNum value={totals.vol30d} why={why30} format={splitM} size={52} unitSize={28} /></Kpi>
+        <Kpi label="Open interest" right={<Fresh f={FRESH.totals} />}>
+          <BigNum value={totals.oi} format={splitM} size={52} unitSize={28} />
+          {oiList}
+        </Kpi>
+        <Kpi label="Long vs short" right={<span className="cap">pool venues</span>}>{lsBody}</Kpi>
       </div>
     </section>
-  );
-}
-
-function MarketShare({ share, mobile }: { share: (ShareSlice & { color: string })[]; mobile: boolean }) {
-  const aria = `Share of 24h volume: ${share.map((s) => `${s.name} ${pctLabel(s.pct)}`).join(", ")}`;
-  return (
-    <SectionCard pad={mobile ? "22px" : "28px 36px 30px"} gap={mobile ? 16 : 20}>
-      <div className="between">
-        <h2 className="h2" style={{ fontSize: mobile ? 20 : 22 }}>Market share</h2>
-        {!mobile && <span className="cap">24h volume by venue · {freshLabel(FRESH.totals)}</span>}
-      </div>
-      <ShareBar slices={share} height={mobile ? 10 : 12} label={aria} />
-      {mobile ? (
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          {share.map((s) => (
-            <div key={s.name} className="row" style={{ justifyContent: "space-between", minHeight: 36, fontSize: 14 }}>
-              <span className="row" style={{ gap: 10 }}><Swatch color={s.color} />{s.name}</span><span className="muted">{pctLabel(s.pct)}</span>
-            </div>
-          ))}
-        </div>
-      ) : (
-        <div style={{ display: "flex", flexWrap: "wrap", gap: "10px 28px" }}>
-          {share.map((s) => (
-            <div key={s.name} className="row" style={{ gap: 8, fontSize: 14 }}><Swatch color={s.color} /><span>{s.name}</span><span className="muted">{pctLabel(s.pct)}</span></div>
-          ))}
-        </div>
-      )}
-    </SectionCard>
   );
 }
 
@@ -255,16 +270,4 @@ function Detail({ tileKey, mobile, groupBy }: { tileKey: string; mobile: boolean
       </div>
     </aside>
   );
-}
-
-/** Axis bounds and up to 3 round grid lines for a volume series (USD millions). */
-function niceAxis(values: number[]) {
-  const max = Math.max(...values, 1), min = Math.min(...values, max);
-  const raw = (max - Math.min(min, max * 0.5)) / 3;
-  const mag = 10 ** Math.floor(Math.log10(raw));
-  const step = [1, 2, 2.5, 5, 10].map((k) => k * mag).find((x) => x >= raw) ?? 10 * mag;
-  const lo = Math.max(0, Math.floor((min * 0.9) / step) * step), hi = Math.ceil((max * 1.05) / step) * step;
-  const grid: number[] = [];
-  for (let g = lo + step; g < hi; g += step) grid.push(g);
-  return { lo, hi, grid: grid.slice(-3) };
 }

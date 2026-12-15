@@ -7,7 +7,7 @@ import { useFeed } from "./feed";
 import { MARKETS, VENUES, install, type AssetClass, type DayPoint, type HealthCheck, type Market, type Snapshot, type Venue, type VenueId, type VenueMarket } from "./data";
 
 // Raw documents, as the backend writes them (USD units, fractions).
-interface LiveDoc { id: string; vol24h?: number; oi?: number; takerFee?: number; volSource?: string; oiSource?: string; error?: string; updatedAt: number }
+interface LiveDoc { id: string; vol24h?: number; oi?: number; oiLong?: number; oiShort?: number; takerFee?: number; volSource?: string; oiSource?: string; error?: string; updatedAt: number }
 interface MarketDoc { id: string; venueId: string; symbol: string; asset?: string | null; allInCostBps?: number | null; mark?: number; oiUsd?: number; vol24h?: number; funding1h?: number; change24h?: number; assetClass?: string; updatedAt: number }
 interface HealthDoc { id: string; venueId: string; metric: string; ours?: number | null; ref?: number | null; diffPct?: number | null; ok?: boolean; refSource?: string; checkedAt: number }
 interface DailyDoc { id: string; venueId: string; day: string; volume?: number; oi?: number; updatedAt: number }
@@ -119,6 +119,7 @@ export function buildSnapshot(liveDocs: LiveDoc[], marketDocs: MarketDoc[], dail
       ...b,
       vol24h: vol / 1e6,
       oi: M(oi),
+      oiLong: M(l.oiLong), oiShort: M(l.oiShort),
       takerFee: fee != null ? { lo: fee, hi: fee } : b.takerFee,
       chg7d: snap.daily ? chg7d(b.id) : b.chg7d,
       fresh: { kind: "live", agoSec: Math.max(0, now - at) },

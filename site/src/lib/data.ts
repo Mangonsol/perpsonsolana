@@ -48,6 +48,10 @@ export interface Venue {
   type: VenueType;
   vol24h: number;
   oi: number | null;
+  /** Long / short open interest, $M, for pool venues that report it. Order books match every
+   * long with a short, so they have no split. */
+  oiLong?: number | null;
+  oiShort?: number | null;
   /** Taker fee in bps; a range when the venue tiers it. */
   takerFee: { lo: number; hi: number } | null;
   chg7d: number | null;
