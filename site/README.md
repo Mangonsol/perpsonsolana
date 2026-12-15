@@ -15,4 +15,4 @@ npm run dev      # local dev server
 npm run build    # copies ../data into public/data, type-checks, builds to dist/
 ```
 
-Pages: Overview, Protocols, Compare, Costs and Risk (the CoinGecko-powered risk radar).
+Pages: Overview, Protocols, Heatmaps, Compare and Solana vs CEX (the CoinGecko-powered comparison with Binance, OKX, Bybit and Hyperliquid).

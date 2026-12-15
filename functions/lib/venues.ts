@@ -195,7 +195,9 @@ export function parseJupiter(stats: Record<string, any>, jlp: any, poolInfo: Rec
       venueId: "jupiter", symbol: sym, asset: KNOWN_CG[sym], mark: price, index: price,
       change24h: num(s.priceChange24H), assetClass: "crypto" as AssetClass, takerFee: openFee === null ? null : openFee / 100,
       oiUsd: oiLong === null && oiShort === null ? null : (oiLong ?? 0) + (oiShort ?? 0),
-      vol24h: num(s.volume),
+      // Jupiter's stats API has briefly returned volume 0 (and a bogus 24h change) for SOL, its
+      // busiest market: a zero on a market with open interest is a bad read, not a quiet day.
+      vol24h: num(s.volume) === 0 && (oiLong ?? 0) + (oiShort ?? 0) > 1e6 ? null : num(s.volume),
       funding1h: borrow === null ? null : borrow / 100, // Jupiter charges hourly borrow, not funding
     };
   });

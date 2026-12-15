@@ -7,7 +7,7 @@
     "doc": "docs"
   },
   "scripts": {
-    "test": "node --test tests/parsers.test.ts tests/risk.test.ts",
+    "test": "node --test tests/parsers.test.ts tests/cex.test.ts",
     "probe": "node probes/probe.mjs"
   },
   "keywords": [],

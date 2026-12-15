@@ -9,7 +9,7 @@ export const NAV: { href: string; label: string; match: (p: string) => boolean }
   { href: "/protocols", label: "Protocols", match: (p) => p.startsWith("/protocols") || p.startsWith("/venues") },
   { href: "/heatmaps", label: "Heatmaps", match: (p) => p.startsWith("/heatmaps") },
   { href: "/assets/BTC", label: "Compare", match: (p) => p.startsWith("/assets") },
-  { href: "/risk", label: "Risk", match: (p) => p.startsWith("/risk") },
+  { href: "/cex", label: "vs CEX", match: (p) => p.startsWith("/cex") || p.startsWith("/risk") },
 ];
 
 const SearchIcon = ({ size = 13, stroke = 2 }: { size?: number; stroke?: number }) => (

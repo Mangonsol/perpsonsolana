@@ -8,12 +8,12 @@ import { Heatmaps } from "./pages/Heatmaps";
 import { VenuePage } from "./pages/Venue";
 import { AssetPage } from "./pages/Asset";
 import { Protocols, NotFound } from "./pages/Misc";
-import { RiskPage } from "./pages/Risk";
+import { CexPage } from "./pages/Cex";
 
 function route(path: string): { el: React.ReactNode; title: string } {
   if (path === "/") return { el: <Overview />, title: "Perps on Solana" };
   if (path === "/heatmaps") return { el: <Heatmaps />, title: "Heatmaps · Perps on Solana" };
-  if (path === "/risk") return { el: <RiskPage />, title: "Risk radar · Perps on Solana" };
+  if (path === "/cex" || path === "/risk") return { el: <CexPage />, title: "Solana vs CEX · Perps on Solana" };
   if (path === "/protocols") return { el: <Protocols />, title: "Protocols · Perps on Solana" };
   const v = path.match(/^\/venues\/([^/]+)$/);
   if (v && VENUE_BY_ID[v[1] as VenueId]) return { el: <VenuePage id={v[1] as VenueId} />, title: `${VENUE_BY_ID[v[1] as VenueId].name} · Perps on Solana` };

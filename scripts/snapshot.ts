@@ -5,14 +5,16 @@
 //
 //   node scripts/snapshot.ts [dataDir]        (default: ./data)
 //   COINGECKO_API_KEY is read from the environment (GitHub secret / .env.local), never from code.
-import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync, existsSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import ingestTick from "../functions/ingestTick.ts";
 import ingestDaily from "../functions/ingestDaily.ts";
-import ingestRisk from "../functions/ingestRisk.ts";
+import ingestCex from "../functions/ingestCex.ts";
 
 const DIR = process.argv[2] ?? "data";
-const COLLECTIONS = ["live", "markets", "daily", "health", "risk"] as const;
+const COLLECTIONS = ["live", "markets", "daily", "health", "cex", "cexvenues"] as const;
+// Collections no longer produced: removed from the published data.
+for (const old of ["risk"]) rmSync(join(DIR, `${old}.json`), { force: true });
 mkdirSync(DIR, { recursive: true });
 
 // path ("markets/phoenix__SOL") -> document
@@ -46,14 +48,30 @@ const run = async (name: string, f: () => Promise<any>) => {
   console.log(name, JSON.stringify(results[name]).slice(0, 400));
 };
 
-// Local testing: SNAPSHOT_ONLY=tick,daily limits the steps; FORCE_DAILY=1 forces a full daily pass.
+// Local testing: SNAPSHOT_ONLY=tick,daily limits the steps; FORCE_DAILY=1 forces a full daily pass;
+// FORCE_CEX=1 refreshes the CoinGecko derivatives comparison outside its hourly slot.
 const only = process.env.SNAPSHOT_ONLY?.split(",");
 const want = (s: string) => !only || only.includes(s);
 if (want("tick")) await run("tick", () => ingestTick({ force: true }, ctx));
 // The daily job decides by UTC hour what to do (full pass, Phoenix OI pass, Jupiter capture):
 // run it once per hour, on the first snapshot of that hour.
 if (want("daily") && (process.env.FORCE_DAILY === "1" || meta.lastDailyHour !== hourKey)) { await run("daily", () => ingestDaily(process.env.FORCE_DAILY === "1" ? { force: true } : {}, ctx)); meta.lastDailyHour = hourKey; }
-if (want("risk")) await run("risk", () => ingestRisk({}, ctx));
+// CoinGecko derivatives data changes slowly: refresh it once per hour (FORCE_CEX=1 forces it).
+if (want("cex") && (process.env.FORCE_CEX === "1" || meta.lastCexHour !== hourKey)) {
+  const markets = [...store].filter(([p]) => p.startsWith("markets/")).map(([, d]) => d);
+  await run("cex", async () => {
+    const r = await ingestCex({ markets }, ctx);
+    // Replace both collections so coins that dropped out of the list disappear.
+    if (r.docs.length) {
+      for (const p of [...store.keys()]) if (p.startsWith("cex/") || p.startsWith("cexvenues/")) store.delete(p);
+      for (const d of r.docs) store.set(`cex/${d.cgId}`, d);
+      for (const [k, v] of Object.entries(r.venues)) store.set(`cexvenues/${k}`, v);
+    }
+    const { docs, venues, ...summary } = r;
+    return { ...summary, docs: docs.length };
+  });
+  meta.lastCexHour = hourKey;
+}
 
 for (const c of COLLECTIONS) {
   const docs = [...store].filter(([p]) => p.startsWith(`${c}/`)).map(([p, d]) => ({ id: p.slice(c.length + 1), ...d })).sort((a, b) => a.id.localeCompare(b.id));

@@ -5,8 +5,10 @@
 import { useEffect, useState } from "react";
 
 const BASES = [import.meta.env.VITE_DATA_BASE as string | undefined, "/data"].filter(Boolean) as string[];
-const NAMES = ["live", "markets", "daily", "health", "risk"] as const;
+const NAMES = ["live", "markets", "daily", "health", "cex", "cexvenues"] as const;
 export type FeedName = (typeof NAMES)[number];
+// Hourly extras: a missing file (e.g. before their first run) must not take the core feeds down.
+const OPTIONAL = new Set<FeedName>(["cex", "cexvenues"]);
 type State = { data: Partial<Record<FeedName, unknown[]>>; error: string | null; loaded: boolean };
 
 let state: State = { data: {}, error: null, loaded: false };
@@ -28,7 +30,7 @@ async function doFetch() {
     try {
       const got = await Promise.all(NAMES.map(async (n) => {
         const r = await fetch(`${base}/${n}.json`, { cache: "no-cache" });
-        if (!r.ok) throw new Error(`${r.status} ${n}`);
+        if (!r.ok) { if (OPTIONAL.has(n) && r.status === 404) return [n, []] as const; throw new Error(`${r.status} ${n}`); }
         return [n, await r.json()] as const;
       }));
       state = { data: Object.fromEntries(got), error: null, loaded: true };

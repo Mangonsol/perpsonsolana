@@ -129,39 +129,6 @@
       "checkedAt": "UInt"
     }
   },
-  "risk/$symbol": {
-    "rules": {
-      "read": "true",
-      "create": "@def.ingestOnly",
-      "update": "@def.ingestOnly",
-      "delete": "@def.ingestOnly"
-    },
-    "fields": {
-      "symbol": "String",
-      "cgId": "String",
-      "home": "String",
-      "mint": "String?",
-      "spot": "Float?",
-      "spotChange24h": "Float?",
-      "mcap": "Float?",
-      "oiUsd": "Float?",
-      "venueCount": "Int",
-      "dexLiqUsd": "Float?",
-      "dexVol24h": "Float?",
-      "oiToLiq": "Float?",
-      "premPhoenix": "Float?",
-      "premJupiter": "Float?",
-      "premGmtrade": "Float?",
-      "premImperial": "Float?",
-      "premFermi": "Float?",
-      "maxAbsPremBps": "Float?",
-      "spotSource": "String",
-      "liqSource": "String?",
-      "metaAt": "UInt",
-      "cgTier": "String",
-      "updatedAt": "UInt"
-    }
-  },
   "functions": {
     "ingestLive": {
       "auth": "@user.id == @const.OWNER",
@@ -186,15 +153,6 @@
       "entry": "functions/ingestTick.ts",
       "actAs": "DxxWRvCpinsYqq2zZSDb1EAvqrSGpM5eWipRqbLju7Pk",
       "timeout": 55
-    },
-    "ingestRisk": {
-      "auth": "@user.id == @const.OWNER",
-      "entry": "functions/ingestRisk.ts",
-      "actAs": "DxxWRvCpinsYqq2zZSDb1EAvqrSGpM5eWipRqbLju7Pk",
-      "timeout": 300,
-      "secrets": [
-        "COINGECKO_API_KEY"
-      ]
     }
   }
 }
