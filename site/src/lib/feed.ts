@@ -14,7 +14,16 @@ const subs = new Set<() => void>();
 let timer: ReturnType<typeof setTimeout> | null = null;
 const POLL_MS = 60_000;
 
-async function fetchAll() {
+let inflight: Promise<void> | null = null;
+let started = false;
+
+// One request set at a time, however many components ask.
+function fetchAll(): Promise<void> {
+  if (!inflight) inflight = doFetch().finally(() => { inflight = null; });
+  return inflight;
+}
+
+async function doFetch() {
   for (const base of BASES) {
     try {
       const got = await Promise.all(NAMES.map(async (n) => {
@@ -37,7 +46,8 @@ function schedule() {
 }
 
 function start() {
-  if (timer) return;
+  if (started) return;
+  started = true;
   fetchAll().then(schedule);
   document.addEventListener("visibilitychange", () => { if (!document.hidden) fetchAll(); });
 }
