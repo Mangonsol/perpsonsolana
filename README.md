@@ -6,6 +6,20 @@ and a **Risk radar** that measures Solana perps against CoinGecko spot data.
 
 **Live site:** https://perpsonsolana.openapps.xyz
 
+## Screenshots
+
+**Risk radar:** Solana-native tokens ranked by perps open interest ÷ Solana DEX liquidity (CoinGecko data).
+
+![Risk radar](docs/screenshots/risk.png)
+
+**Compare:** one market across all five venues: volume share, open interest, funding, fees and all-in cost.
+
+![Compare BTC across venues](docs/screenshots/compare.png)
+
+**Heatmaps:** where Solana perps volume concentrates, sized by 24h volume and colored by 24h change.
+
+![Market heatmap](docs/screenshots/heatmaps.png)
+
 ## Risk radar (new, built from Dec 1)
 
 Two questions nobody answers for Solana perps today:
