@@ -27,8 +27,11 @@ const m = (usd?: number) => (usd == null ? null : usd / 1e6);
 function useRisk() {
   const q = useFeed("risk");
   const now = Math.floor(Date.now() / 1000);
-  const docs = (Array.isArray(q.data) ? (q.data as RiskDoc[]) : []).filter((d) => now - d.updatedAt < MAX_AGE_S);
-  const at = docs.length ? Math.max(...docs.map((d) => d.updatedAt)) : null;
+  // Drop rows left over from markets that vanished (older than the newest run by > 2h). A late
+  // pipeline run doesn't blank the page: the whole snapshot just shows its age ("Stale").
+  const all = Array.isArray(q.data) ? (q.data as RiskDoc[]) : [];
+  const at = all.length ? Math.max(...all.map((d) => d.updatedAt)) : null;
+  const docs = at == null ? [] : all.filter((d) => at - d.updatedAt < MAX_AGE_S);
   return { docs, at, loading: q.data === undefined && !q.error, now };
 }
 

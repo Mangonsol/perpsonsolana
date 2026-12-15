@@ -3,7 +3,8 @@
 name: snapshot
 on:
   schedule:
-    - cron: "*/15 * * * *"   # GitHub may start scheduled runs a few minutes late
+    # Off the :00/:15/:30/:45 marks, where GitHub's scheduler is busiest and drops runs.
+    - cron: "4,19,34,49 * * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
