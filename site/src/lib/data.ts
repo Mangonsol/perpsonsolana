@@ -243,6 +243,28 @@ export function scopedTotals(scope: Scope) {
   };
 }
 
+/** 24h volume by asset class ($M). Each venue's total is split by its own markets' class mix,
+ * so the parts add up to the headline. */
+export function scopedClassVolume(scope: Scope): { cls: AssetClass; vol: number; top: string | null }[] {
+  const out = new Map<AssetClass, number>();
+  const per = new Map<AssetClass, Map<string, number>>();
+  for (const v of scopedVenues(scope)) {
+    const ms = VENUE_MARKETS.filter((m) => m.venueId === v.id && MARKETS[m.sym]);
+    const sum = ms.reduce((a, m) => a + m.vol24h, 0);
+    if (!sum) continue;
+    for (const m of ms) {
+      const c = MARKETS[m.sym].cls, x = (m.vol24h / sum) * v.vol24h;
+      out.set(c, (out.get(c) ?? 0) + x);
+      const pv = per.get(c) ?? new Map<string, number>(); pv.set(v.name, (pv.get(v.name) ?? 0) + x); per.set(c, pv);
+    }
+  }
+  return ASSET_CLASSES.map((cls) => {
+    const vol = out.get(cls) ?? 0;
+    const lead = [...(per.get(cls) ?? new Map()).entries()].sort((a, b) => b[1] - a[1])[0];
+    return { cls, vol, top: lead && lead[1] / vol > 0.5 ? lead[0] : null };
+  }).filter((x) => x.vol > 0);
+}
+
 export interface ShareSlice { id: VenueId | "other"; name: string; pct: number }
 
 /** 24h volume share by venue, venues under 0.1% folded into one slice, plus unattributed "Other". */

@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { FRESH, MARKETS, VENUE_BY_ID, VENUE_MARKETS, getDataVersion, inScope, sampleTag, scopedShare, scopedTotals, scopedVenues, type ShareSlice, type Venue } from "../lib/data";
+import { FRESH, MARKETS, VENUE_BY_ID, VENUE_MARKETS, getDataVersion, inScope, sampleTag, scopedClassVolume, scopedShare, scopedTotals, scopedVenues, type ShareSlice, type Venue } from "../lib/data";
 import { usePriceSeries, type PriceSource } from "../lib/prices";
 
 const SOURCE_LABEL: Record<PriceSource, string> = { phoenix: "Phoenix candles", coingecko: "CoinGecko", sample: "sample path" };
@@ -40,6 +40,11 @@ function Hero({ totals, share, mobile }: { totals: ReturnType<typeof scopedTotal
   const weekPill = week == null ? null
     : <span className={`pill ${week >= 0 ? "up" : "down"}`} style={{ padding: mobile ? "5px 11px" : "6px 12px", fontSize: mobile ? 13 : 14, alignSelf: mobile ? "flex-start" : undefined }}>{arrow(week)} this week</span>;
 
+  const classes = scopedClassVolume(scope);
+  const classTotal = classes.reduce((a, c) => a + c.vol, 0);
+  // Name the venue behind most FX volume, so the headline isn't read as crypto-only.
+  const fx = classes.find((c) => c.cls === "FX");
+  const gmFx = fx && fx.vol / classTotal > 0.25 ? `FX pairs${fx.top ? `, mostly on ${fx.top},` : ""} are ${pctLabel((fx.vol / classTotal) * 100)} of it` : "";
   // 24h volume by venue: exact rolling-24h figures, Jupiter included.
   const byVenue = (
     <div style={{ display: "flex", flexDirection: "column", gap: mobile ? 10 : 12, marginTop: mobile ? 16 : 26 }}>
@@ -54,7 +59,15 @@ function Hero({ totals, share, mobile }: { totals: ReturnType<typeof scopedTotal
           </div>
         ))}
       </div>
-      <span className="cap" style={{ marginTop: 2 }}>Rolling 24h volume reported by each venue</span>
+      {classes.length > 1 && (
+        <div className="row" style={{ flexWrap: "wrap", gap: mobile ? "6px 14px" : "6px 22px", marginTop: mobile ? 8 : 12, paddingTop: mobile ? 12 : 14, borderTop: "1px solid var(--hair)", fontSize: mobile ? 13 : 14 }}>
+          <span className="muted">By asset class</span>
+          {classes.map((c) => (
+            <span key={c.cls} className="row" style={{ gap: 6 }}><span>{c.cls}</span><span style={{ fontVariantNumeric: "tabular-nums" }}>{fmtM(c.vol)}</span><span className="muted">{pctLabel((c.vol / classTotal) * 100)}</span></span>
+          ))}
+        </div>
+      )}
+      <span className="cap" style={{ marginTop: 2 }}>Rolling 24h volume reported by each venue{gmFx ? `. ${gmFx}` : ""}</span>
     </div>
   );
 
