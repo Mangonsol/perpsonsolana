@@ -1,0 +1,34 @@
+{
+ "lastDailyHour": "2026-12-19T19",
+ "generatedAt": 1797706863,
+ "results": {
+  "tick": {
+   "ok": true,
+   "docs": 197,
+   "markets": true,
+   "errors": [],
+   "ms": 2218
+  },
+  "daily": {
+   "ok": true,
+   "skipped": "hour 19: next full pass at 24:00 UTC",
+   "ms": 0
+  },
+  "cex": {
+   "ok": true,
+   "tier": "pro",
+   "onSolana": 51,
+   "missing": 40,
+   "exchanges": [
+    "bin",
+    "okx",
+    "byb",
+    "hl"
+   ],
+   "errors": [],
+   "docs": 91,
+   "ms": 2180
+  }
+ },
+ "lastCexHour": "2026-12-19T19"
+}
