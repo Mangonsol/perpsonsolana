@@ -1,0 +1,14 @@
+{
+ "lastDailyHour": "2027-01-02T14",
+ "generatedAt": 1798901135,
+ "results": {
+  "tick": {
+   "ok": true,
+   "docs": 197,
+   "markets": true,
+   "errors": [],
+   "ms": 2218
+  }
+ },
+ "lastCexHour": "2027-01-02T14"
+}
